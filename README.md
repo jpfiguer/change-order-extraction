@@ -129,7 +129,7 @@ file ─▶ reader      text layer, form fields, page images
   under the name of the model it was measured with. The committed file holds one table for
   each of the three models behind `outputs/`. A run with any other model prints the starting
   values, says so on stderr and reads `provisional` in `_meta.calibration`, until `make fit`
-  has run with that model. See [`WRITEUP.md`](WRITEUP.md).
+  has run with that model. See [`NOTES.md`](NOTES.md).
 
 ## Evaluation
 
@@ -185,5 +185,6 @@ tests/            offline tests, including a fake OpenAI-compatible server
 ## Limits
 
 [`WRITEUP.md`](WRITEUP.md) is the short version: the approach, what the confidence numbers
-rest on, and what the review flag does and does not protect against. [`NOTES.md`](NOTES.md)
-lists every failure mode seen so far with what was done about it.
+rest on, and the main failure modes. [`NOTES.md`](NOTES.md) has the detail: how each value is
+decided, the full measurements, what the review flag does not protect against, and every failure
+mode seen so far with what was done about it.
