@@ -1,0 +1,219 @@
+{
+  "project_name": {
+    "value": "Harborview Elementary Roof Replacement",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": "2022-616",
+    "confidence": 0.997
+  },
+  "change_order_number": {
+    "value": "010",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2023-08-13",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": "Nadia Haddad, Facilities Manager",
+    "confidence": 0.988
+  },
+  "description": {
+    "value": "Replace 180 linear feet of deteriorated curb and gutter along Alder Street.",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": 89915.96,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 7,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.988
+  },
+  "needs_review": true,
+  "_meta": {
+    "review_reasons": [
+      "is_an_issued_change_order: looks like a request or proposal"
+    ],
+    "notes": [],
+    "fields": {
+      "project_name": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.917
+      },
+      "contract_number": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.95
+      },
+      "change_order_number": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.9
+      },
+      "date": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.817
+      },
+      "requested_by": {
+        "tier": "B",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.8
+      },
+      "description": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.933
+      },
+      "amount": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.95
+      },
+      "schedule_impact_days": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.933
+      },
+      "approval_status": {
+        "tier": "B",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.9
+      }
+    },
+    "checks": [
+      {
+        "name": "amount_in_range",
+        "ok": true,
+        "detail": "89915.96"
+      },
+      {
+        "name": "amount_sign_matches_wording",
+        "ok": true,
+        "detail": "read as increase, amount is 89915.96"
+      },
+      {
+        "name": "days_in_range",
+        "ok": true,
+        "detail": "7"
+      },
+      {
+        "name": "date_in_range",
+        "ok": true,
+        "detail": "2023-08-13"
+      },
+      {
+        "name": "signed_on_or_after_date",
+        "ok": true,
+        "detail": "dated 2023-08-13, first signature 2023-08-13"
+      },
+      {
+        "name": "change_order_number_shape",
+        "ok": true,
+        "detail": "010"
+      },
+      {
+        "name": "contract_number_shape",
+        "ok": true,
+        "detail": "2022-616"
+      },
+      {
+        "name": "contract_and_change_order_numbers_differ",
+        "ok": true,
+        "detail": "2022-616 and 010"
+      },
+      {
+        "name": "changes_something",
+        "ok": true,
+        "detail": "amount, schedule_impact_days, description"
+      },
+      {
+        "name": "is_an_issued_change_order",
+        "ok": false,
+        "detail": "looks like a request or proposal"
+      }
+    ],
+    "document": {
+      "kind": "pdf",
+      "type": "request_or_proposal",
+      "pages": 1,
+      "pages_read": [
+        1
+      ],
+      "page_kinds": [
+        "digital"
+      ]
+    },
+    "readings": [
+      "rules",
+      "text",
+      "image",
+      "transcript"
+    ],
+    "model": {
+      "model": "claude-haiku-5-5",
+      "output_mode": "json_schema",
+      "request_params": [
+        "reasoning_effort",
+        "max_completion_tokens"
+      ],
+      "calls": 0,
+      "cached": 4,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "calibration": "21 labelled documents (dev split), 2027-01-01"
+  }
+}

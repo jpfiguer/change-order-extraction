@@ -1,0 +1,251 @@
+{
+  "project_name": {
+    "value": "Mile 6 W Road Project",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": "C-19-274-04-07",
+    "confidence": 0.997
+  },
+  "change_order_number": {
+    "value": "5",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2022-04-13",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": "Contractor",
+    "confidence": 0.997
+  },
+  "description": {
+    "value": "Various circumstances outside of the contractor’s control prompted TCC to request a time extension to the contract. The various items ranged from utility conflicts to coordination with other entities.",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": 19600.0,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 69,
+    "confidence": 0.7
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.409
+  },
+  "needs_review": true,
+  "_meta": {
+    "review_reasons": [
+      "status_matches_signatures: the document states a status that its signature blocks do not support",
+      "schedule_impact_days: low confidence, 0.70",
+      "approval_status: low confidence, 0.41 (the stated status and the signature blocks do not match)"
+    ],
+    "notes": [],
+    "fields": {
+      "project_name": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.993
+      },
+      "contract_number": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.947
+      },
+      "change_order_number": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.99
+      },
+      "date": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.993
+      },
+      "requested_by": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.993
+      },
+      "description": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.993
+      },
+      "amount": {
+        "tier": "A",
+        "support": [
+          "image",
+          "math",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.993
+      },
+      "schedule_impact_days": {
+        "tier": "C",
+        "support": [
+          "image"
+        ],
+        "notes": [],
+        "model_sure": 0.993
+      },
+      "approval_status": {
+        "tier": "D",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [
+          "the stated status and the signature blocks do not match",
+          "the stated status and the signature blocks do not match",
+          "check failed: status_matches_signatures"
+        ],
+        "model_sure": 0.993
+      }
+    },
+    "checks": [
+      {
+        "name": "prior_sums_add_up",
+        "ok": true,
+        "detail": "12,069,056.81 + 20,158.22 vs 12,089,215.03 before this change order"
+      },
+      {
+        "name": "contract_sums_add_up",
+        "ok": true,
+        "detail": "12,089,215.03 + 19,600.00 vs new contract sum 12,108,815.03"
+      },
+      {
+        "name": "amount_in_range",
+        "ok": true,
+        "detail": "19600.0"
+      },
+      {
+        "name": "amount_sign_matches_wording",
+        "ok": true,
+        "detail": "read as increase, amount is 19600.0"
+      },
+      {
+        "name": "change_smaller_than_contract",
+        "ok": true,
+        "detail": "change 19600.0 against an original contract sum of 12,069,056.81"
+      },
+      {
+        "name": "days_in_range",
+        "ok": true,
+        "detail": "69"
+      },
+      {
+        "name": "date_in_range",
+        "ok": true,
+        "detail": "2022-04-13"
+      },
+      {
+        "name": "signed_on_or_after_date",
+        "ok": true,
+        "detail": "dated 2022-04-13, first signature 2022-04-13"
+      },
+      {
+        "name": "change_order_number_shape",
+        "ok": true,
+        "detail": "5"
+      },
+      {
+        "name": "contract_number_shape",
+        "ok": true,
+        "detail": "C-19-274-04-07"
+      },
+      {
+        "name": "contract_and_change_order_numbers_differ",
+        "ok": true,
+        "detail": "C-19-274-04-07 and 5"
+      },
+      {
+        "name": "status_matches_signatures",
+        "ok": false,
+        "detail": "the document states a status that its signature blocks do not support"
+      },
+      {
+        "name": "changes_something",
+        "ok": true,
+        "detail": "amount, schedule_impact_days, description"
+      }
+    ],
+    "document": {
+      "kind": "pdf",
+      "type": "change_order",
+      "pages": 7,
+      "pages_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "page_kinds": [
+        "ocr_layer",
+        "ocr_layer",
+        "ocr_layer",
+        "ocr_layer",
+        "ocr_layer",
+        "ocr_layer"
+      ]
+    },
+    "readings": [
+      "rules",
+      "text",
+      "image",
+      "transcript"
+    ],
+    "model": {
+      "model": "gpt-6-luna",
+      "output_mode": "json_schema",
+      "request_params": [
+        "reasoning_effort",
+        "temperature",
+        "max_completion_tokens"
+      ],
+      "calls": 0,
+      "cached": 4,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "calibration": "21 labelled documents (dev split), 2027-01-01"
+  }
+}

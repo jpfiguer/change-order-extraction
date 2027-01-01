@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Harborview Elementary Roof Replacement",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": "C-23-0159",
+    "confidence": 0.997
+  },
+  "change_order_number": {
+    "value": "CO-11",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2024-06-01",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": "Elena Sokolova, Facilities Manager",
+    "confidence": 0.997
+  },
+  "description": {
+    "value": "Remove and dispose of an unforeseen buried concrete footing found during trench excavation.",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": 385603.77,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 7,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.988
+  },
+  "needs_review": false
+}

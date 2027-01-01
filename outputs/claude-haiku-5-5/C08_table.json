@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Lakeshore Community Center Expansion",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": "2022-202",
+    "confidence": 0.997
+  },
+  "change_order_number": {
+    "value": "14",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2023-07-28",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": "Nadia Haddad, Owner's Representative",
+    "confidence": 0.997
+  },
+  "description": {
+    "value": "Install owner-requested card readers at six exterior doors, including conduit and wiring.",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": -417640.38,
+    "confidence": 0.409
+  },
+  "schedule_impact_days": {
+    "value": 21,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.988
+  },
+  "needs_review": true
+}

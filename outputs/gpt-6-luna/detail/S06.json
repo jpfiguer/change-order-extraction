@@ -1,0 +1,220 @@
+{
+  "project_name": {
+    "value": "Southwest Bypass Access Route",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "change_order_number": {
+    "value": "1",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2017-09-19",
+    "confidence": 0.409
+  },
+  "requested_by": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "description": {
+    "value": "2E: Differing Site Conditions. Miscellaneous difference in site conditions (unforeseeable)(Item 9). This Change Order provides the final balancing of the overrun/underrun of Contract quantities on the project as a result of addressing field conditions not accounted for in the original plans.",
+    "confidence": 0.409
+  },
+  "amount": {
+    "value": -3365.65,
+    "confidence": 0.409
+  },
+  "schedule_impact_days": {
+    "value": 0,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.988
+  },
+  "needs_review": true,
+  "_meta": {
+    "review_reasons": [
+      "amount_sign_matches_wording: read as increase, amount is -3365.65",
+      "signed_on_or_after_date: dated 2017-09-19, first signature 2017-08-16",
+      "date: low confidence, 0.41 (check failed: signed_on_or_after_date)",
+      "description: low confidence, 0.41 (readings disagree)",
+      "amount: low confidence, 0.41 (check failed: amount_sign_matches_wording)"
+    ],
+    "notes": [],
+    "fields": {
+      "project_name": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.99
+      },
+      "contract_number": {
+        "tier": "N1",
+        "support": [],
+        "notes": [],
+        "model_sure": 0.99
+      },
+      "change_order_number": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.993
+      },
+      "date": {
+        "tier": "D",
+        "support": [
+          "transcript"
+        ],
+        "notes": [
+          "check failed: signed_on_or_after_date"
+        ],
+        "model_sure": 0.885
+      },
+      "requested_by": {
+        "tier": "N1",
+        "support": [],
+        "notes": [],
+        "model_sure": 0.99
+      },
+      "description": {
+        "tier": "D",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [
+          "readings disagree"
+        ],
+        "model_sure": 0.99
+      },
+      "amount": {
+        "tier": "D",
+        "support": [
+          "image",
+          "math",
+          "text",
+          "transcript"
+        ],
+        "notes": [
+          "check failed: amount_sign_matches_wording"
+        ],
+        "model_sure": 0.993
+      },
+      "schedule_impact_days": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.993
+      },
+      "approval_status": {
+        "tier": "B",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.99
+      }
+    },
+    "checks": [
+      {
+        "name": "amount_in_range",
+        "ok": true,
+        "detail": "-3365.65"
+      },
+      {
+        "name": "amount_sign_matches_wording",
+        "ok": false,
+        "detail": "read as increase, amount is -3365.65"
+      },
+      {
+        "name": "change_smaller_than_contract",
+        "ok": true,
+        "detail": "change -3365.65 against an original contract sum of 204,000.00"
+      },
+      {
+        "name": "days_in_range",
+        "ok": true,
+        "detail": "0"
+      },
+      {
+        "name": "date_in_range",
+        "ok": true,
+        "detail": "2017-09-19"
+      },
+      {
+        "name": "signed_on_or_after_date",
+        "ok": false,
+        "detail": "dated 2017-09-19, first signature 2017-08-16"
+      },
+      {
+        "name": "change_order_number_shape",
+        "ok": true,
+        "detail": "1"
+      },
+      {
+        "name": "changes_something",
+        "ok": true,
+        "detail": "amount, schedule_impact_days, description"
+      }
+    ],
+    "document": {
+      "kind": "pdf",
+      "type": "change_order",
+      "pages": 29,
+      "pages_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "page_kinds": [
+        "image",
+        "digital",
+        "digital",
+        "digital",
+        "image",
+        "image"
+      ]
+    },
+    "readings": [
+      "rules",
+      "text",
+      "image",
+      "transcript"
+    ],
+    "model": {
+      "model": "gpt-6-luna",
+      "output_mode": "json_schema",
+      "request_params": [
+        "reasoning_effort",
+        "temperature",
+        "max_completion_tokens"
+      ],
+      "calls": 0,
+      "cached": 4,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "calibration": "21 labelled documents (dev split), 2027-01-01"
+  }
+}

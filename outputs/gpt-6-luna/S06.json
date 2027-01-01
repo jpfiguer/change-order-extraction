@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Southwest Bypass Access Route",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "change_order_number": {
+    "value": "1",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2017-09-19",
+    "confidence": 0.409
+  },
+  "requested_by": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "description": {
+    "value": "2E: Differing Site Conditions. Miscellaneous difference in site conditions (unforeseeable)(Item 9). This Change Order provides the final balancing of the overrun/underrun of Contract quantities on the project as a result of addressing field conditions not accounted for in the original plans.",
+    "confidence": 0.409
+  },
+  "amount": {
+    "value": -3365.65,
+    "confidence": 0.409
+  },
+  "schedule_impact_days": {
+    "value": 0,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.988
+  },
+  "needs_review": true
+}

@@ -1,0 +1,214 @@
+{
+  "project_name": {
+    "value": "Summit Park Senior Housing",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": "22-922-A",
+    "confidence": 0.997
+  },
+  "change_order_number": {
+    "value": "09",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2023-10-07",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": "Marcus Bell, Owner's Representative",
+    "confidence": 0.997
+  },
+  "description": {
+    "value": "Add fire-rated access doors at twelve shaft locations shown on ASI-09.",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": 294932.72,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 21,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.988
+  },
+  "needs_review": false,
+  "_meta": {
+    "review_reasons": [],
+    "notes": [],
+    "fields": {
+      "project_name": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.933
+      },
+      "contract_number": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.933
+      },
+      "change_order_number": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.9
+      },
+      "date": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.917
+      },
+      "requested_by": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.917
+      },
+      "description": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.933
+      },
+      "amount": {
+        "tier": "A",
+        "support": [
+          "image",
+          "math",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.883
+      },
+      "schedule_impact_days": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.917
+      },
+      "approval_status": {
+        "tier": "B",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.9
+      }
+    },
+    "checks": [
+      {
+        "name": "contract_sums_add_up",
+        "ok": true,
+        "detail": "42,675,106.84 + 294,932.72 vs new contract sum 42,970,039.56"
+      },
+      {
+        "name": "amount_in_range",
+        "ok": true,
+        "detail": "294932.72"
+      },
+      {
+        "name": "days_in_range",
+        "ok": true,
+        "detail": "21"
+      },
+      {
+        "name": "date_in_range",
+        "ok": true,
+        "detail": "2023-10-07"
+      },
+      {
+        "name": "signed_on_or_after_date",
+        "ok": true,
+        "detail": "dated 2023-10-07, first signature 2023-10-09"
+      },
+      {
+        "name": "change_order_number_shape",
+        "ok": true,
+        "detail": "09"
+      },
+      {
+        "name": "contract_number_shape",
+        "ok": true,
+        "detail": "22-922-A"
+      },
+      {
+        "name": "contract_and_change_order_numbers_differ",
+        "ok": true,
+        "detail": "22-922-A and 09"
+      },
+      {
+        "name": "changes_something",
+        "ok": true,
+        "detail": "amount, schedule_impact_days, description"
+      }
+    ],
+    "document": {
+      "kind": "pdf",
+      "type": "change_order",
+      "pages": 1,
+      "pages_read": [
+        1
+      ],
+      "page_kinds": [
+        "ocr_layer"
+      ]
+    },
+    "readings": [
+      "rules",
+      "text",
+      "image",
+      "transcript"
+    ],
+    "model": {
+      "model": "claude-haiku-5-5",
+      "output_mode": "json_schema",
+      "request_params": [
+        "reasoning_effort",
+        "max_completion_tokens"
+      ],
+      "calls": 0,
+      "cached": 4,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "calibration": "21 labelled documents (dev split), 2027-01-01"
+  }
+}

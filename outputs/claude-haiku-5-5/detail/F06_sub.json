@@ -1,0 +1,219 @@
+{
+  "project_name": {
+    "value": "Bayfront Promenade Seawall Repair",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": "2023-302",
+    "confidence": 0.997
+  },
+  "change_order_number": {
+    "value": "07",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2024-12-29",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": "Luis Ortega, Project Engineer",
+    "confidence": 0.997
+  },
+  "description": {
+    "value": "Provide weekend overtime to recover schedule lost to the owner's late equipment delivery.",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": 0.0,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 0,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.988
+  },
+  "needs_review": false,
+  "_meta": {
+    "review_reasons": [],
+    "notes": [],
+    "fields": {
+      "project_name": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.933
+      },
+      "contract_number": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.933
+      },
+      "change_order_number": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.9
+      },
+      "date": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.9
+      },
+      "requested_by": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.933
+      },
+      "description": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.933
+      },
+      "amount": {
+        "tier": "A",
+        "support": [
+          "image",
+          "math",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.85
+      },
+      "schedule_impact_days": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.883
+      },
+      "approval_status": {
+        "tier": "B",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.833
+      }
+    },
+    "checks": [
+      {
+        "name": "contract_sums_add_up",
+        "ok": true,
+        "detail": "7,848,890.13 + 0.00 vs new contract sum 7,848,890.13"
+      },
+      {
+        "name": "amount_in_range",
+        "ok": true,
+        "detail": "0.0"
+      },
+      {
+        "name": "amount_sign_matches_wording",
+        "ok": true,
+        "detail": "read as unchanged, amount is 0.0"
+      },
+      {
+        "name": "days_in_range",
+        "ok": true,
+        "detail": "0"
+      },
+      {
+        "name": "date_in_range",
+        "ok": true,
+        "detail": "2024-12-29"
+      },
+      {
+        "name": "signed_on_or_after_date",
+        "ok": true,
+        "detail": "dated 2024-12-29, first signature 2024-12-31"
+      },
+      {
+        "name": "change_order_number_shape",
+        "ok": true,
+        "detail": "07"
+      },
+      {
+        "name": "contract_number_shape",
+        "ok": true,
+        "detail": "2023-302"
+      },
+      {
+        "name": "contract_and_change_order_numbers_differ",
+        "ok": true,
+        "detail": "2023-302 and 07"
+      },
+      {
+        "name": "changes_something",
+        "ok": true,
+        "detail": "amount, schedule_impact_days, description"
+      }
+    ],
+    "document": {
+      "kind": "pdf",
+      "type": "change_order",
+      "pages": 1,
+      "pages_read": [
+        1
+      ],
+      "page_kinds": [
+        "digital"
+      ]
+    },
+    "readings": [
+      "rules",
+      "text",
+      "image",
+      "transcript"
+    ],
+    "model": {
+      "model": "claude-haiku-5-5",
+      "output_mode": "json_schema",
+      "request_params": [
+        "reasoning_effort",
+        "max_completion_tokens"
+      ],
+      "calls": 0,
+      "cached": 4,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "calibration": "21 labelled documents (dev split), 2027-01-01"
+  }
+}

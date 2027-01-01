@@ -1,0 +1,187 @@
+{
+  "project_name": {
+    "value": "County Road Seal Coat FY 24",
+    "confidence": 0.988
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "change_order_number": {
+    "value": "1",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "requested_by": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "description": {
+    "value": "Miscellaneous Changes In Site Conditions",
+    "confidence": 0.988
+  },
+  "amount": {
+    "value": -92418.55,
+    "confidence": 0.409
+  },
+  "schedule_impact_days": {
+    "value": 0,
+    "confidence": 0.988
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.988
+  },
+  "needs_review": true,
+  "_meta": {
+    "review_reasons": [
+      "amount: low confidence, 0.41 (the wording says increase; the model read it as decreasing)"
+    ],
+    "notes": [],
+    "fields": {
+      "project_name": {
+        "tier": "B",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.95
+      },
+      "contract_number": {
+        "tier": "N1",
+        "support": [],
+        "notes": [],
+        "model_sure": 0.9
+      },
+      "change_order_number": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.933
+      },
+      "date": {
+        "tier": "N1",
+        "support": [],
+        "notes": [
+          "only a signature date; not taken as the change order date"
+        ],
+        "model_sure": 0.625
+      },
+      "requested_by": {
+        "tier": "N1",
+        "support": [],
+        "notes": [],
+        "model_sure": 0.95
+      },
+      "description": {
+        "tier": "B",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.85
+      },
+      "amount": {
+        "tier": "D",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [
+          "the wording says increase; the model read it as decreasing",
+          "figure is in parentheses but the wording says increase"
+        ],
+        "model_sure": 0.8
+      },
+      "schedule_impact_days": {
+        "tier": "B",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.9
+      },
+      "approval_status": {
+        "tier": "B",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.9
+      }
+    },
+    "checks": [
+      {
+        "name": "amount_in_range",
+        "ok": true,
+        "detail": "-92418.55"
+      },
+      {
+        "name": "amount_sign_matches_wording",
+        "ok": true,
+        "detail": "read as decrease, amount is -92418.55"
+      },
+      {
+        "name": "days_in_range",
+        "ok": true,
+        "detail": "0"
+      },
+      {
+        "name": "change_order_number_shape",
+        "ok": true,
+        "detail": "1"
+      },
+      {
+        "name": "changes_something",
+        "ok": true,
+        "detail": "amount, schedule_impact_days, description"
+      }
+    ],
+    "document": {
+      "kind": "pdf",
+      "type": "change_order",
+      "pages": 3,
+      "pages_read": [
+        1,
+        2,
+        3
+      ],
+      "page_kinds": [
+        "image",
+        "digital",
+        "digital"
+      ]
+    },
+    "readings": [
+      "rules",
+      "text",
+      "image",
+      "transcript"
+    ],
+    "model": {
+      "model": "claude-haiku-5-5",
+      "output_mode": "json_schema",
+      "request_params": [
+        "reasoning_effort",
+        "max_completion_tokens"
+      ],
+      "calls": 0,
+      "cached": 4,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "calibration": "21 labelled documents (dev split), 2027-01-01"
+  }
+}

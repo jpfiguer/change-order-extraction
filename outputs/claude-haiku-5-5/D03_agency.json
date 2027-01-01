@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Ashby Avenue Sewer Main Replacement",
+    "confidence": 0.988
+  },
+  "contract_number": {
+    "value": "2023-145",
+    "confidence": 0.988
+  },
+  "change_order_number": {
+    "value": "13",
+    "confidence": 0.988
+  },
+  "date": {
+    "value": "2024-07-23",
+    "confidence": 0.988
+  },
+  "requested_by": {
+    "value": "Luis Ortega, Owner's Representative",
+    "confidence": 0.988
+  },
+  "description": {
+    "value": "Replace 180 linear feet of deteriorated curb and gutter along Alder Street.",
+    "confidence": 0.988
+  },
+  "amount": {
+    "value": 329516.07,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 14,
+    "confidence": 0.988
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.988
+  },
+  "needs_review": false
+}

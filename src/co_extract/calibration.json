@@ -1,37 +1,113 @@
 {
-  "fitted_on": "21 labelled documents (dev split), 2026-12-31",
-  "model": "qwen3.5:4b-ctx16k",
-  "threshold": 0.85,
-  "tiers": {
-    "A": {
-      "confidence": 0.997,
-      "right": 93,
-      "seen": 93
-    },
-    "B": {
-      "confidence": 0.988,
-      "right": 73,
-      "seen": 73
-    },
-    "C": {
-      "confidence": 0.7,
-      "right": 0,
-      "seen": 0
-    },
-    "D": {
-      "confidence": 0.375,
-      "right": 1,
-      "seen": 2
-    },
-    "N1": {
-      "confidence": 0.961,
-      "right": 8,
-      "seen": 8
-    },
-    "N2": {
-      "confidence": 0.545,
-      "right": 1,
-      "seen": 1
+  "claude-haiku-5-5": {
+    "fitted_on": "21 labelled documents (dev split), 2027-01-01",
+    "model": "claude-haiku-5-5",
+    "threshold": 0.85,
+    "tiers": {
+      "A": {
+        "confidence": 0.997,
+        "right": 92,
+        "seen": 92
+      },
+      "B": {
+        "confidence": 0.988,
+        "right": 72,
+        "seen": 72
+      },
+      "C": {
+        "confidence": 0.769,
+        "right": 3,
+        "seen": 3
+      },
+      "D": {
+        "confidence": 0.409,
+        "right": 1,
+        "seen": 1
+      },
+      "N1": {
+        "confidence": 0.963,
+        "right": 9,
+        "seen": 9
+      },
+      "N2": {
+        "confidence": 0.5,
+        "right": 0,
+        "seen": 0
+      }
+    }
+  },
+  "gpt-6-luna": {
+    "fitted_on": "21 labelled documents (dev split), 2027-01-01",
+    "model": "gpt-6-luna",
+    "threshold": 0.85,
+    "tiers": {
+      "A": {
+        "confidence": 0.997,
+        "right": 93,
+        "seen": 93
+      },
+      "B": {
+        "confidence": 0.988,
+        "right": 74,
+        "seen": 74
+      },
+      "C": {
+        "confidence": 0.7,
+        "right": 0,
+        "seen": 0
+      },
+      "D": {
+        "confidence": 0.409,
+        "right": 1,
+        "seen": 1
+      },
+      "N1": {
+        "confidence": 0.963,
+        "right": 9,
+        "seen": 9
+      },
+      "N2": {
+        "confidence": 0.5,
+        "right": 0,
+        "seen": 0
+      }
+    }
+  },
+  "qwen3.5:4b-ctx16k": {
+    "fitted_on": "21 labelled documents (dev split), 2026-12-31",
+    "model": "qwen3.5:4b-ctx16k",
+    "threshold": 0.85,
+    "tiers": {
+      "A": {
+        "confidence": 0.997,
+        "right": 93,
+        "seen": 93
+      },
+      "B": {
+        "confidence": 0.988,
+        "right": 73,
+        "seen": 73
+      },
+      "C": {
+        "confidence": 0.7,
+        "right": 0,
+        "seen": 0
+      },
+      "D": {
+        "confidence": 0.375,
+        "right": 1,
+        "seen": 2
+      },
+      "N1": {
+        "confidence": 0.961,
+        "right": 8,
+        "seen": 8
+      },
+      "N2": {
+        "confidence": 0.545,
+        "right": 1,
+        "seen": 1
+      }
     }
   }
 }

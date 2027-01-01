@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Alder Street Reconstruction, Phase 2",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": "2023-963",
+    "confidence": 0.997
+  },
+  "change_order_number": {
+    "value": "012",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2024-10-19",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": "Luis Ortega, Project Engineer",
+    "confidence": 0.997
+  },
+  "description": {
+    "value": "Replace corroded steel lintels at the north elevation and repoint adjacent brick.",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": 174778.39,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 21,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.988
+  },
+  "needs_review": true
+}

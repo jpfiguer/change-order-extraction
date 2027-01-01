@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Ashby Avenue Sewer Main Replacement",
+    "confidence": 0.988
+  },
+  "contract_number": {
+    "value": "24-339-A",
+    "confidence": 0.988
+  },
+  "change_order_number": {
+    "value": "CO-20",
+    "confidence": 0.988
+  },
+  "date": {
+    "value": "2025-10-05",
+    "confidence": 0.988
+  },
+  "requested_by": {
+    "value": "Elena Sokolova, Owner's Representative",
+    "confidence": 0.769
+  },
+  "description": {
+    "value": "Remove and dispose of an unforeseen buried concrete footing found during trench excavation.",
+    "confidence": 0.988
+  },
+  "amount": {
+    "value": 390599.66,
+    "confidence": 0.988
+  },
+  "schedule_impact_days": {
+    "value": 5,
+    "confidence": 0.988
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.988
+  },
+  "needs_review": true
+}

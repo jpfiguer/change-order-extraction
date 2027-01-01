@@ -4,13 +4,13 @@ Reads a construction change order (PDF or pasted text) and prints validated JSON
 each with a confidence, plus `needs_review`.
 
 ```
-cp .env.example .env          # set LLM_API_KEY and LLM_BASE_URL
+cp .env.example .env          # put your own LLM_API_KEY in it
 make extract FILE=samples/synthetic/C02_table.pdf
 ```
 
 That file is a deduct with its total in parentheses, a time extension that is still "TBD" and
-two empty signature lines. Printed for it by the model behind `outputs/` (one field per line
-here):
+two empty signature lines. Printed for it by `gpt-6-luna`, the default model (one field per
+line here):
 
 ```json
 {
@@ -21,14 +21,14 @@ here):
   "requested_by": {"value": "Samuel Pruitt, Owner's Representative", "confidence": 0.997},
   "description": {"value": "Omit the landscape irrigation controller upgrade; the existing controller is to remain.", "confidence": 0.997},
   "amount": {"value": -390579.91, "confidence": 0.997},
-  "schedule_impact_days": {"value": null, "confidence": 0.961},
+  "schedule_impact_days": {"value": null, "confidence": 0.963},
   "approval_status": {"value": "pending", "confidence": 0.988},
   "needs_review": false
 }
 ```
 
 The confidences are the ones measured for that model. Another model prints the starting values
-instead (0.97, 0.93 and 0.90 in place of 0.997, 0.961 and 0.988) until `make fit` has run with
+instead (0.97, 0.93 and 0.90 in place of 0.997, 0.963 and 0.988) until `make fit` has run with
 it.
 
 The JSON goes to stdout and nothing else does. Notes and the reasons for a review go to stderr.
@@ -37,8 +37,7 @@ The JSON goes to stdout and nothing else does. Notes and the reasons for a revie
 
 - Python 3.11 or newer. The first `make` call builds `.venv` (with `uv` if it is installed,
   otherwise `python3 -m venv`; use `make PYTHON=python3.12 ...` if `python3` is older).
-- Any OpenAI-compatible endpoint. `LLM_API_KEY` and `LLM_BASE_URL` come from the environment
-  or from `.env`. The model is `LLM_MODEL`, default `gpt-6-luna`.
+- A key of your own for any OpenAI-compatible endpoint (next section).
 - The endpoint does not have to support structured outputs, a `temperature` setting or images.
   The client asks for strict JSON Schema output first, then JSON mode, then plain text. It drops
   `temperature` and `reasoning_effort` when the endpoint rejects them and falls back from
@@ -47,7 +46,27 @@ The JSON goes to stdout and nothing else does. Notes and the reasons for a revie
   default six pages per file, for models with a small context window), `LLM_CACHE` (a folder
   where answers are kept between runs).
 
-Other ways to run it:
+### Your own key
+
+No key comes with the repo. `LLM_API_KEY`, `LLM_BASE_URL` and `LLM_MODEL` are read from the
+environment or from `.env`, which git ignores. These settings have been run:
+
+| provider | `LLM_BASE_URL` | `LLM_MODEL` |
+|---|---|---|
+| OpenAI | `https://api.openai.com/v1` | `gpt-6-luna` (the default, can be left out) |
+| Anthropic | `https://api.anthropic.com/v1/` | `claude-haiku-5-5` |
+| Ollama, local | `http://127.0.0.1:11434/v1` | `qwen3.5:4b` with a 16k context and `LLM_MAX_PAGES=2`; any text works as the key |
+
+Without the file, for a single run:
+
+```
+LLM_API_KEY=... LLM_BASE_URL=https://api.openai.com/v1 make extract FILE=samples/synthetic/C02_table.pdf
+```
+
+If the key is wrong or missing it still prints the JSON, from regex rules only and with
+`needs_review` set, and stderr says why.
+
+### Other ways to run it
 
 ```
 cat pasted.txt | make extract FILE=-            # pasted text from stdin (a PDF works too)
@@ -58,8 +77,6 @@ make lint                                       # ruff
 
 A PDF is recognised by its content, so the file name does not matter. A file that cannot be
 read is an error on stderr and exit code 2, with nothing on stdout.
-
-Without a key it still answers, from regex rules only, and asks for review.
 
 ## Output
 
@@ -109,24 +126,24 @@ file ─▶ reader      text layer, form fields, page images
 - Confidence is not the model's opinion. Each field gets an evidence tier (two independent
   readings agree, one reading only, readings disagree, ...). The number that goes with a tier
   is measured on labelled documents by `make fit` and kept in `src/co_extract/calibration.json`
-  with the name of the model it was measured with. The committed table belongs to the local
-  model behind `outputs/`. A run with any other model prints the starting values, says so on
-  stderr and reads `provisional` in `_meta.calibration`, until `make fit` has run with that
-  model. See [`WRITEUP.md`](WRITEUP.md).
+  under the name of the model it was measured with. The committed file holds one table for
+  each of the three models behind `outputs/`. A run with any other model prints the starting
+  values, says so on stderr and reads `provisional` in `_meta.calibration`, until `make fit`
+  has run with that model. See [`WRITEUP.md`](WRITEUP.md).
 
 ## Evaluation
 
 ```
 make eval-plan      # what a full run would call and roughly cost, without calling anything
 make eval           # score the labelled documents, rewrite eval/REPORT.md
-make fit            # same, but refit the confidence table on the dev split first
+make fit            # same, but fit this model's confidence table on the dev split first
 make samples        # fetch the public change orders listed in samples/public/manifest.json
 make outputs        # run every sample and store what the pipeline prints
 ```
 
 - `make eval` writes `eval/REPORT.md` from the runs kept in `eval/results/`: accuracy per field
   and per confidence tier, silent errors, false and missed flags. The report is written by the
-  script, never by hand. The committed one holds two runs: the local model named below, and
+  script, never by hand. The committed one holds four runs: the three models named below, and
   the regex rules with no model.
 - Text fields are compared loosely where the wording varies (case, punctuation, a name with or
   without its title) and strictly where a difference changes the meaning (a digit, "Phase 2"
@@ -140,14 +157,18 @@ make outputs        # run every sample and store what the pipeline prints
   a city, school districts, a college, and one file of federal contract modifications that are
   not construction change orders. They are not redistributed here; `make samples` fetches them.
 - `outputs/<model>/` has the output for every sample, the 48 synthetic ones and the 16 public
-  ones, and `outputs/<model>/detail/` the same runs with `_meta`. The committed set comes from
-  `qwen3.5:4b`, a 4B open-weights model served locally through Ollama's OpenAI-compatible
-  endpoint with a 16k context, so the public files were read with `LLM_MAX_PAGES=2`. It is a
-  far weaker reader than a hosted model, and those outputs show the review flag at work more
-  than the best case. They were regenerated from cached answers after the last code change,
-  which is why `_meta.model` counts cached requests and no tokens. That endpoint settled on
-  plain-text replies: the strict-schema and JSON-mode requests have only run against the fake
-  server in the tests, and no hosted model has been run.
+  ones, and `outputs/<model>/detail/` the same runs with `_meta`. Three sets are committed.
+  `gpt-6-luna` is the default: strict JSON Schema, `temperature` 0, six pages per file; the 64
+  documents took 215 requests, about 1.0M tokens in and 0.16M out. `claude-haiku-5-5` is
+  another small hosted model, called through its provider's OpenAI-compatible endpoint: it
+  took the strict JSON Schema request, rejected `temperature` 0 and read six pages per file.
+  `qwen3.5:4b-ctx16k` is `qwen3.5:4b`, a 4B open-weights model, served locally through
+  Ollama's OpenAI-compatible endpoint under an alias that sets a 16k context, so the public
+  files were read with `LLM_MAX_PAGES=2`, and it settled on plain-text replies. It is a far
+  weaker reader, and its outputs show the review flag at work more than the best case. All
+  sets were written from the cached answers of an evaluation run, which is why `_meta.model`
+  mostly counts cached requests and no tokens. JSON mode has only run against the fake server
+  in the tests.
 
 ## Layout
 

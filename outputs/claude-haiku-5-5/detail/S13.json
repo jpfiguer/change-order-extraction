@@ -1,0 +1,207 @@
+{
+  "project_name": {
+    "value": "Gymnasium Renovations",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "change_order_number": {
+    "value": "012",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2021-02-19",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "description": {
+    "value": "Additional stripping for hurdle lines, break lines, stsrt/finish lines",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": 5857.0,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 0,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.988
+  },
+  "needs_review": false,
+  "_meta": {
+    "review_reasons": [],
+    "notes": [],
+    "fields": {
+      "project_name": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.8
+      },
+      "contract_number": {
+        "tier": "N1",
+        "support": [],
+        "notes": [],
+        "model_sure": null
+      },
+      "change_order_number": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.95
+      },
+      "date": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.8
+      },
+      "requested_by": {
+        "tier": "N1",
+        "support": [],
+        "notes": [],
+        "model_sure": null
+      },
+      "description": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.883
+      },
+      "amount": {
+        "tier": "A",
+        "support": [
+          "image",
+          "math",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.933
+      },
+      "schedule_impact_days": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.9
+      },
+      "approval_status": {
+        "tier": "B",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.867
+      }
+    },
+    "checks": [
+      {
+        "name": "prior_sums_add_up",
+        "ok": true,
+        "detail": "545,210.00 + 234,792.29 vs 780,002.29 before this change order"
+      },
+      {
+        "name": "contract_sums_add_up",
+        "ok": true,
+        "detail": "780,002.29 + 5,857.00 vs new contract sum 785,859.29"
+      },
+      {
+        "name": "amount_in_range",
+        "ok": true,
+        "detail": "5857.0"
+      },
+      {
+        "name": "amount_sign_matches_wording",
+        "ok": true,
+        "detail": "read as increase, amount is 5857.0"
+      },
+      {
+        "name": "change_smaller_than_contract",
+        "ok": true,
+        "detail": "change 5857.0 against an original contract sum of 545,210.00"
+      },
+      {
+        "name": "days_in_range",
+        "ok": true,
+        "detail": "0"
+      },
+      {
+        "name": "date_in_range",
+        "ok": true,
+        "detail": "2021-02-19"
+      },
+      {
+        "name": "change_order_number_shape",
+        "ok": true,
+        "detail": "012"
+      },
+      {
+        "name": "changes_something",
+        "ok": true,
+        "detail": "amount, schedule_impact_days, description"
+      }
+    ],
+    "document": {
+      "kind": "pdf",
+      "type": "change_order",
+      "pages": 1,
+      "pages_read": [
+        1
+      ],
+      "page_kinds": [
+        "digital"
+      ]
+    },
+    "readings": [
+      "rules",
+      "text",
+      "image",
+      "transcript"
+    ],
+    "model": {
+      "model": "claude-haiku-5-5",
+      "output_mode": "json_schema",
+      "request_params": [
+        "reasoning_effort",
+        "max_completion_tokens"
+      ],
+      "calls": 0,
+      "cached": 4,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "calibration": "21 labelled documents (dev split), 2027-01-01"
+  }
+}

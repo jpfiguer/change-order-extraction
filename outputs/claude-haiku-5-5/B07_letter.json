@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Harborview Elementary Roof Replacement",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": "2022-616",
+    "confidence": 0.997
+  },
+  "change_order_number": {
+    "value": "010",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2023-08-13",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": "Nadia Haddad, Facilities Manager",
+    "confidence": 0.988
+  },
+  "description": {
+    "value": "Replace 180 linear feet of deteriorated curb and gutter along Alder Street.",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": 89915.96,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 7,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.988
+  },
+  "needs_review": true
+}

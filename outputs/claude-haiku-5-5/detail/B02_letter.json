@@ -1,0 +1,194 @@
+{
+  "project_name": {
+    "value": "Westfield Courthouse HVAC Replacement",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "change_order_number": {
+    "value": "CO-21",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2024-12-10",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": "Victor Lindqvist, Owner's Representative",
+    "confidence": 0.997
+  },
+  "description": {
+    "value": "Omit the landscape irrigation controller upgrade; the existing controller is to remain.",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": -475455.01,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.988
+  },
+  "needs_review": false,
+  "_meta": {
+    "review_reasons": [],
+    "notes": [],
+    "fields": {
+      "project_name": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.917
+      },
+      "contract_number": {
+        "tier": "N1",
+        "support": [],
+        "notes": [],
+        "model_sure": null
+      },
+      "change_order_number": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.95
+      },
+      "date": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.833
+      },
+      "requested_by": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.667
+      },
+      "description": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.933
+      },
+      "amount": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.933
+      },
+      "schedule_impact_days": {
+        "tier": "N1",
+        "support": [],
+        "notes": [],
+        "model_sure": null
+      },
+      "approval_status": {
+        "tier": "B",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.817
+      }
+    },
+    "checks": [
+      {
+        "name": "amount_in_range",
+        "ok": true,
+        "detail": "-475455.01"
+      },
+      {
+        "name": "amount_sign_matches_wording",
+        "ok": true,
+        "detail": "read as decrease, amount is -475455.01"
+      },
+      {
+        "name": "date_in_range",
+        "ok": true,
+        "detail": "2024-12-10"
+      },
+      {
+        "name": "signed_on_or_after_date",
+        "ok": true,
+        "detail": "dated 2024-12-10, first signature 2024-12-10"
+      },
+      {
+        "name": "change_order_number_shape",
+        "ok": true,
+        "detail": "CO-21"
+      },
+      {
+        "name": "owner_signed",
+        "ok": true,
+        "detail": "the owner signed"
+      },
+      {
+        "name": "changes_something",
+        "ok": true,
+        "detail": "amount, description"
+      }
+    ],
+    "document": {
+      "kind": "pdf",
+      "type": "change_order",
+      "pages": 1,
+      "pages_read": [
+        1
+      ],
+      "page_kinds": [
+        "digital"
+      ]
+    },
+    "readings": [
+      "rules",
+      "text",
+      "image",
+      "transcript"
+    ],
+    "model": {
+      "model": "claude-haiku-5-5",
+      "output_mode": "json_schema",
+      "request_params": [
+        "reasoning_effort",
+        "max_completion_tokens"
+      ],
+      "calls": 0,
+      "cached": 4,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "calibration": "21 labelled documents (dev split), 2027-01-01"
+  }
+}

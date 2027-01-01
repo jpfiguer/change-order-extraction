@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Tri-County Regional Airport Hangar 6",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": "22-420-A",
+    "confidence": 0.997
+  },
+  "change_order_number": {
+    "value": "CO-03",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2023-08-14",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": "Marcus Bell, Project Engineer",
+    "confidence": 0.997
+  },
+  "description": {
+    "value": "Delete the specified vinyl wall covering in corridors 201 through 214; paint instead.",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": -286067.51,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 14,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.988
+  },
+  "needs_review": false
+}

@@ -1,0 +1,200 @@
+{
+  "project_name": {
+    "value": "CR 258 Extension",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "change_order_number": {
+    "value": "5",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "requested_by": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "description": {
+    "value": "4B.Third Party Accommodation. Third party requested work. This Change Order provides payment to the contractor for widening the eastbound pavement, adding a right turn lane/driveway into Liberty Hill's proposed High School",
+    "confidence": 0.769
+  },
+  "amount": {
+    "value": 539623.96,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 31,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.988
+  },
+  "needs_review": true,
+  "_meta": {
+    "review_reasons": [
+      "description: low confidence, 0.77 (a value was read but it is not in the document where its quote points)"
+    ],
+    "notes": [],
+    "fields": {
+      "project_name": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.667
+      },
+      "contract_number": {
+        "tier": "N1",
+        "support": [],
+        "notes": [],
+        "model_sure": null
+      },
+      "change_order_number": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.933
+      },
+      "date": {
+        "tier": "N1",
+        "support": [],
+        "notes": [
+          "only a signature date; not taken as the change order date"
+        ],
+        "model_sure": 0.5
+      },
+      "requested_by": {
+        "tier": "N1",
+        "support": [],
+        "notes": [],
+        "model_sure": null
+      },
+      "description": {
+        "tier": "C",
+        "support": [
+          "image"
+        ],
+        "notes": [
+          "a value was read but it is not in the document where its quote points"
+        ],
+        "model_sure": 0.8
+      },
+      "amount": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.933
+      },
+      "schedule_impact_days": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.9
+      },
+      "approval_status": {
+        "tier": "B",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.783
+      }
+    },
+    "checks": [
+      {
+        "name": "amount_in_range",
+        "ok": true,
+        "detail": "539623.96"
+      },
+      {
+        "name": "amount_sign_matches_wording",
+        "ok": true,
+        "detail": "read as increase, amount is 539623.96"
+      },
+      {
+        "name": "change_smaller_than_contract",
+        "ok": true,
+        "detail": "change 539623.96 against an original contract sum of 5,836,754.36"
+      },
+      {
+        "name": "days_in_range",
+        "ok": true,
+        "detail": "31"
+      },
+      {
+        "name": "change_order_number_shape",
+        "ok": true,
+        "detail": "5"
+      },
+      {
+        "name": "changes_something",
+        "ok": true,
+        "detail": "amount, schedule_impact_days, description"
+      }
+    ],
+    "document": {
+      "kind": "pdf",
+      "type": "change_order",
+      "pages": 6,
+      "pages_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "page_kinds": [
+        "digital",
+        "digital",
+        "digital",
+        "digital",
+        "digital",
+        "digital"
+      ]
+    },
+    "readings": [
+      "rules",
+      "text",
+      "image",
+      "transcript"
+    ],
+    "model": {
+      "model": "claude-haiku-5-5",
+      "output_mode": "json_schema",
+      "request_params": [
+        "reasoning_effort",
+        "max_completion_tokens"
+      ],
+      "calls": 0,
+      "cached": 4,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "calibration": "21 labelled documents (dev split), 2027-01-01"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Owen County Schools - Upgrades and Athletics",
+    "confidence": 0.988
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "change_order_number": {
+    "value": "16",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2026-01-07",
+    "confidence": 0.988
+  },
+  "requested_by": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "description": {
+    "value": "Proposal 17R - Rework existing sanitary line from football and baseball which was found to be connected to sanitary from old lift station in an improper way that would lead to clogs in the future.",
+    "confidence": 0.409
+  },
+  "amount": {
+    "value": 14802.03,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 0,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.988
+  },
+  "needs_review": true
+}

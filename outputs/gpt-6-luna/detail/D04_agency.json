@@ -1,0 +1,233 @@
+{
+  "project_name": {
+    "value": "Tri-County Regional Airport Hangar 6",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": "22-420-A",
+    "confidence": 0.997
+  },
+  "change_order_number": {
+    "value": "CO-03",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2023-08-14",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": "Marcus Bell, Project Engineer",
+    "confidence": 0.997
+  },
+  "description": {
+    "value": "Delete the specified vinyl wall covering in corridors 201 through 214; paint instead.",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": -286067.51,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 14,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.988
+  },
+  "needs_review": false,
+  "_meta": {
+    "review_reasons": [],
+    "notes": [],
+    "fields": {
+      "project_name": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.997
+      },
+      "contract_number": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.997
+      },
+      "change_order_number": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.997
+      },
+      "date": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.997
+      },
+      "requested_by": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.997
+      },
+      "description": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.997
+      },
+      "amount": {
+        "tier": "A",
+        "support": [
+          "image",
+          "math",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.997
+      },
+      "schedule_impact_days": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.997
+      },
+      "approval_status": {
+        "tier": "B",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.997
+      }
+    },
+    "checks": [
+      {
+        "name": "contract_sums_add_up",
+        "ok": true,
+        "detail": "24,392,628.97 + -286,067.51 vs new contract sum 24,106,561.46"
+      },
+      {
+        "name": "amount_in_range",
+        "ok": true,
+        "detail": "-286067.51"
+      },
+      {
+        "name": "amount_sign_matches_wording",
+        "ok": true,
+        "detail": "read as decrease, amount is -286067.51"
+      },
+      {
+        "name": "change_smaller_than_contract",
+        "ok": true,
+        "detail": "change -286067.51 against an original contract sum of 24,380,000.00"
+      },
+      {
+        "name": "days_in_range",
+        "ok": true,
+        "detail": "14"
+      },
+      {
+        "name": "date_in_range",
+        "ok": true,
+        "detail": "2023-08-14"
+      },
+      {
+        "name": "signed_on_or_after_date",
+        "ok": true,
+        "detail": "dated 2023-08-14, first signature 2023-08-16"
+      },
+      {
+        "name": "change_order_number_shape",
+        "ok": true,
+        "detail": "CO-03"
+      },
+      {
+        "name": "contract_number_shape",
+        "ok": true,
+        "detail": "22-420-A"
+      },
+      {
+        "name": "contract_and_change_order_numbers_differ",
+        "ok": true,
+        "detail": "22-420-A and CO-03"
+      },
+      {
+        "name": "owner_signed",
+        "ok": true,
+        "detail": "the owner signed"
+      },
+      {
+        "name": "changes_something",
+        "ok": true,
+        "detail": "amount, schedule_impact_days, description"
+      }
+    ],
+    "document": {
+      "kind": "pdf",
+      "type": "change_order",
+      "pages": 1,
+      "pages_read": [
+        1
+      ],
+      "page_kinds": [
+        "ocr_layer"
+      ]
+    },
+    "readings": [
+      "rules",
+      "text",
+      "image",
+      "transcript"
+    ],
+    "model": {
+      "model": "gpt-6-luna",
+      "output_mode": "json_schema",
+      "request_params": [
+        "reasoning_effort",
+        "temperature",
+        "max_completion_tokens"
+      ],
+      "calls": 0,
+      "cached": 4,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "calibration": "21 labelled documents (dev split), 2027-01-01"
+  }
+}

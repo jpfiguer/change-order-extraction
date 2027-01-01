@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Lakeshore Community Center Expansion",
+    "confidence": 0.988
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "change_order_number": {
+    "value": "08",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "requested_by": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "description": {
+    "value": "Upgrade the main switchboard from 1200A to 1600A as directed by the utility.",
+    "confidence": 0.988
+  },
+  "amount": {
+    "value": 242835.1,
+    "confidence": 0.988
+  },
+  "schedule_impact_days": {
+    "value": 5,
+    "confidence": 0.988
+  },
+  "approval_status": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "needs_review": false
+}

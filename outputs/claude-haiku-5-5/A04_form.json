@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Riverside Library Renovation",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": "C-24-0710",
+    "confidence": 0.997
+  },
+  "change_order_number": {
+    "value": "11",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2025-02-28",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": "Tom Gallagher, Project Engineer",
+    "confidence": 0.997
+  },
+  "description": {
+    "value": "Extend temporary shoring at the east retaining wall for an additional four weeks.",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": 398016.75,
+    "confidence": 0.988
+  },
+  "schedule_impact_days": {
+    "value": 21,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.988
+  },
+  "needs_review": false
+}

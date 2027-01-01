@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "contract_number": {
+    "value": "DE-AC09-09SR22505",
+    "confidence": 0.997
+  },
+  "change_order_number": {
+    "value": "0649",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "requested_by": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "description": {
+    "value": "A. The purpose of this modification is to correct the Local Use Value code from 0410254 to 0410255 as shown below",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "schedule_impact_days": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.988
+  },
+  "needs_review": true
+}

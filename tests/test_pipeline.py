@@ -140,8 +140,8 @@ def test_a_table_fitted_with_another_model_says_so():
     client = FakeClient(text=reading())
     client.model = "gpt-6-luna"
     result = pipeline.extract(pasted(), client, today=TODAY, tab=tab)
-    assert result.notes == ["the confidence table was fitted with some-other-model; this run uses gpt-6-luna "
-                            "and prints the starting values. `make fit` refits it"]
+    assert result.notes == ["no confidence table for gpt-6-luna yet (fitted so far: some-other-model); "
+                            "this run prints the starting values. `make fit` fits one"]
     out = result.as_dict(detail=True)
     assert out["project_name"]["confidence"] == confidence.PRIOR[result.fields["project_name"].tier]
     assert out["_meta"]["calibration"] == "provisional"

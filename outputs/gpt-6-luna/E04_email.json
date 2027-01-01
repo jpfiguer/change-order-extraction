@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Alder Street Reconstruction, Phase 2",
+    "confidence": 0.988
+  },
+  "contract_number": {
+    "value": "22-350-A",
+    "confidence": 0.988
+  },
+  "change_order_number": {
+    "value": "23",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2023-07-05",
+    "confidence": 0.988
+  },
+  "requested_by": {
+    "value": "Victor Lindqvist, Project Engineer",
+    "confidence": 0.997
+  },
+  "description": {
+    "value": "Install owner-requested card readers at six exterior doors, including conduit and wiring.",
+    "confidence": 0.988
+  },
+  "amount": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "schedule_impact_days": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.988
+  },
+  "needs_review": false
+}

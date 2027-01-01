@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Mesa Verde Clinic Tenant Improvement",
+    "confidence": 0.988
+  },
+  "contract_number": {
+    "value": "23-180-A",
+    "confidence": 0.988
+  },
+  "change_order_number": {
+    "value": "CO-07",
+    "confidence": 0.988
+  },
+  "date": {
+    "value": "2024-06-13",
+    "confidence": 0.988
+  },
+  "requested_by": {
+    "value": "Luis Ortega, Facilities Manager",
+    "confidence": 0.988
+  },
+  "description": {
+    "value": "Furnish and install additional 4-inch underslab drain line at gridlines C-4 to C-7 per RFI 112.",
+    "confidence": 0.988
+  },
+  "amount": {
+    "value": 32632.42,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 10,
+    "confidence": 0.988
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.988
+  },
+  "needs_review": false
+}

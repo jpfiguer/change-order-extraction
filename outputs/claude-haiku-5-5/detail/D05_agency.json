@@ -1,0 +1,222 @@
+{
+  "project_name": {
+    "value": "Summit Park Senior Housing",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": "C-25-0515",
+    "confidence": 0.997
+  },
+  "change_order_number": {
+    "value": "012",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "requested_by": {
+    "value": "Marcus Bell, Project Engineer",
+    "confidence": 0.997
+  },
+  "description": {
+    "value": "Reroute the storm drain around the existing duct bank conflict at station 12+40.",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": 143481.54,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 7,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.769
+  },
+  "needs_review": true,
+  "_meta": {
+    "review_reasons": [
+      "approval_status: low confidence, 0.77 (a signature cannot be made out)"
+    ],
+    "notes": [],
+    "fields": {
+      "project_name": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.933
+      },
+      "contract_number": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.963
+      },
+      "change_order_number": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.963
+      },
+      "date": {
+        "tier": "N1",
+        "support": [],
+        "notes": [
+          "only a signature date; not taken as the change order date"
+        ],
+        "model_sure": 0.6
+      },
+      "requested_by": {
+        "tier": "A",
+        "support": [
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.9
+      },
+      "description": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.933
+      },
+      "amount": {
+        "tier": "A",
+        "support": [
+          "image",
+          "math",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.933
+      },
+      "schedule_impact_days": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.933
+      },
+      "approval_status": {
+        "tier": "C",
+        "support": [
+          "image"
+        ],
+        "notes": [
+          "a signature cannot be made out"
+        ],
+        "model_sure": 0.717
+      }
+    },
+    "checks": [
+      {
+        "name": "contract_sums_add_up",
+        "ok": true,
+        "detail": "28,259,759.91 + 143,481.54 vs new contract sum 28,403,241.45"
+      },
+      {
+        "name": "amount_in_range",
+        "ok": true,
+        "detail": "143481.54"
+      },
+      {
+        "name": "amount_sign_matches_wording",
+        "ok": true,
+        "detail": "read as increase, amount is 143481.54"
+      },
+      {
+        "name": "change_smaller_than_contract",
+        "ok": true,
+        "detail": "change 143481.54 against an original contract sum of 28,200,000.00"
+      },
+      {
+        "name": "days_in_range",
+        "ok": true,
+        "detail": "7"
+      },
+      {
+        "name": "change_order_number_shape",
+        "ok": true,
+        "detail": "012"
+      },
+      {
+        "name": "contract_number_shape",
+        "ok": true,
+        "detail": "C-25-0515"
+      },
+      {
+        "name": "contract_and_change_order_numbers_differ",
+        "ok": true,
+        "detail": "C-25-0515 and 012"
+      },
+      {
+        "name": "owner_signed",
+        "ok": true,
+        "detail": "the owner signed"
+      },
+      {
+        "name": "changes_something",
+        "ok": true,
+        "detail": "amount, schedule_impact_days, description"
+      }
+    ],
+    "document": {
+      "kind": "pdf",
+      "type": "change_order",
+      "pages": 1,
+      "pages_read": [
+        1
+      ],
+      "page_kinds": [
+        "digital"
+      ]
+    },
+    "readings": [
+      "rules",
+      "text",
+      "image",
+      "transcript"
+    ],
+    "model": {
+      "model": "claude-haiku-5-5",
+      "output_mode": "json_schema",
+      "request_params": [
+        "reasoning_effort",
+        "max_completion_tokens"
+      ],
+      "calls": 0,
+      "cached": 4,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "calibration": "21 labelled documents (dev split), 2027-01-01"
+  }
+}

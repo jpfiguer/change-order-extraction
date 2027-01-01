@@ -80,9 +80,9 @@ def test_dotenv_is_read_and_the_model_is_called_through_the_real_sdk(doc):
     finally:
         server.close()
     out = json.loads(run.stdout)
-    # a table fitted with another model is said once on stderr; nothing else is
+    # that no table was fitted with this model is said once on stderr; nothing else is
     assert run.returncode == 0 and out["needs_review"] is False
-    assert [ln for ln in run.stderr.splitlines() if "confidence table was fitted with" not in ln] == []
+    assert [ln for ln in run.stderr.splitlines() if "no confidence table for" not in ln] == []
     assert out["_meta"]["model"]["model"] == "gpt-6-luna" and out["_meta"]["model"]["calls"] == 1
     assert server.requests[0]["messages"][1]["content"].count("Riverside Library Renovation") == 1
 

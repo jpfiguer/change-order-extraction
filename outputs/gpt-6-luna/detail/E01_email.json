@@ -1,0 +1,190 @@
+{
+  "project_name": {
+    "value": "Mesa Verde Clinic Tenant Improvement",
+    "confidence": 0.988
+  },
+  "contract_number": {
+    "value": "PW-2023-064",
+    "confidence": 0.988
+  },
+  "change_order_number": {
+    "value": "12",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2024-11-29",
+    "confidence": 0.988
+  },
+  "requested_by": {
+    "value": "Elena Sokolova, Owner's Representative",
+    "confidence": 0.997
+  },
+  "description": {
+    "value": "Add fire-rated access doors at twelve shaft locations shown on ASI-09.",
+    "confidence": 0.988
+  },
+  "amount": {
+    "value": 351918.6,
+    "confidence": 0.988
+  },
+  "schedule_impact_days": {
+    "value": 3,
+    "confidence": 0.988
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.988
+  },
+  "needs_review": false,
+  "_meta": {
+    "review_reasons": [],
+    "notes": [],
+    "fields": {
+      "project_name": {
+        "tier": "B",
+        "support": [
+          "text"
+        ],
+        "notes": [],
+        "model_sure": 0.99
+      },
+      "contract_number": {
+        "tier": "B",
+        "support": [
+          "text"
+        ],
+        "notes": [],
+        "model_sure": 0.99
+      },
+      "change_order_number": {
+        "tier": "A",
+        "support": [
+          "rules",
+          "text"
+        ],
+        "notes": [],
+        "model_sure": 0.99
+      },
+      "date": {
+        "tier": "B",
+        "support": [
+          "text"
+        ],
+        "notes": [],
+        "model_sure": 0.99
+      },
+      "requested_by": {
+        "tier": "A",
+        "support": [
+          "rules",
+          "text"
+        ],
+        "notes": [],
+        "model_sure": 0.99
+      },
+      "description": {
+        "tier": "B",
+        "support": [
+          "text"
+        ],
+        "notes": [],
+        "model_sure": 0.99
+      },
+      "amount": {
+        "tier": "B",
+        "support": [
+          "text"
+        ],
+        "notes": [],
+        "model_sure": 0.99
+      },
+      "schedule_impact_days": {
+        "tier": "B",
+        "support": [
+          "text"
+        ],
+        "notes": [],
+        "model_sure": 0.99
+      },
+      "approval_status": {
+        "tier": "B",
+        "support": [
+          "text"
+        ],
+        "notes": [],
+        "model_sure": 0.99
+      }
+    },
+    "checks": [
+      {
+        "name": "amount_in_range",
+        "ok": true,
+        "detail": "351918.6"
+      },
+      {
+        "name": "amount_sign_matches_wording",
+        "ok": true,
+        "detail": "read as increase, amount is 351918.6"
+      },
+      {
+        "name": "days_in_range",
+        "ok": true,
+        "detail": "3"
+      },
+      {
+        "name": "date_in_range",
+        "ok": true,
+        "detail": "2024-11-29"
+      },
+      {
+        "name": "change_order_number_shape",
+        "ok": true,
+        "detail": "12"
+      },
+      {
+        "name": "contract_number_shape",
+        "ok": true,
+        "detail": "PW-2023-064"
+      },
+      {
+        "name": "contract_and_change_order_numbers_differ",
+        "ok": true,
+        "detail": "PW-2023-064 and 12"
+      },
+      {
+        "name": "changes_something",
+        "ok": true,
+        "detail": "amount, schedule_impact_days, description"
+      }
+    ],
+    "document": {
+      "kind": "text",
+      "type": "change_order",
+      "pages": 1,
+      "pages_read": [
+        1
+      ],
+      "page_kinds": [
+        "digital"
+      ]
+    },
+    "readings": [
+      "rules",
+      "text"
+    ],
+    "model": {
+      "model": "gpt-6-luna",
+      "output_mode": "json_schema",
+      "request_params": [
+        "reasoning_effort",
+        "temperature",
+        "max_completion_tokens"
+      ],
+      "calls": 0,
+      "cached": 1,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "calibration": "21 labelled documents (dev split), 2027-01-01"
+  }
+}

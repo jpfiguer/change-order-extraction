@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Ashby Avenue Sewer Main Replacement",
+    "confidence": 0.988
+  },
+  "contract_number": {
+    "value": "2023-654",
+    "confidence": 0.988
+  },
+  "change_order_number": {
+    "value": "03",
+    "confidence": 0.988
+  },
+  "date": {
+    "value": "2024-05-14",
+    "confidence": 0.988
+  },
+  "requested_by": {
+    "value": "Owen Hartwell, Project Engineer",
+    "confidence": 0.988
+  },
+  "description": {
+    "value": "Repair damaged subgrade and place 6 inches of additional aggregate base at the parking lot.",
+    "confidence": 0.988
+  },
+  "amount": {
+    "value": 451242.95,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 14,
+    "confidence": 0.988
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.988
+  },
+  "needs_review": false
+}

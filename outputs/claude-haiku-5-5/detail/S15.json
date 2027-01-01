@@ -1,0 +1,224 @@
+{
+  "project_name": {
+    "value": "Belvedere Property Fence",
+    "confidence": 0.988
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "change_order_number": {
+    "value": "001",
+    "confidence": 0.988
+  },
+  "date": {
+    "value": "2024-11-06",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "description": {
+    "value": "Change Order #1 is for time extension only to address delays in issuance of Notice to Proceed while MOU was being negotiated. Contractor revised Construction Term is through December 31, 2024.",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": 0.0,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 182,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.988
+  },
+  "needs_review": true,
+  "_meta": {
+    "review_reasons": [
+      "single_change_order: 2 change orders in one file; only the first is reported"
+    ],
+    "notes": [],
+    "fields": {
+      "project_name": {
+        "tier": "B",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [
+          "a labelled value in the text differs"
+        ],
+        "model_sure": 0.867
+      },
+      "contract_number": {
+        "tier": "N1",
+        "support": [],
+        "notes": [],
+        "model_sure": 0.9
+      },
+      "change_order_number": {
+        "tier": "B",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [
+          "2 different labelled values in the document"
+        ],
+        "model_sure": 0.9
+      },
+      "date": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.917
+      },
+      "requested_by": {
+        "tier": "N1",
+        "support": [],
+        "notes": [],
+        "model_sure": 0.9
+      },
+      "description": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.883
+      },
+      "amount": {
+        "tier": "A",
+        "support": [
+          "image",
+          "math",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.867
+      },
+      "schedule_impact_days": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.9
+      },
+      "approval_status": {
+        "tier": "B",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.833
+      }
+    },
+    "checks": [
+      {
+        "name": "prior_sums_add_up",
+        "ok": true,
+        "detail": "199,400.00 + 0.00 vs 199,400.00 before this change order"
+      },
+      {
+        "name": "contract_sums_add_up",
+        "ok": true,
+        "detail": "199,400.00 + 0.00 vs new contract sum 199,400.00"
+      },
+      {
+        "name": "amount_in_range",
+        "ok": true,
+        "detail": "0.0"
+      },
+      {
+        "name": "amount_sign_matches_wording",
+        "ok": true,
+        "detail": "read as unchanged, amount is 0.0"
+      },
+      {
+        "name": "change_smaller_than_contract",
+        "ok": true,
+        "detail": "change 0.0 against an original contract sum of 199,400.00"
+      },
+      {
+        "name": "days_in_range",
+        "ok": true,
+        "detail": "182"
+      },
+      {
+        "name": "date_in_range",
+        "ok": true,
+        "detail": "2024-11-06"
+      },
+      {
+        "name": "change_order_number_shape",
+        "ok": true,
+        "detail": "001"
+      },
+      {
+        "name": "changes_something",
+        "ok": true,
+        "detail": "amount, schedule_impact_days, description"
+      },
+      {
+        "name": "single_change_order",
+        "ok": false,
+        "detail": "2 change orders in one file; only the first is reported"
+      }
+    ],
+    "document": {
+      "kind": "pdf",
+      "type": "change_order",
+      "pages": 4,
+      "pages_read": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "page_kinds": [
+        "digital",
+        "digital",
+        "digital",
+        "digital"
+      ]
+    },
+    "readings": [
+      "rules",
+      "text",
+      "image",
+      "transcript"
+    ],
+    "model": {
+      "model": "claude-haiku-5-5",
+      "output_mode": "json_schema",
+      "request_params": [
+        "reasoning_effort",
+        "max_completion_tokens"
+      ],
+      "calls": 0,
+      "cached": 4,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "calibration": "21 labelled documents (dev split), 2027-01-01"
+  }
+}

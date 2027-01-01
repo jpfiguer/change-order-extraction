@@ -115,6 +115,16 @@ def test_a_value_that_is_not_inside_its_own_quote_is_dropped():
     assert f["contract_number"].value is None and f["contract_number"].tier == "N2"
 
 
+def test_a_quote_that_stops_at_the_label_does_not_back_the_figure_behind_it():
+    # seen with a hosted model: it quoted the label line and the figure stood on the next one.
+    # following the page past the quote could take the next label's value, so the reading is dropped
+    short = found("$12,345.67", "This change order increases the contract sum by:")
+    f, _ = settle(view(amount=short, **no_sums()))
+    assert f["amount"].value is None and f["amount"].tier == "N2" and f["amount"].dropped
+    f, _ = settle(view(amount=short))
+    assert (f["amount"].value, f["amount"].tier) == (12345.67, "C")   # worked out from the printed sums, and flagged
+
+
 def test_a_field_the_document_does_not_have_is_a_clean_null():
     f, _ = settle(view(requested_by=found(None)))
     assert f["requested_by"].value is None and f["requested_by"].tier == "N1"

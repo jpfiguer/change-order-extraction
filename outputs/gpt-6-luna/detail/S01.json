@@ -1,0 +1,234 @@
+{
+  "project_name": {
+    "value": "WTP Chemical Building/Disinfection Improvements",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": "W.O. 15-10",
+    "confidence": 0.7
+  },
+  "change_order_number": {
+    "value": "8",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2016-12-29",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": null,
+    "confidence": 0.5
+  },
+  "description": {
+    "value": "See attached CPR’s (Change Proposal Request’s) No. 20, No. 30, No. 31",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": 60668.46,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 6,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.988
+  },
+  "needs_review": true,
+  "_meta": {
+    "review_reasons": [
+      "contract_number: low confidence, 0.70 (2 different labelled values in the document)",
+      "requested_by: null is doubtful, 0.50 (a labelled value shows in the text but the model did not take it)"
+    ],
+    "notes": [],
+    "fields": {
+      "project_name": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.997
+      },
+      "contract_number": {
+        "tier": "C",
+        "support": [
+          "image"
+        ],
+        "notes": [
+          "2 different labelled values in the document"
+        ],
+        "model_sure": 0.993
+      },
+      "change_order_number": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.997
+      },
+      "date": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.997
+      },
+      "requested_by": {
+        "tier": "N2",
+        "support": [],
+        "notes": [
+          "a labelled value shows in the text but the model did not take it"
+        ],
+        "model_sure": null
+      },
+      "description": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.997
+      },
+      "amount": {
+        "tier": "A",
+        "support": [
+          "image",
+          "math",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.997
+      },
+      "schedule_impact_days": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.997
+      },
+      "approval_status": {
+        "tier": "B",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.997
+      }
+    },
+    "checks": [
+      {
+        "name": "prior_sums_add_up",
+        "ok": true,
+        "detail": "6,904,700.00 + 495,932.23 vs 7,400,632.23 before this change order"
+      },
+      {
+        "name": "contract_sums_add_up",
+        "ok": true,
+        "detail": "7,400,632.23 + 60,668.46 vs new contract sum 7,461,300.69"
+      },
+      {
+        "name": "amount_in_range",
+        "ok": true,
+        "detail": "60668.46"
+      },
+      {
+        "name": "amount_sign_matches_wording",
+        "ok": true,
+        "detail": "read as increase, amount is 60668.46"
+      },
+      {
+        "name": "change_smaller_than_contract",
+        "ok": true,
+        "detail": "change 60668.46 against an original contract sum of 6,904,700.00"
+      },
+      {
+        "name": "days_in_range",
+        "ok": true,
+        "detail": "6"
+      },
+      {
+        "name": "date_in_range",
+        "ok": true,
+        "detail": "2016-12-29"
+      },
+      {
+        "name": "change_order_number_shape",
+        "ok": true,
+        "detail": "8"
+      },
+      {
+        "name": "contract_number_shape",
+        "ok": true,
+        "detail": "W.O. 15-10"
+      },
+      {
+        "name": "contract_and_change_order_numbers_differ",
+        "ok": true,
+        "detail": "W.O. 15-10 and 8"
+      },
+      {
+        "name": "changes_something",
+        "ok": true,
+        "detail": "amount, schedule_impact_days, description"
+      }
+    ],
+    "document": {
+      "kind": "pdf",
+      "type": "change_order",
+      "pages": 12,
+      "pages_read": [
+        1,
+        2,
+        4,
+        6,
+        8,
+        9
+      ],
+      "page_kinds": [
+        "digital",
+        "digital",
+        "digital",
+        "digital",
+        "digital",
+        "digital"
+      ]
+    },
+    "readings": [
+      "rules",
+      "text",
+      "image",
+      "transcript"
+    ],
+    "model": {
+      "model": "gpt-6-luna",
+      "output_mode": "json_schema",
+      "request_params": [
+        "reasoning_effort",
+        "temperature",
+        "max_completion_tokens"
+      ],
+      "calls": 0,
+      "cached": 4,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "calibration": "21 labelled documents (dev split), 2027-01-01"
+  }
+}

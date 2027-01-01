@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Summit Park Senior Housing",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": "PW-2025-030",
+    "confidence": 0.997
+  },
+  "change_order_number": {
+    "value": "013",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2026-09-12",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "description": {
+    "value": "Furnish and install additional 4-inch underslab drain line at gridlines C-4 to C-7 per RFI 112.",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": 12500.0,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.988
+  },
+  "needs_review": false
+}

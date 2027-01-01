@@ -1,7 +1,6 @@
 """the arithmetic behind the report, on made-up records. nothing here runs the pipeline."""
 
 import json
-from pathlib import Path
 
 import evaluate as ev
 import pytest
@@ -120,7 +119,7 @@ def test_a_crashed_document_counts_as_nine_nulls_and_a_flag():
 
     doc = {"id": "boom", "file": "samples/synthetic/E01_email.txt", "review": False, "unclear": [],
            "expect": {name: "x" for name in ev.FIELDS}}
-    rec = ev.run_one(doc, Boom(), confidence.table(Path("no-such-table.json")))
+    rec = ev.run_one(doc, Boom(), confidence.starting())
     assert rec["crashed"] == "RuntimeError: anything" and rec["needs_review"] is True
     assert {f["grade"] for f in rec["fields"].values()} == {"missed"} and {f["tier"] for f in rec["fields"].values()} == {"N2"}
     s = ev.summarise([record("ok", {"x": field()}), rec])

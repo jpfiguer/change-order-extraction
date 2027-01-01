@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Route 9 Culvert Rehabilitation",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": "C-23-0850",
+    "confidence": 0.997
+  },
+  "change_order_number": {
+    "value": "021",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2024-01-08",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": "Dana Whitfield, Facilities Manager",
+    "confidence": 0.997
+  },
+  "description": {
+    "value": "Delete the specified vinyl wall covering in corridors 201 through 214; paint instead.",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": -475705.88,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 5,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.988
+  },
+  "needs_review": false
+}

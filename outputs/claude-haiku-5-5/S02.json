@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Mile 6 W Road Project",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": "C-19-274-04-07",
+    "confidence": 0.997
+  },
+  "change_order_number": {
+    "value": "5",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2022-04-13",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": "Contractor",
+    "confidence": 0.997
+  },
+  "description": {
+    "value": "Various circumstances outside of the contractor's control prompted TCC to request a time extension to the contract. The various items ranged from utility conflicts to coordination with other entities.",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": 19600.0,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 69,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.409
+  },
+  "needs_review": true
+}

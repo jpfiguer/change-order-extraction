@@ -10,13 +10,12 @@ from co_extract.models import lenient_reading
 from co_extract.tiers import View
 
 TODAY = dt.date(2026, 12, 31)
-_table = confidence.table
 
 
 @pytest.fixture(autouse=True)
 def starting_values(monkeypatch, tmp_path):
     """the suite checks the starting values. a calibration.json fitted for some model stays out of it."""
-    monkeypatch.setattr(confidence, "table", lambda path=tmp_path / "no-table.json": _table(path))
+    monkeypatch.setattr(confidence, "TABLE", tmp_path / "calibration.json")
 
 
 @pytest.fixture(autouse=True)

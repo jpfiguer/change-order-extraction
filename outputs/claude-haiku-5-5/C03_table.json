@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Pine Hollow Water Treatment Plant Upgrade",
+    "confidence": 0.988
+  },
+  "contract_number": {
+    "value": "22-670-A",
+    "confidence": 0.988
+  },
+  "change_order_number": {
+    "value": "22",
+    "confidence": 0.988
+  },
+  "date": {
+    "value": "2023-12-31",
+    "confidence": 0.988
+  },
+  "requested_by": {
+    "value": "Victor Lindqvist, Owner's Representative",
+    "confidence": 0.988
+  },
+  "description": {
+    "value": "Repair damaged subgrade and place 6 inches of additional aggregate base at the parking lot.",
+    "confidence": 0.988
+  },
+  "amount": {
+    "value": 146177.29,
+    "confidence": 0.988
+  },
+  "schedule_impact_days": {
+    "value": 14,
+    "confidence": 0.988
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.988
+  },
+  "needs_review": false
+}

@@ -1,0 +1,190 @@
+{
+  "project_name": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "contract_number": {
+    "value": "DE-AC09-09SR22505",
+    "confidence": 0.997
+  },
+  "change_order_number": {
+    "value": "0649",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "requested_by": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "description": {
+    "value": "A. The purpose of this modification is to correct the Local Use Value code from 0410254 to 0410255 as shown below",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "schedule_impact_days": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.988
+  },
+  "needs_review": true,
+  "_meta": {
+    "review_reasons": [
+      "single_change_order: 3 change orders in one file; only the first is reported"
+    ],
+    "notes": [],
+    "fields": {
+      "project_name": {
+        "tier": "N1",
+        "support": [],
+        "notes": [],
+        "model_sure": 0.9
+      },
+      "contract_number": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.817
+      },
+      "change_order_number": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.817
+      },
+      "date": {
+        "tier": "N1",
+        "support": [],
+        "notes": [
+          "only a signature date; not taken as the change order date"
+        ],
+        "model_sure": 0.6
+      },
+      "requested_by": {
+        "tier": "N1",
+        "support": [],
+        "notes": [],
+        "model_sure": 0.9
+      },
+      "description": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.9
+      },
+      "amount": {
+        "tier": "N1",
+        "support": [],
+        "notes": [],
+        "model_sure": 0.8
+      },
+      "schedule_impact_days": {
+        "tier": "N1",
+        "support": [],
+        "notes": [],
+        "model_sure": 0.9
+      },
+      "approval_status": {
+        "tier": "B",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.833
+      }
+    },
+    "checks": [
+      {
+        "name": "change_order_number_shape",
+        "ok": true,
+        "detail": "0649"
+      },
+      {
+        "name": "contract_number_shape",
+        "ok": true,
+        "detail": "DE-AC09-09SR22505"
+      },
+      {
+        "name": "contract_and_change_order_numbers_differ",
+        "ok": true,
+        "detail": "DE-AC09-09SR22505 and 0649"
+      },
+      {
+        "name": "owner_signed",
+        "ok": true,
+        "detail": "the owner signed"
+      },
+      {
+        "name": "changes_something",
+        "ok": true,
+        "detail": "description"
+      },
+      {
+        "name": "single_change_order",
+        "ok": false,
+        "detail": "3 change orders in one file; only the first is reported"
+      }
+    ],
+    "document": {
+      "kind": "pdf",
+      "type": "change_order",
+      "pages": 21,
+      "pages_read": [
+        1,
+        3,
+        9,
+        19,
+        20,
+        21
+      ],
+      "page_kinds": [
+        "ocr_layer",
+        "digital",
+        "digital",
+        "digital",
+        "digital",
+        "digital"
+      ]
+    },
+    "readings": [
+      "rules",
+      "text",
+      "image",
+      "transcript"
+    ],
+    "model": {
+      "model": "claude-haiku-5-5",
+      "output_mode": "json_schema",
+      "request_params": [
+        "reasoning_effort",
+        "max_completion_tokens"
+      ],
+      "calls": 0,
+      "cached": 4,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "calibration": "21 labelled documents (dev split), 2027-01-01"
+  }
+}

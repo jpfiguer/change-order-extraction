@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Mesa Verde Clinic Tenant Improvement",
+    "confidence": 0.988
+  },
+  "contract_number": {
+    "value": "PW-2023-064",
+    "confidence": 0.988
+  },
+  "change_order_number": {
+    "value": "12",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2024-11-29",
+    "confidence": 0.988
+  },
+  "requested_by": {
+    "value": "Elena Sokolova, Owner's Representative",
+    "confidence": 0.997
+  },
+  "description": {
+    "value": "Add fire-rated access doors at twelve shaft locations shown on ASI-09.",
+    "confidence": 0.988
+  },
+  "amount": {
+    "value": 351918.6,
+    "confidence": 0.988
+  },
+  "schedule_impact_days": {
+    "value": 3,
+    "confidence": 0.988
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.988
+  },
+  "needs_review": false
+}

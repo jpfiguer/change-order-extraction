@@ -1,0 +1,201 @@
+{
+  "project_name": {
+    "value": "Tri-County Regional Airport Hangar 6",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": "PW-2025-057",
+    "confidence": 0.997
+  },
+  "change_order_number": {
+    "value": "12",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2026-05-28",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "description": {
+    "value": "Replace corroded steel lintels at the north elevation and repoint adjacent brick.",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": 296904.79,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.988
+  },
+  "needs_review": false,
+  "_meta": {
+    "review_reasons": [],
+    "notes": [],
+    "fields": {
+      "project_name": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.85
+      },
+      "contract_number": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text"
+        ],
+        "notes": [
+          "a value was read but it is not in the document where its quote points"
+        ],
+        "model_sure": 0.817
+      },
+      "change_order_number": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.877
+      },
+      "date": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.917
+      },
+      "requested_by": {
+        "tier": "N1",
+        "support": [],
+        "notes": [],
+        "model_sure": null
+      },
+      "description": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.933
+      },
+      "amount": {
+        "tier": "A",
+        "support": [
+          "image",
+          "math",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.867
+      },
+      "schedule_impact_days": {
+        "tier": "N1",
+        "support": [],
+        "notes": [],
+        "model_sure": null
+      },
+      "approval_status": {
+        "tier": "B",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.867
+      }
+    },
+    "checks": [
+      {
+        "name": "contract_sums_add_up",
+        "ok": true,
+        "detail": "9,189,178.43 + 296,904.79 vs new contract sum 9,486,083.22"
+      },
+      {
+        "name": "amount_in_range",
+        "ok": true,
+        "detail": "296904.79"
+      },
+      {
+        "name": "date_in_range",
+        "ok": true,
+        "detail": "2026-05-28"
+      },
+      {
+        "name": "signed_on_or_after_date",
+        "ok": true,
+        "detail": "dated 2026-05-28, first signature 2026-05-30"
+      },
+      {
+        "name": "change_order_number_shape",
+        "ok": true,
+        "detail": "12"
+      },
+      {
+        "name": "contract_number_shape",
+        "ok": true,
+        "detail": "PW-2025-057"
+      },
+      {
+        "name": "contract_and_change_order_numbers_differ",
+        "ok": true,
+        "detail": "PW-2025-057 and 12"
+      },
+      {
+        "name": "changes_something",
+        "ok": true,
+        "detail": "amount, description"
+      }
+    ],
+    "document": {
+      "kind": "pdf",
+      "type": "change_order",
+      "pages": 1,
+      "pages_read": [
+        1
+      ],
+      "page_kinds": [
+        "digital"
+      ]
+    },
+    "readings": [
+      "rules",
+      "text",
+      "image",
+      "transcript"
+    ],
+    "model": {
+      "model": "claude-haiku-5-5",
+      "output_mode": "json_schema",
+      "request_params": [
+        "reasoning_effort",
+        "max_completion_tokens"
+      ],
+      "calls": 0,
+      "cached": 4,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "calibration": "21 labelled documents (dev split), 2027-01-01"
+  }
+}

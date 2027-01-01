@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "CR 258 Extension",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "change_order_number": {
+    "value": "5",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "requested_by": {
+    "value": "LHISD",
+    "confidence": 0.7
+  },
+  "description": {
+    "value": "This Change Order provides payment to the contractor for additional work requested by LHISD. The contractor will widen CR 258 along the eastbound roadway, add a right turn lane with new entrance to the proposed High School, and relocate a portion of the Georgetown water line that is located under the proposed High School entrance.",
+    "confidence": 0.409
+  },
+  "amount": {
+    "value": 539623.96,
+    "confidence": 0.409
+  },
+  "schedule_impact_days": {
+    "value": 31,
+    "confidence": 0.988
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.988
+  },
+  "needs_review": true
+}

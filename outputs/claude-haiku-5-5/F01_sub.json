@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Old Mill Pedestrian Bridge",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": "23-205-A",
+    "confidence": 0.997
+  },
+  "change_order_number": {
+    "value": "07",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2024-06-17",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": "Owen Hartwell, Owner's Representative",
+    "confidence": 0.997
+  },
+  "description": {
+    "value": "Reroute the storm drain around the existing duct bank conflict at station 12+40.",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": 446198.97,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 3,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.988
+  },
+  "needs_review": false
+}

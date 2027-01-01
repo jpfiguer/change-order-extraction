@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Belvedere Property Fence",
+    "confidence": 0.409
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "change_order_number": {
+    "value": "001",
+    "confidence": 0.988
+  },
+  "date": {
+    "value": "2024-11-06",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "description": {
+    "value": "Change Order #1 is for time extension only to address delays in issuance of Notice to Proceed while MOU was being negotiated.",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": 0.0,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 182,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.988
+  },
+  "needs_review": true
+}

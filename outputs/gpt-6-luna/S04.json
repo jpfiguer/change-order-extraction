@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "County Road Seal Coat FY 24",
+    "confidence": 0.409
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "change_order_number": {
+    "value": "1",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "requested_by": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "description": {
+    "value": "Miscellaneous Changes In Site Conditions",
+    "confidence": 0.988
+  },
+  "amount": {
+    "value": -92418.55,
+    "confidence": 0.409
+  },
+  "schedule_impact_days": {
+    "value": 0,
+    "confidence": 0.988
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.988
+  },
+  "needs_review": true
+}

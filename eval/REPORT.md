@@ -2,6 +2,297 @@
 
 Written by `eval/evaluate.py` from the files in `eval/results/`. Nothing here is typed by hand.
 
+## claude-haiku-5-5
+
+Run on 2027-01-01. Output mode `json_schema`. 223 model requests, 1,498,161 tokens in, 430,197 out, 27 s per document on average. At most 6 pages read per file.
+Confidence table: 21 labelled documents (dev split), 2027-01-01, fitted with claude-haiku-5-5.
+
+Documents: 16 public, 48 synthetic. Labels checked by a person or generated together with the document: 48; not yet checked: 16.
+
+### Held-out documents (kept out of the fit of the confidence table)
+
+27 documents, 239 scored fields. Field accuracy 100.0% (95% interval 100.0% to 100.0%).
+
+| field | right | wrong value | made up | missed |
+|---|---|---|---|---|
+| project_name | 27/27 | 0 | 0 | 0 |
+| contract_number | 27/27 | 0 | 0 | 0 |
+| change_order_number | 26/26 | 0 | 0 | 0 |
+| date | 27/27 | 0 | 0 | 0 |
+| requested_by | 27/27 | 0 | 0 | 0 |
+| description | 27/27 | 0 | 0 | 0 |
+| amount | 25/25 | 0 | 0 | 0 |
+| schedule_impact_days | 27/27 | 0 | 0 | 0 |
+| approval_status | 26/26 | 0 | 0 | 0 |
+
+Does the confidence mean something? Each row is one kind of evidence; `stated` is the number the output carries.
+
+| tier | fields | right | measured | 95% interval | stated |
+|---|---|---|---|---|---|
+| A | 159 | 159 | 100.0% | 97.6% to 100.0% | 0.997 |
+| B | 64 | 64 | 100.0% | 94.3% to 100.0% | 0.988 |
+| D | 1 | 1 | 100.0% | 20.7% to 100.0% | 0.409 |
+| N1 | 15 | 15 | 100.0% | 79.6% to 100.0% | 0.963 |
+
+- Mean gap between stated and measured, weighted by fields: 1.0%.
+- Ranking: AUROC of our confidence n/a over all 239 fields, 0 of them wrong (0.5 is a coin, 1.0 is perfect). On the 230 fields where the model gave its own `sure`, 0 of them wrong: ours n/a, the model's n/a.
+
+| keep fields with confidence at least | fields kept | of those wrong |
+|---|---|---|
+| 0.997 | 159 (67%) | 0 |
+| 0.988 | 223 (93%) | 0 |
+| 0.963 | 238 (100%) | 0 |
+| 0.409 | 239 (100%) | 0 |
+
+Review decision: 19 of 27 documents went through without review.
+- Silent errors (a wrong field in a document that was not flagged): 0 fields, in 0 of 19 accepted documents. With this sample, the share of accepted documents that carry one could be as high as 14.6% (95% upper limit).
+- Documents flagged with a wrong or missing field, so the flag did its job: 0.
+- False flags (every field right, flagged anyway): 4 of 23 clean documents.
+  - E02: is_a_change_order: this does not look like a change order
+  - E04: is_a_change_order: this does not look like a change order
+  - E06: is_a_change_order: this does not look like a change order
+  - E08: is_a_change_order: this does not look like a change order
+- Missed flags (labelled as needing a person, not flagged): 0 of 4.
+
+### Development documents (the confidence table is fitted here)
+
+21 documents, 177 scored fields. Field accuracy 100.0% (95% interval 100.0% to 100.0%).
+
+| field | right | wrong value | made up | missed |
+|---|---|---|---|---|
+| project_name | 20/20 | 0 | 0 | 0 |
+| contract_number | 20/20 | 0 | 0 | 0 |
+| change_order_number | 19/19 | 0 | 0 | 0 |
+| date | 20/20 | 0 | 0 | 0 |
+| requested_by | 20/20 | 0 | 0 | 0 |
+| description | 20/20 | 0 | 0 | 0 |
+| amount | 20/20 | 0 | 0 | 0 |
+| schedule_impact_days | 20/20 | 0 | 0 | 0 |
+| approval_status | 18/18 | 0 | 0 | 0 |
+
+Does the confidence mean something? Each row is one kind of evidence; `stated` is the number the output carries.
+
+| tier | fields | right | measured | 95% interval | stated |
+|---|---|---|---|---|---|
+| A | 92 | 92 | 100.0% | 96.0% to 100.0% | 0.997 |
+| B | 72 | 72 | 100.0% | 94.9% to 100.0% | 0.988 |
+| C | 3 | 3 | 100.0% | 43.8% to 100.0% | 0.769 |
+| D | 1 | 1 | 100.0% | 20.7% to 100.0% | 0.409 |
+| N1 | 9 | 9 | 100.0% | 70.1% to 100.0% | 0.963 |
+
+- Mean gap between stated and measured, weighted by fields: 1.6%.
+- Ranking: AUROC of our confidence n/a over all 177 fields, 0 of them wrong (0.5 is a coin, 1.0 is perfect). On the 172 fields where the model gave its own `sure`, 0 of them wrong: ours n/a, the model's n/a.
+
+| keep fields with confidence at least | fields kept | of those wrong |
+|---|---|---|
+| 0.997 | 92 (52%) | 0 |
+| 0.988 | 164 (93%) | 0 |
+| 0.963 | 173 (98%) | 0 |
+| 0.769 | 176 (99%) | 0 |
+| 0.409 | 177 (100%) | 0 |
+
+Review decision: 13 of 21 documents went through without review.
+- Silent errors (a wrong field in a document that was not flagged): 0 fields, in 0 of 13 accepted documents. With this sample, the share of accepted documents that carry one could be as high as 20.6% (95% upper limit).
+- Documents flagged with a wrong or missing field, so the flag did its job: 0.
+- False flags (every field right, flagged anyway): 5 of 18 clean documents.
+  - A09: approval_status: low confidence, 0.77 (a signature cannot be made out)
+  - B03: requested_by: low confidence, 0.77
+  - C07: amount: low confidence, 0.41 (a labelled value in the text differs)
+  - D05: approval_status: low confidence, 0.77 (a signature cannot be made out)
+  - E01: is_a_change_order: this does not look like a change order
+- Missed flags (labelled as needing a person, not flagged): 0 of 3.
+
+### Documents whose labels nobody has checked yet (not counted above)
+
+16 documents, 120 scored fields. Field accuracy 100.0% (95% interval 100.0% to 100.0%).
+
+| field | right | wrong value | made up | missed |
+|---|---|---|---|---|
+| project_name | 13/13 | 0 | 0 | 0 |
+| contract_number | 12/12 | 0 | 0 | 0 |
+| change_order_number | 15/15 | 0 | 0 | 0 |
+| date | 10/10 | 0 | 0 | 0 |
+| requested_by | 11/11 | 0 | 0 | 0 |
+| description | 15/15 | 0 | 0 | 0 |
+| amount | 15/15 | 0 | 0 | 0 |
+| schedule_impact_days | 15/15 | 0 | 0 | 0 |
+| approval_status | 14/14 | 0 | 0 | 0 |
+
+Does the confidence mean something? Each row is one kind of evidence; `stated` is the number the output carries.
+
+| tier | fields | right | measured | 95% interval | stated |
+|---|---|---|---|---|---|
+| A | 65 | 65 | 100.0% | 94.4% to 100.0% | 0.997 |
+| B | 29 | 29 | 100.0% | 88.3% to 100.0% | 0.988 |
+| C | 3 | 3 | 100.0% | 43.8% to 100.0% | 0.769 |
+| D | 3 | 3 | 100.0% | 43.8% to 100.0% | 0.409 |
+| N1 | 20 | 20 | 100.0% | 83.9% to 100.0% | 0.963 |
+
+- Mean gap between stated and measured, weighted by fields: 3.1%.
+- Ranking: AUROC of our confidence n/a over all 120 fields, 0 of them wrong (0.5 is a coin, 1.0 is perfect). On the 108 fields where the model gave its own `sure`, 0 of them wrong: ours n/a, the model's n/a.
+
+| keep fields with confidence at least | fields kept | of those wrong |
+|---|---|---|
+| 0.997 | 65 (54%) | 0 |
+| 0.988 | 94 (78%) | 0 |
+| 0.963 | 114 (95%) | 0 |
+| 0.769 | 117 (98%) | 0 |
+| 0.409 | 120 (100%) | 0 |
+
+Review decision: 7 of 16 documents went through without review.
+- Silent errors (a wrong field in a document that was not flagged): 0 fields, in 0 of 7 accepted documents. With this sample, the share of accepted documents that carry one could be as high as 34.8% (95% upper limit).
+- Documents flagged with a wrong or missing field, so the flag did its job: 0.
+- False flags (every field right, flagged anyway): 7 of 14 clean documents.
+  - S01: requested_by: null is doubtful, 0.50 (a labelled value shows in the text but the model did not take it)
+  - S03: description: low confidence, 0.77 (a value was read but it is not in the document where its quote points)
+  - S04: amount: low confidence, 0.41 (the wording says increase; the model read it as decreasing)
+  - S08: description: low confidence, 0.41 (a value was read but it is not in the document where its quote points)
+  - S11: description: low confidence, 0.41 (readings disagree)
+  - S14: project_name: low confidence, 0.77 (a value was read but it is not in the document where its quote points); date: low confidence, 0.77 (a date was read but could not be parsed); approval_status: low confidence, 0.77 (a signature cannot be made out)
+  - S15: single_change_order: 2 change orders in one file; only the first is reported
+- Missed flags (labelled as needing a person, not flagged): 0 of 2.
+
+## gpt-6-luna
+
+Run on 2027-01-01. Output mode `json_schema`. 215 model requests, 1,012,009 tokens in, 156,877 out, 17 s per document on average. At most 6 pages read per file.
+Confidence table: 21 labelled documents (dev split), 2027-01-01, fitted with gpt-6-luna.
+
+Documents: 16 public, 48 synthetic. Labels checked by a person or generated together with the document: 48; not yet checked: 16.
+
+### Held-out documents (kept out of the fit of the confidence table)
+
+27 documents, 239 scored fields. Field accuracy 100.0% (95% interval 100.0% to 100.0%).
+
+| field | right | wrong value | made up | missed |
+|---|---|---|---|---|
+| project_name | 27/27 | 0 | 0 | 0 |
+| contract_number | 27/27 | 0 | 0 | 0 |
+| change_order_number | 26/26 | 0 | 0 | 0 |
+| date | 27/27 | 0 | 0 | 0 |
+| requested_by | 27/27 | 0 | 0 | 0 |
+| description | 27/27 | 0 | 0 | 0 |
+| amount | 25/25 | 0 | 0 | 0 |
+| schedule_impact_days | 27/27 | 0 | 0 | 0 |
+| approval_status | 26/26 | 0 | 0 | 0 |
+
+Does the confidence mean something? Each row is one kind of evidence; `stated` is the number the output carries.
+
+| tier | fields | right | measured | 95% interval | stated |
+|---|---|---|---|---|---|
+| A | 158 | 158 | 100.0% | 97.6% to 100.0% | 0.997 |
+| B | 65 | 65 | 100.0% | 94.4% to 100.0% | 0.988 |
+| D | 1 | 1 | 100.0% | 20.7% to 100.0% | 0.409 |
+| N1 | 15 | 15 | 100.0% | 79.6% to 100.0% | 0.963 |
+
+- Mean gap between stated and measured, weighted by fields: 1.0%.
+- Ranking: AUROC of our confidence n/a over all 239 fields, 0 of them wrong (0.5 is a coin, 1.0 is perfect). On the 235 fields where the model gave its own `sure`, 0 of them wrong: ours n/a, the model's n/a.
+
+| keep fields with confidence at least | fields kept | of those wrong |
+|---|---|---|
+| 0.997 | 158 (66%) | 0 |
+| 0.988 | 223 (93%) | 0 |
+| 0.963 | 238 (100%) | 0 |
+| 0.409 | 239 (100%) | 0 |
+
+Review decision: 23 of 27 documents went through without review.
+- Silent errors (a wrong field in a document that was not flagged): 0 fields, in 0 of 23 accepted documents. With this sample, the share of accepted documents that carry one could be as high as 12.2% (95% upper limit).
+- Documents flagged with a wrong or missing field, so the flag did its job: 0.
+- False flags (every field right, flagged anyway): 0 of 23 clean documents.
+- Missed flags (labelled as needing a person, not flagged): 0 of 4.
+
+### Development documents (the confidence table is fitted here)
+
+21 documents, 177 scored fields. Field accuracy 100.0% (95% interval 100.0% to 100.0%).
+
+| field | right | wrong value | made up | missed |
+|---|---|---|---|---|
+| project_name | 20/20 | 0 | 0 | 0 |
+| contract_number | 20/20 | 0 | 0 | 0 |
+| change_order_number | 19/19 | 0 | 0 | 0 |
+| date | 20/20 | 0 | 0 | 0 |
+| requested_by | 20/20 | 0 | 0 | 0 |
+| description | 20/20 | 0 | 0 | 0 |
+| amount | 20/20 | 0 | 0 | 0 |
+| schedule_impact_days | 20/20 | 0 | 0 | 0 |
+| approval_status | 18/18 | 0 | 0 | 0 |
+
+Does the confidence mean something? Each row is one kind of evidence; `stated` is the number the output carries.
+
+| tier | fields | right | measured | 95% interval | stated |
+|---|---|---|---|---|---|
+| A | 93 | 93 | 100.0% | 96.0% to 100.0% | 0.997 |
+| B | 74 | 74 | 100.0% | 95.1% to 100.0% | 0.988 |
+| D | 1 | 1 | 100.0% | 20.7% to 100.0% | 0.409 |
+| N1 | 9 | 9 | 100.0% | 70.1% to 100.0% | 0.963 |
+
+- Mean gap between stated and measured, weighted by fields: 1.2%.
+- Ranking: AUROC of our confidence n/a over all 177 fields, 0 of them wrong (0.5 is a coin, 1.0 is perfect). On the 174 fields where the model gave its own `sure`, 0 of them wrong: ours n/a, the model's n/a.
+
+| keep fields with confidence at least | fields kept | of those wrong |
+|---|---|---|
+| 0.997 | 93 (53%) | 0 |
+| 0.988 | 167 (94%) | 0 |
+| 0.963 | 176 (99%) | 0 |
+| 0.409 | 177 (100%) | 0 |
+
+Review decision: 17 of 21 documents went through without review.
+- Silent errors (a wrong field in a document that was not flagged): 0 fields, in 0 of 17 accepted documents. With this sample, the share of accepted documents that carry one could be as high as 16.2% (95% upper limit).
+- Documents flagged with a wrong or missing field, so the flag did its job: 0.
+- False flags (every field right, flagged anyway): 1 of 18 clean documents.
+  - C07: amount: low confidence, 0.41 (a labelled value in the text differs)
+- Missed flags (labelled as needing a person, not flagged): 0 of 3.
+
+### Documents whose labels nobody has checked yet (not counted above)
+
+16 documents, 120 scored fields. Field accuracy 99.2% (95% interval 97.2% to 100.0%).
+
+| field | right | wrong value | made up | missed |
+|---|---|---|---|---|
+| project_name | 13/13 | 0 | 0 | 0 |
+| contract_number | 12/12 | 0 | 0 | 0 |
+| change_order_number | 15/15 | 0 | 0 | 0 |
+| date | 10/10 | 0 | 0 | 0 |
+| requested_by | 11/11 | 0 | 0 | 0 |
+| description | 14/15 | 1 | 0 | 0 |
+| amount | 15/15 | 0 | 0 | 0 |
+| schedule_impact_days | 15/15 | 0 | 0 | 0 |
+| approval_status | 14/14 | 0 | 0 | 0 |
+
+Does the confidence mean something? Each row is one kind of evidence; `stated` is the number the output carries.
+
+| tier | fields | right | measured | 95% interval | stated |
+|---|---|---|---|---|---|
+| A | 60 | 60 | 100.0% | 94.0% to 100.0% | 0.997 |
+| B | 27 | 27 | 100.0% | 87.5% to 100.0% | 0.988 |
+| C | 3 | 3 | 100.0% | 43.8% to 100.0% | 0.70 |
+| D | 10 | 9 | 90.0% | 59.6% to 98.2% | 0.409 |
+| N1 | 20 | 20 | 100.0% | 83.9% to 100.0% | 0.963 |
+
+- Mean gap between stated and measured, weighted by fields: 5.9%.
+- Ranking: AUROC of our confidence 0.962 over all 120 fields, 1 of them wrong (0.5 is a coin, 1.0 is perfect). On the 118 fields where the model gave its own `sure`, 1 of them wrong: ours 0.962, the model's 0.671.
+
+| keep fields with confidence at least | fields kept | of those wrong |
+|---|---|---|
+| 0.997 | 60 (50%) | 0 |
+| 0.988 | 87 (72%) | 0 |
+| 0.963 | 107 (89%) | 0 |
+| 0.70 | 110 (92%) | 0 |
+| 0.409 | 120 (100%) | 1 |
+
+Review decision: 5 of 16 documents went through without review.
+- Silent errors (a wrong field in a document that was not flagged): 0 fields, in 0 of 5 accepted documents. With this sample, the share of accepted documents that carry one could be as high as 45.1% (95% upper limit).
+- Documents flagged with a wrong or missing field, so the flag did its job: 1.
+- False flags (every field right, flagged anyway): 8 of 14 clean documents.
+  - S01: contract_number: low confidence, 0.70 (2 different labelled values in the document); requested_by: null is doubtful, 0.50 (a labelled value shows in the text but the model did not take it)
+  - S04: amount_sign_matches_wording: read as increase, amount is -92418.55; project_name: low confidence, 0.41 (readings disagree); amount: low confidence, 0.41 (check failed: amount_sign_matches_wording)
+  - S05: status_matches_signatures: the document states a status that its signature blocks do not support; approval_status: low confidence, 0.41 (the stated status and the signature blocks do not match)
+  - S06: amount_sign_matches_wording: read as increase, amount is -3365.65; signed_on_or_after_date: dated 2017-09-19, first signature 2017-08-16; date: low confidence, 0.41 (check failed: signed_on_or_after_date)
+  - S11: project_name: low confidence, 0.70 (a value was read but it is not in the document where its quote points); description: low confidence, 0.41 (readings disagree)
+  - S13: description: low confidence, 0.41 (readings disagree)
+  - S14: requested_by: low confidence, 0.70
+  - S15: project_name: low confidence, 0.41 (a labelled value in the text differs)
+- Missed flags (labelled as needing a person, not flagged): 0 of 2.
+
 ## qwen3.5:4b-ctx16k
 
 Run on 2026-12-31. Output mode `text`. 245 model requests, all answered from the response cache of an earlier run: no token count or timing for this one. At most 2 pages read per file.

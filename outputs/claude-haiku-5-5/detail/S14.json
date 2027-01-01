@@ -1,0 +1,231 @@
+{
+  "project_name": {
+    "value": "Lyons Road S. of LWDD L-38 Canal to West Atlantic Avenue",
+    "confidence": 0.769
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "change_order_number": {
+    "value": "1",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2021-06-07",
+    "confidence": 0.769
+  },
+  "requested_by": {
+    "value": "John Kopelakis",
+    "confidence": 0.997
+  },
+  "description": {
+    "value": "Add 47-day time extension to allow FP&L to relocate existing power poles at Station 640+00 to 643+00 Left Roadway Lyons Road and Station 173+/- Left Roadway Farmers Road (Utility Work)",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": 0.0,
+    "confidence": 0.988
+  },
+  "schedule_impact_days": {
+    "value": 47,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.769
+  },
+  "needs_review": true,
+  "_meta": {
+    "review_reasons": [
+      "project_name: low confidence, 0.77 (a value was read but it is not in the document where its quote points)",
+      "date: low confidence, 0.77 (a date was read but could not be parsed)",
+      "approval_status: low confidence, 0.77 (a signature cannot be made out)"
+    ],
+    "notes": [],
+    "fields": {
+      "project_name": {
+        "tier": "C",
+        "support": [
+          "image"
+        ],
+        "notes": [
+          "a value was read but it is not in the document where its quote points"
+        ],
+        "model_sure": 0.733
+      },
+      "contract_number": {
+        "tier": "N1",
+        "support": [],
+        "notes": [],
+        "model_sure": 0.7
+      },
+      "change_order_number": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.917
+      },
+      "date": {
+        "tier": "C",
+        "support": [
+          "transcript"
+        ],
+        "notes": [
+          "a date was read but could not be parsed"
+        ],
+        "model_sure": 0.533
+      },
+      "requested_by": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.667
+      },
+      "description": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.867
+      },
+      "amount": {
+        "tier": "B",
+        "support": [
+          "image",
+          "math",
+          "text",
+          "transcript"
+        ],
+        "notes": [
+          "a labelled value in the text differs"
+        ],
+        "model_sure": 0.883
+      },
+      "schedule_impact_days": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.9
+      },
+      "approval_status": {
+        "tier": "C",
+        "support": [
+          "image"
+        ],
+        "notes": [
+          "a signature cannot be made out"
+        ],
+        "model_sure": 0.6
+      }
+    },
+    "checks": [
+      {
+        "name": "prior_sums_add_up",
+        "ok": true,
+        "detail": "9,823,244.20 + 0.00 vs 9,823,244.20 before this change order"
+      },
+      {
+        "name": "contract_sums_add_up",
+        "ok": true,
+        "detail": "9,823,244.20 + 0.00 vs new contract sum 9,823,244.20"
+      },
+      {
+        "name": "amount_in_range",
+        "ok": true,
+        "detail": "0.0"
+      },
+      {
+        "name": "amount_sign_matches_wording",
+        "ok": true,
+        "detail": "read as unchanged, amount is 0.0"
+      },
+      {
+        "name": "change_smaller_than_contract",
+        "ok": true,
+        "detail": "change 0.0 against an original contract sum of 9,823,244.20"
+      },
+      {
+        "name": "days_in_range",
+        "ok": true,
+        "detail": "47"
+      },
+      {
+        "name": "date_in_range",
+        "ok": true,
+        "detail": "2021-06-07"
+      },
+      {
+        "name": "signed_on_or_after_date",
+        "ok": true,
+        "detail": "dated 2021-06-07, first signature 2021-08-18"
+      },
+      {
+        "name": "change_order_number_shape",
+        "ok": true,
+        "detail": "1"
+      },
+      {
+        "name": "changes_something",
+        "ok": true,
+        "detail": "amount, schedule_impact_days, description"
+      }
+    ],
+    "document": {
+      "kind": "pdf",
+      "type": "change_order",
+      "pages": 14,
+      "pages_read": [
+        1,
+        4,
+        5,
+        12,
+        13,
+        14
+      ],
+      "page_kinds": [
+        "ocr_layer",
+        "ocr_layer",
+        "ocr_layer",
+        "ocr_layer",
+        "ocr_layer",
+        "ocr_layer"
+      ]
+    },
+    "readings": [
+      "rules",
+      "text",
+      "image",
+      "transcript"
+    ],
+    "model": {
+      "model": "claude-haiku-5-5",
+      "output_mode": "json_schema",
+      "request_params": [
+        "reasoning_effort",
+        "max_completion_tokens"
+      ],
+      "calls": 1,
+      "cached": 4,
+      "prompt_tokens": 10295,
+      "completion_tokens": 4000
+    },
+    "calibration": "21 labelled documents (dev split), 2027-01-01"
+  }
+}

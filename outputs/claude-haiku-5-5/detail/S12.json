@@ -1,0 +1,216 @@
+{
+  "project_name": {
+    "value": "Concord Middle School",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "change_order_number": {
+    "value": "045",
+    "confidence": 0.988
+  },
+  "date": {
+    "value": "2025-02-25",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "description": {
+    "value": "The following PCOs (Potential Change Orders) have been categorized as “necessary” and previously reviewed and approved by the Technical Review Committee",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": 4117.32,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 0,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.997
+  },
+  "needs_review": false,
+  "_meta": {
+    "review_reasons": [],
+    "notes": [],
+    "fields": {
+      "project_name": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text"
+        ],
+        "notes": [],
+        "model_sure": 0.7
+      },
+      "contract_number": {
+        "tier": "N1",
+        "support": [],
+        "notes": [],
+        "model_sure": null
+      },
+      "change_order_number": {
+        "tier": "B",
+        "support": [
+          "image",
+          "text"
+        ],
+        "notes": [
+          "3 different labelled values in the document"
+        ],
+        "model_sure": 0.96
+      },
+      "date": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text"
+        ],
+        "notes": [],
+        "model_sure": 0.9
+      },
+      "requested_by": {
+        "tier": "N1",
+        "support": [],
+        "notes": [],
+        "model_sure": null
+      },
+      "description": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text"
+        ],
+        "notes": [],
+        "model_sure": 0.85
+      },
+      "amount": {
+        "tier": "A",
+        "support": [
+          "image",
+          "math",
+          "rules",
+          "text"
+        ],
+        "notes": [],
+        "model_sure": 0.925
+      },
+      "schedule_impact_days": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text"
+        ],
+        "notes": [],
+        "model_sure": 0.9
+      },
+      "approval_status": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules"
+        ],
+        "notes": [],
+        "model_sure": 0.65
+      }
+    },
+    "checks": [
+      {
+        "name": "prior_sums_add_up",
+        "ok": true,
+        "detail": "85,175,000.00 + 1,940,791.62 vs 87,115,791.62 before this change order"
+      },
+      {
+        "name": "contract_sums_add_up",
+        "ok": true,
+        "detail": "87,115,791.62 + 4,117.32 vs new contract sum 87,119,908.94"
+      },
+      {
+        "name": "amount_in_range",
+        "ok": true,
+        "detail": "4117.32"
+      },
+      {
+        "name": "amount_sign_matches_wording",
+        "ok": true,
+        "detail": "read as increase, amount is 4117.32"
+      },
+      {
+        "name": "change_smaller_than_contract",
+        "ok": true,
+        "detail": "change 4117.32 against an original contract sum of 85,175,000.00"
+      },
+      {
+        "name": "days_in_range",
+        "ok": true,
+        "detail": "0"
+      },
+      {
+        "name": "date_in_range",
+        "ok": true,
+        "detail": "2025-02-25"
+      },
+      {
+        "name": "signed_on_or_after_date",
+        "ok": true,
+        "detail": "dated 2025-02-25, first signature 2025-02-25"
+      },
+      {
+        "name": "change_order_number_shape",
+        "ok": true,
+        "detail": "045"
+      },
+      {
+        "name": "changes_something",
+        "ok": true,
+        "detail": "amount, schedule_impact_days, description"
+      }
+    ],
+    "document": {
+      "kind": "pdf",
+      "type": "change_order",
+      "pages": 14,
+      "pages_read": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        8
+      ],
+      "page_kinds": [
+        "digital",
+        "digital",
+        "digital",
+        "digital",
+        "digital",
+        "digital"
+      ]
+    },
+    "readings": [
+      "rules",
+      "text",
+      "image"
+    ],
+    "model": {
+      "model": "claude-haiku-5-5",
+      "output_mode": "json_schema",
+      "request_params": [
+        "reasoning_effort",
+        "max_completion_tokens"
+      ],
+      "calls": 0,
+      "cached": 2,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "calibration": "21 labelled documents (dev split), 2027-01-01"
+  }
+}

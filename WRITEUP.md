@@ -48,33 +48,52 @@ per tier next to the number that tier prints, the AUROC of this confidence next 
 model's own `sure` on the same fields, silent errors (a wrong field in a document that was not
 flagged) with an exact upper bound, and false and missed flags.
 
-The committed table and report come from `qwen3.5:4b`, a 4B open-weights model served
-locally: a much weaker reader than the hosted models this is meant for. No hosted model has
-been run. Right answers out of fields seen, per tier:
+Three readers have been measured, each with a table of its own: `gpt-6-luna`, the default;
+`claude-haiku-5-5`, another small hosted model; and `qwen3.5:4b`, a 4B open-weights model served
+locally under the alias `qwen3.5:4b-ctx16k`. The last one is a much weaker reader, and the useful
+one for testing a confidence score: it makes mistakes.
 
-| tier | dev (fitted here) | prints | held-out synthetic | public, labels not checked |
-|---|---|---|---|---|
-| A | 93 of 93 | 0.997 | 153 of 153 | 47 of 48 |
-| B | 73 of 73 | 0.988 | 60 of 60 | 16 of 16 |
-| C | none | 0.70 | 1 of 1 | 1 of 5 |
-| D | 1 of 2 | 0.375 | 8 of 10 | 20 of 26 |
-| N1 | 8 of 8 | 0.961 | 14 of 14 | 18 of 20 |
-| N2 | 1 of 1 | 0.545 | 1 of 1 | 0 of 5 |
+| | `gpt-6-luna` | `claude-haiku-5-5` | `qwen3.5:4b` |
+|---|---|---|---|
+| replies, pages read per file | strict JSON Schema, 6 | strict JSON Schema, 6 | plain text, 2 |
+| held-out synthetic, 27 documents: fields right | 239 of 239 | 239 of 239 | 237 of 239 |
+| public, 16 documents, labels not checked: fields right | 119 of 120 | 120 of 120 | 102 of 120 |
+| wrong fields in documents that were not flagged | 0 | 0 | 0 |
+| held-out documents that pass without review (23 need none) | 23 | 19 | 11 |
+| public documents that pass without review (14 need none) | 5 | 7 | 1 |
 
-- **Held-out synthetic, 27 documents.** 237 of 239 fields right. The two wrong ones are an
-  approval status at tier D, in flagged documents. 11 documents pass without review and none
-  carries a wrong field; with 11 documents that only puts the silent-error rate under 24% (95%
-  bound). 10 of the 23 documents that need no review are flagged with every field right: four
-  emails the model calls a request, two where its readings of the approval disagree, one where
-  the stated status and the signature blocks do not match, three single misreadings.
-- **Public, 16 documents, two pages read per file.** 102 of 120 scored fields right. 15 are
-  flagged; the one that passes has every field right. A and B hold, 63 of 64. C and N2 do not:
-  the fit had no field and one field to go on, the table prints 0.70 and 0.545, and here they
-  hold 1 of 5 and 0 of 5. Both numbers are under the review threshold, so every one of those
-  fields was flagged.
-- **Against the model's own `sure`,** on the fields where it gave one: AUROC 0.974 against 0.906
-  on held-out synthetic, where only 2 fields are wrong, and 0.743 against 0.649 on the public
-  set, where 12 are.
+What each tier prints, and the fields it got right outside the fit (held-out synthetic, public):
+
+| tier | `gpt-6-luna` | `claude-haiku-5-5` | `qwen3.5:4b` |
+|---|---|---|---|
+| A | 0.997: 158/158, 60/60 | 0.997: 159/159, 65/65 | 0.997: 153/153, 47/48 |
+| B | 0.988: 65/65, 27/27 | 0.988: 64/64, 29/29 | 0.988: 60/60, 16/16 |
+| C | 0.70: none, 3/3 | 0.769: none, 3/3 | 0.70: 1/1, 1/5 |
+| D | 0.409: 1/1, 9/10 | 0.409: 1/1, 3/3 | 0.375: 8/10, 20/26 |
+| N1 | 0.963: 15/15, 20/20 | 0.963: 15/15, 20/20 | 0.961: 14/14, 18/20 |
+| N2 | 0.50: none, none | 0.50: none, none | 0.545: 1/1, 0/5 |
+
+- **High numbers hold.** Outside the fit, tiers A and B are right in 903 of 904 fields, adding
+  the three runs over the same 43 documents.
+- **Low numbers are where the mistakes are.** 21 fields are wrong outside the fit, 20 of them
+  from the local model. 18 print a number under the review threshold. The other three, one at A
+  and two at N1, sit in documents that were flagged for another field.
+- **What no silent error is worth.** With 23, 19 and 11 held-out documents passing, it only puts
+  the rate under 13%, 15% and 24% (95% bound).
+- **What caution costs.** On clean held-out documents `gpt-6-luna` raises no false flag and
+  `claude-haiku-5-5` four, all on forwarded emails it does not call a change order. On real
+  files both flag about half of what they read right: 8 and 7 of the 14 documents that need no
+  review.
+- **Where the numbers are only a guess.** C and N2 had at most three fields in any fit, so they
+  print close to the starting value. For the local model they hold 1 of 5 and 0 of 5 on the
+  public files. Both stay under the review threshold.
+- **Against the model's own `sure`,** on the fields where the local model gave one: AUROC 0.974
+  against 0.906 on held-out synthetic, where only 2 are wrong, and 0.743 against 0.649 on the
+  public set, where 12 are. The hosted runs have one wrong field between them, too few to rank.
+- **Run to run.** Each model has one run here. `gpt-6-luna` takes `temperature` 0; the
+  `claude-haiku-5-5` endpoint does not. Its 26 dev documents had been run once before with the
+  same code, in a pass that is not kept here: 233 of 234 fields came back with the same value, 5
+  changed tier, and 2 documents were flagged in one pass and not in the other.
 - **Regex rules alone, no model:** 38.5% of the held-out fields, every document flagged.
 
 What this does not prove:
@@ -83,15 +102,15 @@ What this does not prove:
   the held-out ones too. The split keeps the fit of the table honest and nothing more.
 - The synthetic documents come from the same hands as the pipeline. The 16 public ones are the
   fairer test, a small one, and their labels are a first pass (`"checked": false`).
-- The table belongs to one small model. Any other model gets the starting values and a note
-  until `make fit` has run with it.
-- The local endpoint settled on plain-text replies. The strict-schema and JSON-mode requests
-  have only run against the fake server in the tests.
+- A table says nothing about another model. One that has not been fitted gets the starting
+  values and a note until `make fit` has run with it.
+- JSON mode has only run against the fake server in the tests: both hosted endpoints took the
+  strict schema and the local one settled on plain text.
 
 ## Failure modes
 
-[`NOTES.md`](NOTES.md) lists every one seen so far, on real change orders and on runs with the
-small model, each with what was done about it. The ones that shaped the design:
+[`NOTES.md`](NOTES.md) lists every one seen so far, on real change orders and on runs with
+the three models, each with what was done about it. The ones that shaped the design:
 
 - **Signs.** "Amount added by this change order: ($92,418.55)": label and figure pull
   opposite ways, so negative, tier D, flagged. Brackets right after an amount written out in

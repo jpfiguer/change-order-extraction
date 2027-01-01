@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Gymnasium Renovations",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "change_order_number": {
+    "value": "012",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2021-02-19",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "description": {
+    "value": "Additional stripping for hurdle lines, break lines, stsrt/finish lines",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": 5857.0,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 0,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.988
+  },
+  "needs_review": false
+}

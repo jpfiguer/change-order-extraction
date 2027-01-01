@@ -1,0 +1,203 @@
+{
+  "project_name": {
+    "value": "Cedar Ridge Fire Station No. 4",
+    "confidence": 0.988
+  },
+  "contract_number": {
+    "value": "24-839-A",
+    "confidence": 0.988
+  },
+  "change_order_number": {
+    "value": "07",
+    "confidence": 0.988
+  },
+  "date": {
+    "value": "2025-03-11",
+    "confidence": 0.988
+  },
+  "requested_by": {
+    "value": "Nadia Haddad, Facilities Manager",
+    "confidence": 0.997
+  },
+  "description": {
+    "value": "Replace 180 linear feet of deteriorated curb and gutter along Alder Street.",
+    "confidence": 0.988
+  },
+  "amount": {
+    "value": 88467.06,
+    "confidence": 0.988
+  },
+  "schedule_impact_days": {
+    "value": 21,
+    "confidence": 0.988
+  },
+  "approval_status": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "needs_review": true,
+  "_meta": {
+    "review_reasons": [
+      "is_a_change_order: this does not look like a change order",
+      "single_change_order: 2 change orders in one file; only the first is reported"
+    ],
+    "notes": [],
+    "fields": {
+      "project_name": {
+        "tier": "B",
+        "support": [
+          "text"
+        ],
+        "notes": [],
+        "model_sure": 0.95
+      },
+      "contract_number": {
+        "tier": "B",
+        "support": [
+          "text"
+        ],
+        "notes": [],
+        "model_sure": 0.9
+      },
+      "change_order_number": {
+        "tier": "B",
+        "support": [
+          "text"
+        ],
+        "notes": [
+          "2 different labelled values in the document"
+        ],
+        "model_sure": 0.9
+      },
+      "date": {
+        "tier": "B",
+        "support": [
+          "text"
+        ],
+        "notes": [
+          "numeric date read month first"
+        ],
+        "model_sure": 0.8
+      },
+      "requested_by": {
+        "tier": "A",
+        "support": [
+          "rules",
+          "text"
+        ],
+        "notes": [],
+        "model_sure": 0.95
+      },
+      "description": {
+        "tier": "B",
+        "support": [
+          "text"
+        ],
+        "notes": [],
+        "model_sure": 0.95
+      },
+      "amount": {
+        "tier": "B",
+        "support": [
+          "text"
+        ],
+        "notes": [],
+        "model_sure": 0.95
+      },
+      "schedule_impact_days": {
+        "tier": "B",
+        "support": [
+          "text"
+        ],
+        "notes": [],
+        "model_sure": 0.9
+      },
+      "approval_status": {
+        "tier": "N1",
+        "support": [],
+        "notes": [],
+        "model_sure": 0.9
+      }
+    },
+    "checks": [
+      {
+        "name": "amount_in_range",
+        "ok": true,
+        "detail": "88467.06"
+      },
+      {
+        "name": "amount_sign_matches_wording",
+        "ok": true,
+        "detail": "read as increase, amount is 88467.06"
+      },
+      {
+        "name": "days_in_range",
+        "ok": true,
+        "detail": "21"
+      },
+      {
+        "name": "date_in_range",
+        "ok": true,
+        "detail": "2025-03-11"
+      },
+      {
+        "name": "change_order_number_shape",
+        "ok": true,
+        "detail": "07"
+      },
+      {
+        "name": "contract_number_shape",
+        "ok": true,
+        "detail": "24-839-A"
+      },
+      {
+        "name": "contract_and_change_order_numbers_differ",
+        "ok": true,
+        "detail": "24-839-A and 07"
+      },
+      {
+        "name": "changes_something",
+        "ok": true,
+        "detail": "amount, schedule_impact_days, description"
+      },
+      {
+        "name": "is_a_change_order",
+        "ok": false,
+        "detail": "this does not look like a change order"
+      },
+      {
+        "name": "single_change_order",
+        "ok": false,
+        "detail": "2 change orders in one file; only the first is reported"
+      }
+    ],
+    "document": {
+      "kind": "text",
+      "type": "other",
+      "pages": 1,
+      "pages_read": [
+        1
+      ],
+      "page_kinds": [
+        "digital"
+      ]
+    },
+    "readings": [
+      "rules",
+      "text"
+    ],
+    "model": {
+      "model": "claude-haiku-5-5",
+      "output_mode": "json_schema",
+      "request_params": [
+        "reasoning_effort",
+        "max_completion_tokens"
+      ],
+      "calls": 0,
+      "cached": 1,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "calibration": "21 labelled documents (dev split), 2027-01-01"
+  }
+}

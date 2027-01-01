@@ -1,0 +1,205 @@
+{
+  "project_name": {
+    "value": "Fairmount Middle School Gymnasium Addition",
+    "confidence": 0.988
+  },
+  "contract_number": {
+    "value": "2024-692",
+    "confidence": 0.988
+  },
+  "change_order_number": {
+    "value": "CO-21",
+    "confidence": 0.988
+  },
+  "date": {
+    "value": "2025-12-08",
+    "confidence": 0.988
+  },
+  "requested_by": {
+    "value": "Renee Castillo, Project Engineer",
+    "confidence": 0.988
+  },
+  "description": {
+    "value": "Relocate two rooftop exhaust fans to clear the new skylight curb.",
+    "confidence": 0.988
+  },
+  "amount": {
+    "value": 330027.74,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 30,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.988
+  },
+  "needs_review": false,
+  "_meta": {
+    "review_reasons": [],
+    "notes": [],
+    "fields": {
+      "project_name": {
+        "tier": "B",
+        "support": [
+          "text"
+        ],
+        "notes": [],
+        "model_sure": 1.0
+      },
+      "contract_number": {
+        "tier": "B",
+        "support": [
+          "text"
+        ],
+        "notes": [],
+        "model_sure": 1.0
+      },
+      "change_order_number": {
+        "tier": "B",
+        "support": [
+          "text"
+        ],
+        "notes": [],
+        "model_sure": 1.0
+      },
+      "date": {
+        "tier": "B",
+        "support": [
+          "text"
+        ],
+        "notes": [],
+        "model_sure": 1.0
+      },
+      "requested_by": {
+        "tier": "B",
+        "support": [
+          "text"
+        ],
+        "notes": [],
+        "model_sure": 1.0
+      },
+      "description": {
+        "tier": "B",
+        "support": [
+          "text"
+        ],
+        "notes": [],
+        "model_sure": 1.0
+      },
+      "amount": {
+        "tier": "A",
+        "support": [
+          "math",
+          "text"
+        ],
+        "notes": [],
+        "model_sure": 1.0
+      },
+      "schedule_impact_days": {
+        "tier": "A",
+        "support": [
+          "rules",
+          "text"
+        ],
+        "notes": [],
+        "model_sure": 1.0
+      },
+      "approval_status": {
+        "tier": "B",
+        "support": [
+          "text"
+        ],
+        "notes": [],
+        "model_sure": 1.0
+      }
+    },
+    "checks": [
+      {
+        "name": "prior_sums_add_up",
+        "ok": true,
+        "detail": "36,990,000.00 + 42,520.48 vs 37,032,520.48 before this change order"
+      },
+      {
+        "name": "contract_sums_add_up",
+        "ok": true,
+        "detail": "37,032,520.48 + 330,027.74 vs new contract sum 37,362,548.22"
+      },
+      {
+        "name": "amount_in_range",
+        "ok": true,
+        "detail": "330027.74"
+      },
+      {
+        "name": "amount_sign_matches_wording",
+        "ok": true,
+        "detail": "read as increase, amount is 330027.74"
+      },
+      {
+        "name": "change_smaller_than_contract",
+        "ok": true,
+        "detail": "change 330027.74 against an original contract sum of 36,990,000.00"
+      },
+      {
+        "name": "days_in_range",
+        "ok": true,
+        "detail": "30"
+      },
+      {
+        "name": "date_in_range",
+        "ok": true,
+        "detail": "2025-12-08"
+      },
+      {
+        "name": "change_order_number_shape",
+        "ok": true,
+        "detail": "CO-21"
+      },
+      {
+        "name": "contract_number_shape",
+        "ok": true,
+        "detail": "2024-692"
+      },
+      {
+        "name": "contract_and_change_order_numbers_differ",
+        "ok": true,
+        "detail": "2024-692 and CO-21"
+      },
+      {
+        "name": "changes_something",
+        "ok": true,
+        "detail": "amount, schedule_impact_days, description"
+      }
+    ],
+    "document": {
+      "kind": "text",
+      "type": "change_order",
+      "pages": 1,
+      "pages_read": [
+        1
+      ],
+      "page_kinds": [
+        "digital"
+      ]
+    },
+    "readings": [
+      "rules",
+      "text"
+    ],
+    "model": {
+      "model": "gpt-6-luna",
+      "output_mode": "json_schema",
+      "request_params": [
+        "reasoning_effort",
+        "temperature",
+        "max_completion_tokens"
+      ],
+      "calls": 0,
+      "cached": 1,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "calibration": "21 labelled documents (dev split), 2027-01-01"
+  }
+}

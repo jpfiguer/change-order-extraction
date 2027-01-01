@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Champaign County Plaza: Parking Deck Repair",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "change_order_number": {
+    "value": "001",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2023-01-04",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "description": {
+    "value": "All labor and materials to provide and install additional removal and ramp extensions to provide additional bearing at two vehicle ramps and one pedestrian ramp that are being replaced",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": 5468.84,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 0,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.988
+  },
+  "needs_review": false
+}

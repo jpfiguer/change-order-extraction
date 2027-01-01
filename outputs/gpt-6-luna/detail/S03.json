@@ -1,0 +1,213 @@
+{
+  "project_name": {
+    "value": "CR 258 Extension",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "change_order_number": {
+    "value": "5",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "requested_by": {
+    "value": "LHISD",
+    "confidence": 0.7
+  },
+  "description": {
+    "value": "This Change Order provides payment to the contractor for additional work requested by LHISD. The contractor will widen CR 258 along the eastbound roadway, add a right turn lane with new entrance to the proposed High School, and relocate a portion of the Georgetown water line that is located under the proposed High School entrance.",
+    "confidence": 0.409
+  },
+  "amount": {
+    "value": 539623.96,
+    "confidence": 0.409
+  },
+  "schedule_impact_days": {
+    "value": 31,
+    "confidence": 0.988
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.988
+  },
+  "needs_review": true,
+  "_meta": {
+    "review_reasons": [
+      "contract_sums_add_up: 6,667,915.51 + 539,623.96 vs new contract sum 6,667,915.51",
+      "requested_by: low confidence, 0.70",
+      "description: low confidence, 0.41 (readings disagree)",
+      "amount: low confidence, 0.41 (check failed: contract_sums_add_up)"
+    ],
+    "notes": [],
+    "fields": {
+      "project_name": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.99
+      },
+      "contract_number": {
+        "tier": "N1",
+        "support": [],
+        "notes": [],
+        "model_sure": 0.99
+      },
+      "change_order_number": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 1.0
+      },
+      "date": {
+        "tier": "N1",
+        "support": [],
+        "notes": [
+          "only a signature date; not taken as the change order date"
+        ],
+        "model_sure": 0.915
+      },
+      "requested_by": {
+        "tier": "C",
+        "support": [
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.99
+      },
+      "description": {
+        "tier": "D",
+        "support": [
+          "text",
+          "transcript"
+        ],
+        "notes": [
+          "readings disagree"
+        ],
+        "model_sure": 0.99
+      },
+      "amount": {
+        "tier": "D",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [
+          "check failed: contract_sums_add_up"
+        ],
+        "model_sure": 1.0
+      },
+      "schedule_impact_days": {
+        "tier": "B",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.997
+      },
+      "approval_status": {
+        "tier": "B",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.993
+      }
+    },
+    "checks": [
+      {
+        "name": "contract_sums_add_up",
+        "ok": false,
+        "detail": "6,667,915.51 + 539,623.96 vs new contract sum 6,667,915.51"
+      },
+      {
+        "name": "amount_in_range",
+        "ok": true,
+        "detail": "539623.96"
+      },
+      {
+        "name": "amount_sign_matches_wording",
+        "ok": true,
+        "detail": "read as increase, amount is 539623.96"
+      },
+      {
+        "name": "change_smaller_than_contract",
+        "ok": true,
+        "detail": "change 539623.96 against an original contract sum of 5,836,754.36"
+      },
+      {
+        "name": "days_in_range",
+        "ok": true,
+        "detail": "31"
+      },
+      {
+        "name": "change_order_number_shape",
+        "ok": true,
+        "detail": "5"
+      },
+      {
+        "name": "changes_something",
+        "ok": true,
+        "detail": "amount, schedule_impact_days, description"
+      }
+    ],
+    "document": {
+      "kind": "pdf",
+      "type": "change_order",
+      "pages": 6,
+      "pages_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "page_kinds": [
+        "digital",
+        "digital",
+        "digital",
+        "digital",
+        "digital",
+        "digital"
+      ]
+    },
+    "readings": [
+      "rules",
+      "text",
+      "image",
+      "transcript"
+    ],
+    "model": {
+      "model": "gpt-6-luna",
+      "output_mode": "json_schema",
+      "request_params": [
+        "reasoning_effort",
+        "temperature",
+        "max_completion_tokens"
+      ],
+      "calls": 0,
+      "cached": 4,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "calibration": "21 labelled documents (dev split), 2027-01-01"
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "project_name": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "contract_number": {
+    "value": "DE-AC09-09SR22505",
+    "confidence": 0.988
+  },
+  "change_order_number": {
+    "value": "0649",
+    "confidence": 0.409
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "requested_by": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "description": {
+    "value": "A. The purpose of this modification is to correct the Local Use Value code from 0410254 to 0410255 as shown below",
+    "confidence": 0.409
+  },
+  "amount": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "schedule_impact_days": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.409
+  },
+  "needs_review": true,
+  "_meta": {
+    "review_reasons": [
+      "single_change_order: 3 change orders in one file; only the first is reported",
+      "change_order_number: low confidence, 0.41 (readings disagree)",
+      "description: low confidence, 0.41 (readings disagree)",
+      "approval_status: low confidence, 0.41 (readings disagree)"
+    ],
+    "notes": [],
+    "fields": {
+      "project_name": {
+        "tier": "N1",
+        "support": [],
+        "notes": [],
+        "model_sure": 0.987
+      },
+      "contract_number": {
+        "tier": "B",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [
+          "a value was read but it is not in the document where its quote points"
+        ],
+        "model_sure": 0.99
+      },
+      "change_order_number": {
+        "tier": "D",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [
+          "readings disagree"
+        ],
+        "model_sure": 0.99
+      },
+      "date": {
+        "tier": "N1",
+        "support": [],
+        "notes": [
+          "only a signature date; not taken as the change order date"
+        ],
+        "model_sure": 0.99
+      },
+      "requested_by": {
+        "tier": "N1",
+        "support": [],
+        "notes": [],
+        "model_sure": 0.99
+      },
+      "description": {
+        "tier": "D",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [
+          "readings disagree"
+        ],
+        "model_sure": 0.99
+      },
+      "amount": {
+        "tier": "N1",
+        "support": [],
+        "notes": [],
+        "model_sure": 0.99
+      },
+      "schedule_impact_days": {
+        "tier": "N1",
+        "support": [],
+        "notes": [],
+        "model_sure": 0.99
+      },
+      "approval_status": {
+        "tier": "D",
+        "support": [
+          "transcript"
+        ],
+        "notes": [
+          "readings disagree"
+        ],
+        "model_sure": 0.99
+      }
+    },
+    "checks": [
+      {
+        "name": "change_order_number_shape",
+        "ok": true,
+        "detail": "0649"
+      },
+      {
+        "name": "contract_number_shape",
+        "ok": true,
+        "detail": "DE-AC09-09SR22505"
+      },
+      {
+        "name": "contract_and_change_order_numbers_differ",
+        "ok": true,
+        "detail": "DE-AC09-09SR22505 and 0649"
+      },
+      {
+        "name": "changes_something",
+        "ok": true,
+        "detail": "description"
+      },
+      {
+        "name": "single_change_order",
+        "ok": false,
+        "detail": "3 change orders in one file; only the first is reported"
+      }
+    ],
+    "document": {
+      "kind": "pdf",
+      "type": "change_order",
+      "pages": 21,
+      "pages_read": [
+        1,
+        3,
+        9,
+        19,
+        20,
+        21
+      ],
+      "page_kinds": [
+        "ocr_layer",
+        "digital",
+        "digital",
+        "digital",
+        "digital",
+        "digital"
+      ]
+    },
+    "readings": [
+      "rules",
+      "text",
+      "image",
+      "transcript"
+    ],
+    "model": {
+      "model": "gpt-6-luna",
+      "output_mode": "json_schema",
+      "request_params": [
+        "reasoning_effort",
+        "temperature",
+        "max_completion_tokens"
+      ],
+      "calls": 0,
+      "cached": 4,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "calibration": "21 labelled documents (dev split), 2027-01-01"
+  }
+}

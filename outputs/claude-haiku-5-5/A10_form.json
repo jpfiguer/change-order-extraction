@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Lakeshore Community Center Expansion",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": "2023-581",
+    "confidence": 0.997
+  },
+  "change_order_number": {
+    "value": "CO-18",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2024-02-06",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": "Samuel Pruitt, Facilities Manager",
+    "confidence": 0.997
+  },
+  "description": {
+    "value": "Replace corroded steel lintels at the north elevation and repoint adjacent brick.",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": 286920.34,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 7,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "rejected",
+    "confidence": 0.988
+  },
+  "needs_review": false
+}

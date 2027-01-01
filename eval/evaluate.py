@@ -1,7 +1,7 @@
 """score the pipeline against labelled documents.
 
     python eval/evaluate.py            run every labelled document, save eval/results/<model>.json, rebuild eval/REPORT.md
-    python eval/evaluate.py --fit      same, but first refit src/co_extract/calibration.json on the dev split
+    python eval/evaluate.py --fit      same, but first fit this model's table in src/co_extract/calibration.json on the dev split
     python eval/evaluate.py --plan     what a run would call and roughly cost, without calling anything
     python eval/evaluate.py --report   rebuild the report from the saved results
 
@@ -403,7 +403,7 @@ def plan(docs: list[dict], price_in: float, price_out: float) -> None:
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("--fit", action="store_true", help="refit calibration.json on the dev split before scoring")
+    ap.add_argument("--fit", action="store_true", help="fit this model's confidence table on the dev split before scoring")
     ap.add_argument("--plan", action="store_true", help="estimate requests and cost, call nothing")
     ap.add_argument("--report", action="store_true", help="rebuild eval/REPORT.md from saved results")
     ap.add_argument("--price-in", type=float, default=0.10, help="USD per million input tokens, for --plan")
@@ -428,7 +428,7 @@ def main(argv: list[str] | None = None) -> int:
     if args.fit:
         dev = [r for r in records if r["split"] == "dev" and r.get("checked")]
         tab = fit(dev, client.model if client else None)
-        confidence.TABLE.write_text(json.dumps(tab, indent=2) + "\n")
+        confidence.keep(tab)
         print(f"fitted on {len(dev)} dev documents -> {confidence.TABLE.relative_to(ROOT)}", file=sys.stderr)
         first, records = records, run_all(docs, client, tab, quiet=True)  # same requests, served from the cache
         for a, b in zip(first, records):  # what the documents cost was measured on the first pass

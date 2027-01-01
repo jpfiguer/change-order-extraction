@@ -1,0 +1,214 @@
+{
+  "project_name": {
+    "value": "Old Mill Pedestrian Bridge",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": "23-205-A",
+    "confidence": 0.997
+  },
+  "change_order_number": {
+    "value": "07",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2024-06-17",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": "Owen Hartwell, Owner's Representative",
+    "confidence": 0.997
+  },
+  "description": {
+    "value": "Reroute the storm drain around the existing duct bank conflict at station 12+40.",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": 446198.97,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 3,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.988
+  },
+  "needs_review": false,
+  "_meta": {
+    "review_reasons": [],
+    "notes": [],
+    "fields": {
+      "project_name": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.933
+      },
+      "contract_number": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.95
+      },
+      "change_order_number": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.9
+      },
+      "date": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.917
+      },
+      "requested_by": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.933
+      },
+      "description": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.95
+      },
+      "amount": {
+        "tier": "A",
+        "support": [
+          "image",
+          "math",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.9
+      },
+      "schedule_impact_days": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text"
+        ],
+        "notes": [],
+        "model_sure": 0.917
+      },
+      "approval_status": {
+        "tier": "B",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.867
+      }
+    },
+    "checks": [
+      {
+        "name": "contract_sums_add_up",
+        "ok": true,
+        "detail": "2,046,396.99 + 446,198.97 vs new contract sum 2,492,595.96"
+      },
+      {
+        "name": "amount_in_range",
+        "ok": true,
+        "detail": "446198.97"
+      },
+      {
+        "name": "days_in_range",
+        "ok": true,
+        "detail": "3"
+      },
+      {
+        "name": "date_in_range",
+        "ok": true,
+        "detail": "2024-06-17"
+      },
+      {
+        "name": "signed_on_or_after_date",
+        "ok": true,
+        "detail": "dated 2024-06-17, first signature 2024-06-19"
+      },
+      {
+        "name": "change_order_number_shape",
+        "ok": true,
+        "detail": "07"
+      },
+      {
+        "name": "contract_number_shape",
+        "ok": true,
+        "detail": "23-205-A"
+      },
+      {
+        "name": "contract_and_change_order_numbers_differ",
+        "ok": true,
+        "detail": "23-205-A and 07"
+      },
+      {
+        "name": "changes_something",
+        "ok": true,
+        "detail": "amount, schedule_impact_days, description"
+      }
+    ],
+    "document": {
+      "kind": "pdf",
+      "type": "change_order",
+      "pages": 1,
+      "pages_read": [
+        1
+      ],
+      "page_kinds": [
+        "digital"
+      ]
+    },
+    "readings": [
+      "rules",
+      "text",
+      "image",
+      "transcript"
+    ],
+    "model": {
+      "model": "claude-haiku-5-5",
+      "output_mode": "json_schema",
+      "request_params": [
+        "reasoning_effort",
+        "max_completion_tokens"
+      ],
+      "calls": 0,
+      "cached": 4,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "calibration": "21 labelled documents (dev split), 2027-01-01"
+  }
+}

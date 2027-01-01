@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Northgate Transit Center Parking Structure",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": "PW-2023-055",
+    "confidence": 0.997
+  },
+  "change_order_number": {
+    "value": "20",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2024-07-28",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": "Owen Hartwell, Owner's Representative",
+    "confidence": 0.997
+  },
+  "description": {
+    "value": "Furnish and install additional 4-inch underslab drain line at gridlines C-4 to C-7 per RFI 112.",
+    "confidence": 0.988
+  },
+  "amount": {
+    "value": 332284.22,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 10,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.988
+  },
+  "needs_review": false
+}

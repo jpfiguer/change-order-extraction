@@ -18,8 +18,8 @@ document and leaves the fields as they were read.
 
 ## Failure modes
 
-Seen on real change orders (`samples/public/manifest.json`), on runs with a small local model,
-or while reviewing the code:
+Seen on real change orders (`samples/public/manifest.json`), on runs with a small local model
+and with two small hosted ones, or while reviewing the code:
 
 1. **Wrong OCR layer.** One scan carries `14.802.01` for $14,802.03. The text reading is
    refused; the image reading closes with the printed sums.
@@ -67,12 +67,14 @@ or while reviewing the code:
     was `pending` at tier B for an email that states no status. Pasted text now counts a
     signature only where it shows a place to sign (a line, `/s/`, a label). That email gives
     `null`, flagged.
-12. **Typed pages behind a scanned form.** Page one was a scan with no text layer and the
-    code chart behind it was typed. The text reading only ever saw the chart and returned it
-    as the description, and it passed for the right answer because it held the same words.
-    The text layer now counts as typed only when every page read is typed, and two answers
-    are the same only when the shorter one is one stretch of the longer one. A typed memo
-    that restates the change in its own words still gets through: see the write-up.
+12. **Typed pages behind a scanned form.** Page one was a scan with no text layer and the code
+    chart behind it was typed. The text reading only ever saw the chart and returned it as the
+    description, and it passed for the right answer because it held the same words. The text
+    layer now counts as typed only when every page read is typed, and two answers are the same
+    only when the shorter one is one stretch of the longer one. A typed memo that restates the
+    change in its own words still gets through: see the write-up. On another file `gpt-6-luna`
+    took the description from the "Reason for Change" page behind the form. There the readings
+    disagreed, so it is tier D and flagged. It is the one field that model got wrong.
 13. **Long files.** Six pages are read: page one and the five that read most like a change
     order. A signed copy on page 20 is missed.
 14. **A status line nobody quoted.** `Status: Declined` under two signatures: when the readings
@@ -80,3 +82,28 @@ or while reviewing the code:
     of a status line cannot approve anything, but it now stops an approval: `rejected`,
     tier D, flagged. One list of status words serves the regex, the resolver and the parsing
     of the model's answer.
+15. **A quote that does not carry its value.** Seen with `claude-haiku-5-5`. On a single-file
+    test it quoted `This change order increases the contract sum by` for an amount that stands
+    on the next line. The figure is not in the quoted words, so that reading was dropped and
+    the amount was worked out from the printed contract sums: tier C, flagged, and right. On a
+    public form it quoted the first item of a list and returned two. In its committed outputs
+    the note shows on 7 fields in 7 of the 64 documents: four still end at tier A or B on the
+    other readings, three end under the review threshold and are flagged. With `gpt-6-luna` it
+    shows on 6 fields, five of them still at tier B. Following the page past the quote was
+    tried and taken out again: what comes next can be another label's figure, and the word
+    that gives the sign can stand after the amount.
+16. **A forwarded email.** Six synthetic files are emails that forward the details of a change
+    order. `gpt-6-luna` calls all six a change order; the local model files them as a request
+    and `claude-haiku-5-5` as `other`, so with those two the fields are read and the document
+    is flagged. Five of the six are labelled as needing no review, so they count as false
+    flags. Left as it is: whether such an email stands in for the change order is for the
+    person reviewing to say.
+17. **Answers that change between runs.** One hosted endpoint does not take `temperature` 0;
+    the client drops the setting (`_meta.model.request_params` lists what was sent) and the
+    answers of `claude-haiku-5-5` are sampled. The 26 documents of the dev split (the 21 the
+    table is fitted on and 5 public ones) were run twice with the same code, and the first
+    pass is not kept here. 233 of 234 fields had the same value; the other is a description
+    whose two items were joined differently, scored right both times. 5 fields changed tier,
+    and 2 documents were flagged in the second pass only: a signature the model had read the
+    first time could not be made out. A flag that rests on one weak reading can come and go,
+    and the report is one sample.

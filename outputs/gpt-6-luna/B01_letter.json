@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Old Mill Pedestrian Bridge",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": "24-266-A",
+    "confidence": 0.997
+  },
+  "change_order_number": {
+    "value": "CO-12",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2025-08-14",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": "Tom Gallagher, Project Engineer",
+    "confidence": 0.997
+  },
+  "description": {
+    "value": "Add fire-rated access doors at twelve shaft locations shown on ASI-09.",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": 448931.51,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 5,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.988
+  },
+  "needs_review": false
+}

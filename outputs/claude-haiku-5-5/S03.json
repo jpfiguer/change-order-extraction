@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "CR 258 Extension",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "change_order_number": {
+    "value": "5",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "requested_by": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "description": {
+    "value": "4B.Third Party Accommodation. Third party requested work. This Change Order provides payment to the contractor for widening the eastbound pavement, adding a right turn lane/driveway into Liberty Hill's proposed High School",
+    "confidence": 0.769
+  },
+  "amount": {
+    "value": 539623.96,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 31,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.988
+  },
+  "needs_review": true
+}

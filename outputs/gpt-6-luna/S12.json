@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "19153 Concord Middle School",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "change_order_number": {
+    "value": "045",
+    "confidence": 0.988
+  },
+  "date": {
+    "value": "2025-02-25",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": null,
+    "confidence": 0.963
+  },
+  "description": {
+    "value": "The following PCOs (Potential Change Orders) have been categorized as “necessary” and previously reviewed and approved by the Technical Review Committee",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": 4117.32,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 0,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.997
+  },
+  "needs_review": false
+}

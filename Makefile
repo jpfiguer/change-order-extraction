@@ -35,7 +35,7 @@ eval-plan: .venv/.ok
 eval: .venv/.ok
 	@$(PY) eval/evaluate.py
 
-# refit calibration.json on the dev split, then score the test split with it frozen
+# fit this model's table in calibration.json on the dev split, then score the test split with it frozen
 fit: .venv/.ok
 	@$(PY) eval/evaluate.py --fit
 

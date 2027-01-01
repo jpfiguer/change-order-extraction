@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Fairmount Middle School Gymnasium Addition",
+    "confidence": 0.988
+  },
+  "contract_number": {
+    "value": "2024-692",
+    "confidence": 0.988
+  },
+  "change_order_number": {
+    "value": "CO-21",
+    "confidence": 0.988
+  },
+  "date": {
+    "value": "2025-12-08",
+    "confidence": 0.988
+  },
+  "requested_by": {
+    "value": "Renee Castillo, Project Engineer",
+    "confidence": 0.988
+  },
+  "description": {
+    "value": "Relocate two rooftop exhaust fans to clear the new skylight curb.",
+    "confidence": 0.988
+  },
+  "amount": {
+    "value": 330027.74,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 30,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.988
+  },
+  "needs_review": false
+}

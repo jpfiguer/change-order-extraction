@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Summit Park Senior Housing",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": "22-922-A",
+    "confidence": 0.997
+  },
+  "change_order_number": {
+    "value": "09",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2023-10-07",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": "Marcus Bell, Owner's Representative",
+    "confidence": 0.997
+  },
+  "description": {
+    "value": "Add fire-rated access doors at twelve shaft locations shown on ASI-09.",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": 294932.72,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 21,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.988
+  },
+  "needs_review": false
+}
