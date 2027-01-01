@@ -1,0 +1,195 @@
+{
+  "project_name": {
+    "value": "WTP Chemical Building/Disinfection Improvements",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "change_order_number": {
+    "value": "8",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2016-12-29",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": "Engineer",
+    "confidence": 0.7
+  },
+  "description": {
+    "value": "See attached CPR's (Change Proposal Request's) No. 20, No. 30, No. 31",
+    "confidence": 0.375
+  },
+  "amount": {
+    "value": null,
+    "confidence": 0.545
+  },
+  "schedule_impact_days": {
+    "value": 0,
+    "confidence": 0.7
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.988
+  },
+  "needs_review": true,
+  "_meta": {
+    "review_reasons": [
+      "is_an_issued_change_order: looks like a request or proposal",
+      "requested_by: low confidence, 0.70 (a labelled value in the text differs)",
+      "description: low confidence, 0.38 (readings disagree)",
+      "amount: null is doubtful, 0.55 (cannot tell an increase from a decrease)",
+      "schedule_impact_days: low confidence, 0.70"
+    ],
+    "notes": [],
+    "fields": {
+      "project_name": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.95
+      },
+      "contract_number": {
+        "tier": "N1",
+        "support": [],
+        "notes": [
+          "2 different labelled values in the document"
+        ],
+        "model_sure": 0.8
+      },
+      "change_order_number": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.833
+      },
+      "date": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.867
+      },
+      "requested_by": {
+        "tier": "C",
+        "support": [
+          "image"
+        ],
+        "notes": [
+          "a labelled value in the text differs"
+        ],
+        "model_sure": 0.95
+      },
+      "description": {
+        "tier": "D",
+        "support": [
+          "image",
+          "text"
+        ],
+        "notes": [
+          "readings disagree"
+        ],
+        "model_sure": 0.933
+      },
+      "amount": {
+        "tier": "N2",
+        "support": [],
+        "notes": [
+          "cannot tell an increase from a decrease"
+        ],
+        "model_sure": 0.933
+      },
+      "schedule_impact_days": {
+        "tier": "C",
+        "support": [
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.9
+      },
+      "approval_status": {
+        "tier": "B",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 1.0
+      }
+    },
+    "checks": [
+      {
+        "name": "days_in_range",
+        "ok": true,
+        "detail": "0"
+      },
+      {
+        "name": "date_in_range",
+        "ok": true,
+        "detail": "2016-12-29"
+      },
+      {
+        "name": "change_order_number_shape",
+        "ok": true,
+        "detail": "8"
+      },
+      {
+        "name": "changes_something",
+        "ok": true,
+        "detail": "schedule_impact_days, description"
+      },
+      {
+        "name": "is_an_issued_change_order",
+        "ok": false,
+        "detail": "looks like a request or proposal"
+      }
+    ],
+    "document": {
+      "kind": "pdf",
+      "type": "request_or_proposal",
+      "pages": 12,
+      "pages_read": [
+        1,
+        2
+      ],
+      "page_kinds": [
+        "digital",
+        "digital"
+      ]
+    },
+    "readings": [
+      "rules",
+      "text",
+      "image",
+      "transcript"
+    ],
+    "model": {
+      "model": "qwen3.5:4b-ctx16k",
+      "output_mode": "text",
+      "request_params": [
+        "reasoning_effort",
+        "temperature",
+        "max_completion_tokens"
+      ],
+      "calls": 0,
+      "cached": 5,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "calibration": "21 labelled documents (dev split), 2026-12-31"
+  }
+}

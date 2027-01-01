@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Cedar Ridge Fire Station No. 4",
+    "confidence": 0.988
+  },
+  "contract_number": {
+    "value": "24-839-A",
+    "confidence": 0.988
+  },
+  "change_order_number": {
+    "value": "07",
+    "confidence": 0.988
+  },
+  "date": {
+    "value": "2025-03-11",
+    "confidence": 0.988
+  },
+  "requested_by": {
+    "value": "Nadia Haddad, Facilities Manager",
+    "confidence": 0.997
+  },
+  "description": {
+    "value": "Replace 180 linear feet of deteriorated curb and gutter along Alder Street.",
+    "confidence": 0.988
+  },
+  "amount": {
+    "value": 88467.06,
+    "confidence": 0.988
+  },
+  "schedule_impact_days": {
+    "value": 21,
+    "confidence": 0.988
+  },
+  "approval_status": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "needs_review": true
+}

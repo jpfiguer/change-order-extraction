@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "change_order_number": {
+    "value": "0649",
+    "confidence": 0.7
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "requested_by": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "description": {
+    "value": "** REQUEST FOR AUTHORIZATION OF ADDITIONAL CLASSIFICATION AND WAGE RATE, Standard Form 1444 (SF-1444) **",
+    "confidence": 0.375
+  },
+  "amount": {
+    "value": -1000.0,
+    "confidence": 0.375
+  },
+  "schedule_impact_days": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "approval_status": {
+    "value": null,
+    "confidence": 0.545
+  },
+  "needs_review": true
+}

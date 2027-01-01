@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "change_order_number": {
+    "value": null,
+    "confidence": 0.545
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "requested_by": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "description": {
+    "value": null,
+    "confidence": 0.545
+  },
+  "amount": {
+    "value": null,
+    "confidence": 0.545
+  },
+  "schedule_impact_days": {
+    "value": null,
+    "confidence": 0.545
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.375
+  },
+  "needs_review": true
+}

@@ -1,0 +1,208 @@
+{
+  "project_name": {
+    "value": "Williamson County, Texas",
+    "confidence": 0.375
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "change_order_number": {
+    "value": "5",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2023-08-31",
+    "confidence": 0.7
+  },
+  "requested_by": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "description": {
+    "value": "4B.Third Party Accommodation. Third party requested work.",
+    "confidence": 0.375
+  },
+  "amount": {
+    "value": 539623.96,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 1,
+    "confidence": 0.375
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.375
+  },
+  "needs_review": true,
+  "_meta": {
+    "review_reasons": [
+      "project_name: low confidence, 0.38 (readings disagree)",
+      "date: low confidence, 0.70 (a date was read as the document's, but the page shows it only beside a signature)",
+      "description: low confidence, 0.38 (readings disagree)",
+      "schedule_impact_days: low confidence, 0.38 (readings disagree)",
+      "approval_status: low confidence, 0.38 (the transcription has no marks to back its signatures; the empty line read from it still counts)"
+    ],
+    "notes": [],
+    "fields": {
+      "project_name": {
+        "tier": "D",
+        "support": [
+          "image"
+        ],
+        "notes": [
+          "readings disagree"
+        ],
+        "model_sure": 0.95
+      },
+      "contract_number": {
+        "tier": "N1",
+        "support": [],
+        "notes": [],
+        "model_sure": null
+      },
+      "change_order_number": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.95
+      },
+      "date": {
+        "tier": "C",
+        "support": [
+          "transcript"
+        ],
+        "notes": [
+          "a date was read as the document's, but the page shows it only beside a signature",
+          "another reading saw this date only beside a signature"
+        ],
+        "model_sure": 0.9
+      },
+      "requested_by": {
+        "tier": "N1",
+        "support": [],
+        "notes": [],
+        "model_sure": null
+      },
+      "description": {
+        "tier": "D",
+        "support": [
+          "text"
+        ],
+        "notes": [
+          "readings disagree"
+        ],
+        "model_sure": 0.95
+      },
+      "amount": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 1.0
+      },
+      "schedule_impact_days": {
+        "tier": "D",
+        "support": [
+          "text",
+          "transcript"
+        ],
+        "notes": [
+          "readings disagree"
+        ],
+        "model_sure": 0.85
+      },
+      "approval_status": {
+        "tier": "D",
+        "support": [
+          "transcript"
+        ],
+        "notes": [
+          "the transcription has no marks to back its signatures; the empty line read from it still counts",
+          "readings disagree"
+        ],
+        "model_sure": 0.817
+      }
+    },
+    "checks": [
+      {
+        "name": "amount_in_range",
+        "ok": true,
+        "detail": "539623.96"
+      },
+      {
+        "name": "amount_sign_matches_wording",
+        "ok": true,
+        "detail": "read as increase, amount is 539623.96"
+      },
+      {
+        "name": "days_in_range",
+        "ok": true,
+        "detail": "1"
+      },
+      {
+        "name": "date_in_range",
+        "ok": true,
+        "detail": "2023-08-31"
+      },
+      {
+        "name": "signed_on_or_after_date",
+        "ok": true,
+        "detail": "dated 2023-08-31, first signature 2023-08-31"
+      },
+      {
+        "name": "change_order_number_shape",
+        "ok": true,
+        "detail": "5"
+      },
+      {
+        "name": "changes_something",
+        "ok": true,
+        "detail": "amount, schedule_impact_days, description"
+      }
+    ],
+    "document": {
+      "kind": "pdf",
+      "type": "change_order",
+      "pages": 6,
+      "pages_read": [
+        1,
+        4
+      ],
+      "page_kinds": [
+        "digital",
+        "digital"
+      ]
+    },
+    "readings": [
+      "rules",
+      "text",
+      "image",
+      "transcript"
+    ],
+    "model": {
+      "model": "qwen3.5:4b-ctx16k",
+      "output_mode": "text",
+      "request_params": [
+        "reasoning_effort",
+        "temperature",
+        "max_completion_tokens"
+      ],
+      "calls": 0,
+      "cached": 5,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "calibration": "21 labelled documents (dev split), 2026-12-31"
+  }
+}

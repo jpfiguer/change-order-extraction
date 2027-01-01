@@ -1,0 +1,237 @@
+{
+  "project_name": {
+    "value": "Solano Community College District Belvedere Property Fence",
+    "confidence": 0.375
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "change_order_number": {
+    "value": "001",
+    "confidence": 0.988
+  },
+  "date": {
+    "value": "2024-11-06",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "description": {
+    "value": "Board approval is requested for Change Order #1 to the contract with Arthulia, Inc., the general contractor for the Belvedere Property Fence Project.",
+    "confidence": 0.375
+  },
+  "amount": {
+    "value": 0.0,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 182,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.7
+  },
+  "needs_review": true,
+  "_meta": {
+    "review_reasons": [
+      "is_an_issued_change_order: looks like a request or proposal",
+      "project_name: low confidence, 0.38 (readings disagree)",
+      "description: low confidence, 0.38 (readings disagree)",
+      "approval_status: low confidence, 0.70 (a status was read but the quoted words do not state one)"
+    ],
+    "notes": [],
+    "fields": {
+      "project_name": {
+        "tier": "D",
+        "support": [
+          "image",
+          "rules",
+          "text"
+        ],
+        "notes": [
+          "readings disagree"
+        ],
+        "model_sure": 0.925
+      },
+      "contract_number": {
+        "tier": "N1",
+        "support": [],
+        "notes": [],
+        "model_sure": null
+      },
+      "change_order_number": {
+        "tier": "B",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [
+          "2 different labelled values in the document"
+        ],
+        "model_sure": 0.9
+      },
+      "date": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.875
+      },
+      "requested_by": {
+        "tier": "N1",
+        "support": [],
+        "notes": [],
+        "model_sure": null
+      },
+      "description": {
+        "tier": "D",
+        "support": [
+          "text",
+          "transcript"
+        ],
+        "notes": [
+          "readings disagree"
+        ],
+        "model_sure": 0.925
+      },
+      "amount": {
+        "tier": "A",
+        "support": [
+          "image",
+          "math",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.95
+      },
+      "schedule_impact_days": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.9
+      },
+      "approval_status": {
+        "tier": "C",
+        "support": [
+          "image"
+        ],
+        "notes": [
+          "a status was read but the quoted words do not state one",
+          "the transcription's own marks do not back the signatures read from it; they were not counted"
+        ],
+        "model_sure": 0.633
+      }
+    },
+    "checks": [
+      {
+        "name": "prior_sums_add_up",
+        "ok": true,
+        "detail": "199,400.00 + 0.00 vs 199,400.00 before this change order"
+      },
+      {
+        "name": "contract_sums_add_up",
+        "ok": true,
+        "detail": "199,400.00 + 0.00 vs new contract sum 199,400.00"
+      },
+      {
+        "name": "amount_in_range",
+        "ok": true,
+        "detail": "0.0"
+      },
+      {
+        "name": "amount_sign_matches_wording",
+        "ok": true,
+        "detail": "read as unchanged, amount is 0.0"
+      },
+      {
+        "name": "change_smaller_than_contract",
+        "ok": true,
+        "detail": "change 0.0 against an original contract sum of 199,400.00"
+      },
+      {
+        "name": "days_in_range",
+        "ok": true,
+        "detail": "182"
+      },
+      {
+        "name": "date_in_range",
+        "ok": true,
+        "detail": "2024-11-06"
+      },
+      {
+        "name": "signed_on_or_after_date",
+        "ok": true,
+        "detail": "dated 2024-11-06, first signature 2024-11-06"
+      },
+      {
+        "name": "change_order_number_shape",
+        "ok": true,
+        "detail": "001"
+      },
+      {
+        "name": "owner_signed",
+        "ok": true,
+        "detail": "the owner signed"
+      },
+      {
+        "name": "changes_something",
+        "ok": true,
+        "detail": "amount, schedule_impact_days, description"
+      },
+      {
+        "name": "is_an_issued_change_order",
+        "ok": false,
+        "detail": "looks like a request or proposal"
+      }
+    ],
+    "document": {
+      "kind": "pdf",
+      "type": "request_or_proposal",
+      "pages": 4,
+      "pages_read": [
+        1,
+        3
+      ],
+      "page_kinds": [
+        "digital",
+        "digital"
+      ]
+    },
+    "readings": [
+      "rules",
+      "text",
+      "image",
+      "transcript"
+    ],
+    "model": {
+      "model": "qwen3.5:4b-ctx16k",
+      "output_mode": "text",
+      "request_params": [
+        "reasoning_effort",
+        "temperature",
+        "max_completion_tokens"
+      ],
+      "calls": 0,
+      "cached": 5,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "calibration": "21 labelled documents (dev split), 2026-12-31"
+  }
+}

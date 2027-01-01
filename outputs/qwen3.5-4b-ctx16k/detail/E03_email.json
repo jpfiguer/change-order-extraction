@@ -1,0 +1,188 @@
+{
+  "project_name": {
+    "value": "Pine Hollow Water Treatment Plant Upgrade",
+    "confidence": 0.988
+  },
+  "contract_number": {
+    "value": "C-25-0890",
+    "confidence": 0.988
+  },
+  "change_order_number": {
+    "value": "19",
+    "confidence": 0.988
+  },
+  "date": {
+    "value": "2026-01-24",
+    "confidence": 0.988
+  },
+  "requested_by": {
+    "value": "Dana Whitfield, Project Engineer",
+    "confidence": 0.988
+  },
+  "description": {
+    "value": "Remove and dispose of an unforeseen buried concrete footing found during trench excavation.",
+    "confidence": 0.988
+  },
+  "amount": {
+    "value": 66192.15,
+    "confidence": 0.988
+  },
+  "schedule_impact_days": {
+    "value": 45,
+    "confidence": 0.988
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.988
+  },
+  "needs_review": false,
+  "_meta": {
+    "review_reasons": [],
+    "notes": [],
+    "fields": {
+      "project_name": {
+        "tier": "B",
+        "support": [
+          "text"
+        ],
+        "notes": [],
+        "model_sure": null
+      },
+      "contract_number": {
+        "tier": "B",
+        "support": [
+          "text"
+        ],
+        "notes": [],
+        "model_sure": null
+      },
+      "change_order_number": {
+        "tier": "B",
+        "support": [
+          "text"
+        ],
+        "notes": [],
+        "model_sure": null
+      },
+      "date": {
+        "tier": "B",
+        "support": [
+          "text"
+        ],
+        "notes": [],
+        "model_sure": null
+      },
+      "requested_by": {
+        "tier": "B",
+        "support": [
+          "text"
+        ],
+        "notes": [],
+        "model_sure": null
+      },
+      "description": {
+        "tier": "B",
+        "support": [
+          "text"
+        ],
+        "notes": [],
+        "model_sure": null
+      },
+      "amount": {
+        "tier": "B",
+        "support": [
+          "text"
+        ],
+        "notes": [],
+        "model_sure": null
+      },
+      "schedule_impact_days": {
+        "tier": "B",
+        "support": [
+          "text"
+        ],
+        "notes": [],
+        "model_sure": null
+      },
+      "approval_status": {
+        "tier": "B",
+        "support": [
+          "text"
+        ],
+        "notes": [],
+        "model_sure": 0.5
+      }
+    },
+    "checks": [
+      {
+        "name": "amount_in_range",
+        "ok": true,
+        "detail": "66192.15"
+      },
+      {
+        "name": "amount_sign_matches_wording",
+        "ok": true,
+        "detail": "read as increase, amount is 66192.15"
+      },
+      {
+        "name": "days_in_range",
+        "ok": true,
+        "detail": "45"
+      },
+      {
+        "name": "date_in_range",
+        "ok": true,
+        "detail": "2026-01-24"
+      },
+      {
+        "name": "change_order_number_shape",
+        "ok": true,
+        "detail": "19"
+      },
+      {
+        "name": "contract_number_shape",
+        "ok": true,
+        "detail": "C-25-0890"
+      },
+      {
+        "name": "contract_and_change_order_numbers_differ",
+        "ok": true,
+        "detail": "C-25-0890 and 19"
+      },
+      {
+        "name": "changes_something",
+        "ok": true,
+        "detail": "amount, schedule_impact_days, description"
+      }
+    ],
+    "document": {
+      "kind": "text",
+      "type": "change_order",
+      "pages": 1,
+      "pages_read": [
+        1
+      ],
+      "page_kinds": [
+        "digital"
+      ]
+    },
+    "readings": [
+      "rules",
+      "text"
+    ],
+    "model": {
+      "model": "qwen3.5:4b-ctx16k",
+      "output_mode": "text",
+      "request_params": [
+        "reasoning_effort",
+        "temperature",
+        "max_completion_tokens"
+      ],
+      "calls": 0,
+      "cached": 1,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "calibration": "21 labelled documents (dev split), 2026-12-31"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Concord Middle School",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": "1",
+    "confidence": 0.988
+  },
+  "change_order_number": {
+    "value": "045",
+    "confidence": 0.375
+  },
+  "date": {
+    "value": "2025-02-25",
+    "confidence": 0.988
+  },
+  "requested_by": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "description": {
+    "value": "PCO-115 FB-5 Acoustically Transparent Fabric Panels Per RFI-483 response $ 2,675.40 PCO-116 Additional Fire Alarm Module – Fire Pump Room $ 1,441.92",
+    "confidence": 0.375
+  },
+  "amount": {
+    "value": 4117.32,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 0,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.997
+  },
+  "needs_review": true
+}

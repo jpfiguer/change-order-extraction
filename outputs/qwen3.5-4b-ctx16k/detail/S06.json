@@ -1,0 +1,199 @@
+{
+  "project_name": {
+    "value": "Williamson County Road Bond Program Southwest Bypass Access Route Williamson County Project No. 1702-148",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "change_order_number": {
+    "value": "1",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2017-09-27",
+    "confidence": 0.7
+  },
+  "requested_by": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "description": {
+    "value": "This Change Order provides the final balancing for the overrun/underrun of Contract quantities on the project as a result of addressing field conditions not accounted for in the original plans.",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": -3365.65,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 0,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.375
+  },
+  "needs_review": true,
+  "_meta": {
+    "review_reasons": [
+      "date: low confidence, 0.70",
+      "approval_status: low confidence, 0.38 (readings disagree)"
+    ],
+    "notes": [],
+    "fields": {
+      "project_name": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.95
+      },
+      "contract_number": {
+        "tier": "N1",
+        "support": [],
+        "notes": [],
+        "model_sure": null
+      },
+      "change_order_number": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.9
+      },
+      "date": {
+        "tier": "C",
+        "support": [
+          "image"
+        ],
+        "notes": [],
+        "model_sure": 0.8
+      },
+      "requested_by": {
+        "tier": "N1",
+        "support": [],
+        "notes": [],
+        "model_sure": null
+      },
+      "description": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 1.0
+      },
+      "amount": {
+        "tier": "A",
+        "support": [
+          "image",
+          "math",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.9
+      },
+      "schedule_impact_days": {
+        "tier": "A",
+        "support": [
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": null
+      },
+      "approval_status": {
+        "tier": "D",
+        "support": [
+          "transcript"
+        ],
+        "notes": [
+          "readings disagree"
+        ],
+        "model_sure": 0.5
+      }
+    },
+    "checks": [
+      {
+        "name": "amount_in_range",
+        "ok": true,
+        "detail": "-3365.65"
+      },
+      {
+        "name": "amount_sign_matches_wording",
+        "ok": true,
+        "detail": "read as decrease, amount is -3365.65"
+      },
+      {
+        "name": "change_smaller_than_contract",
+        "ok": true,
+        "detail": "change -3365.65 against an original contract sum of 204,000.00"
+      },
+      {
+        "name": "days_in_range",
+        "ok": true,
+        "detail": "0"
+      },
+      {
+        "name": "date_in_range",
+        "ok": true,
+        "detail": "2017-09-27"
+      },
+      {
+        "name": "change_order_number_shape",
+        "ok": true,
+        "detail": "1"
+      },
+      {
+        "name": "changes_something",
+        "ok": true,
+        "detail": "amount, schedule_impact_days, description"
+      }
+    ],
+    "document": {
+      "kind": "pdf",
+      "type": "change_order",
+      "pages": 29,
+      "pages_read": [
+        1,
+        4
+      ],
+      "page_kinds": [
+        "image",
+        "digital"
+      ]
+    },
+    "readings": [
+      "rules",
+      "text",
+      "image",
+      "transcript"
+    ],
+    "model": {
+      "model": "qwen3.5:4b-ctx16k",
+      "output_mode": "text",
+      "request_params": [
+        "reasoning_effort",
+        "temperature",
+        "max_completion_tokens"
+      ],
+      "calls": 0,
+      "cached": 5,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "calibration": "21 labelled documents (dev split), 2026-12-31"
+  }
+}

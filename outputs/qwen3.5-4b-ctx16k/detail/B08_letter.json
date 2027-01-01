@@ -1,0 +1,228 @@
+{
+  "project_name": {
+    "value": "Route 9 Culvert Rehabilitation",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": "C-23-0850",
+    "confidence": 0.997
+  },
+  "change_order_number": {
+    "value": "021",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2024-01-08",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": "Dana Whitfield, Facilities Manager",
+    "confidence": 0.997
+  },
+  "description": {
+    "value": "Delete the specified vinyl wall covering in corridors 201 through 214; paint instead.",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": -475705.88,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 5,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.375
+  },
+  "needs_review": true,
+  "_meta": {
+    "review_reasons": [
+      "status_matches_signatures: the document states a status that its signature blocks do not support",
+      "approval_status: low confidence, 0.38 (a status was read but the quoted words do not state one)"
+    ],
+    "notes": [],
+    "fields": {
+      "project_name": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": null
+      },
+      "contract_number": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": null
+      },
+      "change_order_number": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": null
+      },
+      "date": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": null
+      },
+      "requested_by": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": null
+      },
+      "description": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": null
+      },
+      "amount": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [
+          "the wording says decrease; the model read it as increasing"
+        ],
+        "model_sure": null
+      },
+      "schedule_impact_days": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": null
+      },
+      "approval_status": {
+        "tier": "D",
+        "support": [
+          "transcript"
+        ],
+        "notes": [
+          "a status was read but the quoted words do not state one",
+          "readings disagree",
+          "check failed: status_matches_signatures"
+        ],
+        "model_sure": 0.8
+      }
+    },
+    "checks": [
+      {
+        "name": "amount_in_range",
+        "ok": true,
+        "detail": "-475705.88"
+      },
+      {
+        "name": "amount_sign_matches_wording",
+        "ok": true,
+        "detail": "read as decrease, amount is -475705.88"
+      },
+      {
+        "name": "days_in_range",
+        "ok": true,
+        "detail": "5"
+      },
+      {
+        "name": "date_in_range",
+        "ok": true,
+        "detail": "2024-01-08"
+      },
+      {
+        "name": "signed_on_or_after_date",
+        "ok": true,
+        "detail": "dated 2024-01-08, first signature 2024-01-08"
+      },
+      {
+        "name": "change_order_number_shape",
+        "ok": true,
+        "detail": "021"
+      },
+      {
+        "name": "contract_number_shape",
+        "ok": true,
+        "detail": "C-23-0850"
+      },
+      {
+        "name": "contract_and_change_order_numbers_differ",
+        "ok": true,
+        "detail": "C-23-0850 and 021"
+      },
+      {
+        "name": "status_matches_signatures",
+        "ok": false,
+        "detail": "the document states a status that its signature blocks do not support"
+      },
+      {
+        "name": "changes_something",
+        "ok": true,
+        "detail": "amount, schedule_impact_days, description"
+      }
+    ],
+    "document": {
+      "kind": "pdf",
+      "type": "change_order",
+      "pages": 1,
+      "pages_read": [
+        1
+      ],
+      "page_kinds": [
+        "ocr_layer"
+      ]
+    },
+    "readings": [
+      "rules",
+      "text",
+      "image",
+      "transcript"
+    ],
+    "model": {
+      "model": "qwen3.5:4b-ctx16k",
+      "output_mode": "text",
+      "request_params": [
+        "reasoning_effort",
+        "temperature",
+        "max_completion_tokens"
+      ],
+      "calls": 0,
+      "cached": 4,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "calibration": "21 labelled documents (dev split), 2026-12-31"
+  }
+}

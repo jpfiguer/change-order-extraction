@@ -1,0 +1,226 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "AmountField": {
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Net change in US dollars: increase positive, decrease negative, 0 when the document says the price does not change. Null if not stated.",
+          "title": "Value"
+        },
+        "confidence": {
+          "description": "0 to 1, set by the kind of evidence behind the field and not by the model's own estimate. For a value: how often values backed by that kind of evidence are right. For null: how likely it is that the document really does not state the field.",
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Confidence",
+          "type": "number"
+        }
+      },
+      "required": [
+        "value",
+        "confidence"
+      ],
+      "title": "AmountField",
+      "type": "object"
+    },
+    "DateField": {
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "anyOf": [
+            {
+              "format": "date",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "ISO 8601 date of the change order itself. A date that only stands beside a signature does not count. Null if the document does not state it.",
+          "title": "Value"
+        },
+        "confidence": {
+          "description": "0 to 1, set by the kind of evidence behind the field and not by the model's own estimate. For a value: how often values backed by that kind of evidence are right. For null: how likely it is that the document really does not state the field.",
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Confidence",
+          "type": "number"
+        }
+      },
+      "required": [
+        "value",
+        "confidence"
+      ],
+      "title": "DateField",
+      "type": "object"
+    },
+    "DaysField": {
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Days added to (positive) or removed from (negative) the contract time, 0 when the document says it does not change. Null if not stated or still to be determined.",
+          "title": "Value"
+        },
+        "confidence": {
+          "description": "0 to 1, set by the kind of evidence behind the field and not by the model's own estimate. For a value: how often values backed by that kind of evidence are right. For null: how likely it is that the document really does not state the field.",
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Confidence",
+          "type": "number"
+        }
+      },
+      "required": [
+        "value",
+        "confidence"
+      ],
+      "title": "DaysField",
+      "type": "object"
+    },
+    "StatusField": {
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "anyOf": [
+            {
+              "enum": [
+                "approved",
+                "pending",
+                "rejected"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "approved: the document states the approval or every signature block is signed (a lone contractor signature does not count), and nothing on the page says otherwise. pending: unsigned, partly signed, or stated as pending. rejected: stated as rejected, void, denied, cancelled or withdrawn. Null if the document shows neither signature blocks nor a status.",
+          "title": "Value"
+        },
+        "confidence": {
+          "description": "0 to 1, set by the kind of evidence behind the field and not by the model's own estimate. For a value: how often values backed by that kind of evidence are right. For null: how likely it is that the document really does not state the field.",
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Confidence",
+          "type": "number"
+        }
+      },
+      "required": [
+        "value",
+        "confidence"
+      ],
+      "title": "StatusField",
+      "type": "object"
+    },
+    "TextField": {
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "As written in the document. Null if the document does not state it.",
+          "title": "Value"
+        },
+        "confidence": {
+          "description": "0 to 1, set by the kind of evidence behind the field and not by the model's own estimate. For a value: how often values backed by that kind of evidence are right. For null: how likely it is that the document really does not state the field.",
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Confidence",
+          "type": "number"
+        }
+      },
+      "required": [
+        "value",
+        "confidence"
+      ],
+      "title": "TextField",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "description": "One change order as extracted. Every field carries its own confidence.",
+  "properties": {
+    "project_name": {
+      "$ref": "#/$defs/TextField"
+    },
+    "contract_number": {
+      "$ref": "#/$defs/TextField"
+    },
+    "change_order_number": {
+      "$ref": "#/$defs/TextField"
+    },
+    "date": {
+      "$ref": "#/$defs/DateField"
+    },
+    "requested_by": {
+      "$ref": "#/$defs/TextField"
+    },
+    "description": {
+      "$ref": "#/$defs/TextField"
+    },
+    "amount": {
+      "$ref": "#/$defs/AmountField"
+    },
+    "schedule_impact_days": {
+      "$ref": "#/$defs/DaysField"
+    },
+    "approval_status": {
+      "$ref": "#/$defs/StatusField"
+    },
+    "needs_review": {
+      "description": "True when a validation check failed, a field is below the review threshold, the readings of a field disagree, or the document could not be read cleanly.",
+      "title": "Needs Review",
+      "type": "boolean"
+    },
+    "_meta": {
+      "anyOf": [
+        {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Only with DETAIL=1: evidence, checks and model usage behind this result.",
+      "title": "Meta"
+    }
+  },
+  "required": [
+    "project_name",
+    "contract_number",
+    "change_order_number",
+    "date",
+    "requested_by",
+    "description",
+    "amount",
+    "schedule_impact_days",
+    "approval_status",
+    "needs_review"
+  ],
+  "title": "ChangeOrder",
+  "type": "object"
+}

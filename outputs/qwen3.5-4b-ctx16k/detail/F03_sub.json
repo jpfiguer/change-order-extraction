@@ -1,0 +1,208 @@
+{
+  "project_name": {
+    "value": "Ashby Avenue Sewer Main Replacement",
+    "confidence": 0.988
+  },
+  "contract_number": {
+    "value": "2023-654",
+    "confidence": 0.988
+  },
+  "change_order_number": {
+    "value": "03",
+    "confidence": 0.988
+  },
+  "date": {
+    "value": "2024-05-14",
+    "confidence": 0.988
+  },
+  "requested_by": {
+    "value": "Owen Hartwell, Project Engineer",
+    "confidence": 0.988
+  },
+  "description": {
+    "value": "Repair damaged subgrade and place 6 inches of additional aggregate base at the parking lot.",
+    "confidence": 0.988
+  },
+  "amount": {
+    "value": 451242.95,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 14,
+    "confidence": 0.988
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.988
+  },
+  "needs_review": false,
+  "_meta": {
+    "review_reasons": [],
+    "notes": [],
+    "fields": {
+      "project_name": {
+        "tier": "B",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.95
+      },
+      "contract_number": {
+        "tier": "B",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.95
+      },
+      "change_order_number": {
+        "tier": "B",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.95
+      },
+      "date": {
+        "tier": "B",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.95
+      },
+      "requested_by": {
+        "tier": "B",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.95
+      },
+      "description": {
+        "tier": "B",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.95
+      },
+      "amount": {
+        "tier": "A",
+        "support": [
+          "image",
+          "math",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.95
+      },
+      "schedule_impact_days": {
+        "tier": "B",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.95
+      },
+      "approval_status": {
+        "tier": "B",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.725
+      }
+    },
+    "checks": [
+      {
+        "name": "amount_in_range",
+        "ok": true,
+        "detail": "451242.95"
+      },
+      {
+        "name": "amount_sign_matches_wording",
+        "ok": true,
+        "detail": "read as increase, amount is 451242.95"
+      },
+      {
+        "name": "change_smaller_than_contract",
+        "ok": true,
+        "detail": "change 451242.95 against an original contract sum of 2,574,112.74"
+      },
+      {
+        "name": "days_in_range",
+        "ok": true,
+        "detail": "14"
+      },
+      {
+        "name": "date_in_range",
+        "ok": true,
+        "detail": "2024-05-14"
+      },
+      {
+        "name": "signed_on_or_after_date",
+        "ok": true,
+        "detail": "dated 2024-05-14, first signature 2024-05-16"
+      },
+      {
+        "name": "change_order_number_shape",
+        "ok": true,
+        "detail": "03"
+      },
+      {
+        "name": "contract_number_shape",
+        "ok": true,
+        "detail": "2023-654"
+      },
+      {
+        "name": "contract_and_change_order_numbers_differ",
+        "ok": true,
+        "detail": "2023-654 and 03"
+      },
+      {
+        "name": "changes_something",
+        "ok": true,
+        "detail": "amount, schedule_impact_days, description"
+      }
+    ],
+    "document": {
+      "kind": "pdf",
+      "type": "change_order",
+      "pages": 1,
+      "pages_read": [
+        1
+      ],
+      "page_kinds": [
+        "image"
+      ]
+    },
+    "readings": [
+      "image",
+      "transcript"
+    ],
+    "model": {
+      "model": "qwen3.5:4b-ctx16k",
+      "output_mode": "text",
+      "request_params": [
+        "reasoning_effort",
+        "temperature",
+        "max_completion_tokens"
+      ],
+      "calls": 0,
+      "cached": 4,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "calibration": "21 labelled documents (dev split), 2026-12-31"
+  }
+}

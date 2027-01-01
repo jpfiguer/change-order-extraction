@@ -1,0 +1,224 @@
+{
+  "project_name": {
+    "value": "2024 ROAD RESURFACING PROJECT",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": "WORK ORDER NO. 4635, AGREEMENT NO. 120-2024-3011-PCC",
+    "confidence": 0.375
+  },
+  "change_order_number": {
+    "value": "1",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "requested_by": {
+    "value": "COUNTY",
+    "confidence": 0.997
+  },
+  "description": {
+    "value": "The County is adjusting the bid quantities for the Items as shown in the table below at the bid prices. This change order includes costs for all traffic control, labor, materials, and equipment required to complete the work.",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": 1159867.5,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 0,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.988
+  },
+  "needs_review": true,
+  "_meta": {
+    "review_reasons": [
+      "contract_number_shape: WORK ORDER NO. 4635, AGREEMENT NO. 120-2024-3011-PCC",
+      "contract_number: low confidence, 0.38 (readings disagree)"
+    ],
+    "notes": [],
+    "fields": {
+      "project_name": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": null
+      },
+      "contract_number": {
+        "tier": "D",
+        "support": [
+          "text",
+          "transcript"
+        ],
+        "notes": [
+          "readings disagree",
+          "check failed: contract_number_shape"
+        ],
+        "model_sure": null
+      },
+      "change_order_number": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": null
+      },
+      "date": {
+        "tier": "N1",
+        "support": [],
+        "notes": [],
+        "model_sure": null
+      },
+      "requested_by": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": null
+      },
+      "description": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": null
+      },
+      "amount": {
+        "tier": "A",
+        "support": [
+          "image",
+          "math",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": null
+      },
+      "schedule_impact_days": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": null
+      },
+      "approval_status": {
+        "tier": "B",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.667
+      }
+    },
+    "checks": [
+      {
+        "name": "prior_sums_add_up",
+        "ok": true,
+        "detail": "6,650,296.05 + 0.00 vs 6,650,296.05 before this change order"
+      },
+      {
+        "name": "contract_sums_add_up",
+        "ok": true,
+        "detail": "6,650,296.05 + 1,159,867.50 vs new contract sum 7,810,163.55"
+      },
+      {
+        "name": "amount_in_range",
+        "ok": true,
+        "detail": "1159867.5"
+      },
+      {
+        "name": "amount_sign_matches_wording",
+        "ok": true,
+        "detail": "read as increase, amount is 1159867.5"
+      },
+      {
+        "name": "change_smaller_than_contract",
+        "ok": true,
+        "detail": "change 1159867.5 against an original contract sum of 6,650,296.05"
+      },
+      {
+        "name": "days_in_range",
+        "ok": true,
+        "detail": "0"
+      },
+      {
+        "name": "change_order_number_shape",
+        "ok": true,
+        "detail": "1"
+      },
+      {
+        "name": "contract_number_shape",
+        "ok": false,
+        "detail": "WORK ORDER NO. 4635, AGREEMENT NO. 120-2024-3011-PCC"
+      },
+      {
+        "name": "contract_and_change_order_numbers_differ",
+        "ok": true,
+        "detail": "WORK ORDER NO. 4635, AGREEMENT NO. 120-2024-3011-PCC and 1"
+      },
+      {
+        "name": "changes_something",
+        "ok": true,
+        "detail": "amount, schedule_impact_days, description"
+      }
+    ],
+    "document": {
+      "kind": "pdf",
+      "type": "change_order",
+      "pages": 2,
+      "pages_read": [
+        1,
+        2
+      ],
+      "page_kinds": [
+        "digital",
+        "digital"
+      ]
+    },
+    "readings": [
+      "rules",
+      "text",
+      "image",
+      "transcript"
+    ],
+    "model": {
+      "model": "qwen3.5:4b-ctx16k",
+      "output_mode": "text",
+      "request_params": [
+        "reasoning_effort",
+        "temperature",
+        "max_completion_tokens"
+      ],
+      "calls": 0,
+      "cached": 5,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "calibration": "21 labelled documents (dev split), 2026-12-31"
+  }
+}

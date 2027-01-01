@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Bayfront Promenade Seawall Repair",
+    "confidence": 0.988
+  },
+  "contract_number": {
+    "value": "23-755-A",
+    "confidence": 0.997
+  },
+  "change_order_number": {
+    "value": "CO-17",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2024-10-01",
+    "confidence": 0.988
+  },
+  "requested_by": {
+    "value": "Samuel Pruitt",
+    "confidence": 0.988
+  },
+  "description": {
+    "value": "Extend temporary shoring at the east retaining wall for an additional four weeks.",
+    "confidence": 0.988
+  },
+  "amount": {
+    "value": 336634.75,
+    "confidence": 0.988
+  },
+  "schedule_impact_days": {
+    "value": 21,
+    "confidence": 0.988
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.988
+  },
+  "needs_review": false
+}

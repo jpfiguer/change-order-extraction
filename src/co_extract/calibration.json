@@ -1,0 +1,37 @@
+{
+  "fitted_on": "21 labelled documents (dev split), 2026-12-31",
+  "model": "qwen3.5:4b-ctx16k",
+  "threshold": 0.85,
+  "tiers": {
+    "A": {
+      "confidence": 0.997,
+      "right": 93,
+      "seen": 93
+    },
+    "B": {
+      "confidence": 0.988,
+      "right": 73,
+      "seen": 73
+    },
+    "C": {
+      "confidence": 0.7,
+      "right": 0,
+      "seen": 0
+    },
+    "D": {
+      "confidence": 0.375,
+      "right": 1,
+      "seen": 2
+    },
+    "N1": {
+      "confidence": 0.961,
+      "right": 8,
+      "seen": 8
+    },
+    "N2": {
+      "confidence": 0.545,
+      "right": 1,
+      "seen": 1
+    }
+  }
+}

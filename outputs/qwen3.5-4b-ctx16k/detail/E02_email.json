@@ -1,0 +1,194 @@
+{
+  "project_name": {
+    "value": "Riverside Library Renovation",
+    "confidence": 0.988
+  },
+  "contract_number": {
+    "value": "PW-2023-034",
+    "confidence": 0.988
+  },
+  "change_order_number": {
+    "value": "16",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2024-06-11",
+    "confidence": 0.988
+  },
+  "requested_by": {
+    "value": "Renee Castillo, Owner's Representative",
+    "confidence": 0.997
+  },
+  "description": {
+    "value": "Omit the landscape irrigation controller upgrade; the existing controller is to remain.",
+    "confidence": 0.988
+  },
+  "amount": {
+    "value": -89267.98,
+    "confidence": 0.988
+  },
+  "schedule_impact_days": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.988
+  },
+  "needs_review": true,
+  "_meta": {
+    "review_reasons": [
+      "is_an_issued_change_order: looks like a request or proposal"
+    ],
+    "notes": [],
+    "fields": {
+      "project_name": {
+        "tier": "B",
+        "support": [
+          "text"
+        ],
+        "notes": [],
+        "model_sure": null
+      },
+      "contract_number": {
+        "tier": "B",
+        "support": [
+          "text"
+        ],
+        "notes": [],
+        "model_sure": null
+      },
+      "change_order_number": {
+        "tier": "A",
+        "support": [
+          "rules",
+          "text"
+        ],
+        "notes": [],
+        "model_sure": null
+      },
+      "date": {
+        "tier": "B",
+        "support": [
+          "text"
+        ],
+        "notes": [
+          "numeric date read month first"
+        ],
+        "model_sure": null
+      },
+      "requested_by": {
+        "tier": "A",
+        "support": [
+          "rules",
+          "text"
+        ],
+        "notes": [],
+        "model_sure": null
+      },
+      "description": {
+        "tier": "B",
+        "support": [
+          "text"
+        ],
+        "notes": [],
+        "model_sure": null
+      },
+      "amount": {
+        "tier": "B",
+        "support": [
+          "text"
+        ],
+        "notes": [],
+        "model_sure": null
+      },
+      "schedule_impact_days": {
+        "tier": "N1",
+        "support": [],
+        "notes": [],
+        "model_sure": null
+      },
+      "approval_status": {
+        "tier": "B",
+        "support": [
+          "text"
+        ],
+        "notes": [
+          "signatures were read from typed text that shows no place to sign; they were not counted"
+        ],
+        "model_sure": 0.95
+      }
+    },
+    "checks": [
+      {
+        "name": "amount_in_range",
+        "ok": true,
+        "detail": "-89267.98"
+      },
+      {
+        "name": "amount_sign_matches_wording",
+        "ok": true,
+        "detail": "read as decrease, amount is -89267.98"
+      },
+      {
+        "name": "date_in_range",
+        "ok": true,
+        "detail": "2024-06-11"
+      },
+      {
+        "name": "change_order_number_shape",
+        "ok": true,
+        "detail": "16"
+      },
+      {
+        "name": "contract_number_shape",
+        "ok": true,
+        "detail": "PW-2023-034"
+      },
+      {
+        "name": "contract_and_change_order_numbers_differ",
+        "ok": true,
+        "detail": "PW-2023-034 and 16"
+      },
+      {
+        "name": "changes_something",
+        "ok": true,
+        "detail": "amount, description"
+      },
+      {
+        "name": "is_an_issued_change_order",
+        "ok": false,
+        "detail": "looks like a request or proposal"
+      }
+    ],
+    "document": {
+      "kind": "text",
+      "type": "request_or_proposal",
+      "pages": 1,
+      "pages_read": [
+        1
+      ],
+      "page_kinds": [
+        "digital"
+      ]
+    },
+    "readings": [
+      "rules",
+      "text"
+    ],
+    "model": {
+      "model": "qwen3.5:4b-ctx16k",
+      "output_mode": "text",
+      "request_params": [
+        "reasoning_effort",
+        "temperature",
+        "max_completion_tokens"
+      ],
+      "calls": 0,
+      "cached": 1,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "calibration": "21 labelled documents (dev split), 2026-12-31"
+  }
+}

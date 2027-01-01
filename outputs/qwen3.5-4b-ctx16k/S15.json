@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Solano Community College District Belvedere Property Fence",
+    "confidence": 0.375
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "change_order_number": {
+    "value": "001",
+    "confidence": 0.988
+  },
+  "date": {
+    "value": "2024-11-06",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "description": {
+    "value": "Board approval is requested for Change Order #1 to the contract with Arthulia, Inc., the general contractor for the Belvedere Property Fence Project.",
+    "confidence": 0.375
+  },
+  "amount": {
+    "value": 0.0,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 182,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.7
+  },
+  "needs_review": true
+}

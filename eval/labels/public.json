@@ -1,0 +1,454 @@
+{
+ "S01": {
+  "file": "samples/public/S01.pdf",
+  "source": "public",
+  "split": "dev",
+  "layout": "ejcdc",
+  "render": "digital",
+  "traits": [
+   "attachments",
+   "unsigned",
+   "number_spelled"
+  ],
+  "checked": false,
+  "review": false,
+  "unclear": [
+   "requested_by"
+  ],
+  "expect": {
+   "project_name": "WTP Chemical Building/Disinfection Improvements",
+   "contract_number": "W.O. 15-10",
+   "change_order_number": "8",
+   "date": "2016-12-29",
+   "requested_by": null,
+   "description": "See attached CPR's (Change Proposal Request's) No. 20, No. 30, No. 31",
+   "amount": 60668.46,
+   "schedule_impact_days": 6,
+   "approval_status": "pending"
+  },
+  "note": "the attached proposal requests tick 'Initiated by: Engineer'; the change order itself names nobody"
+ },
+ "S02": {
+  "file": "samples/public/S02.pdf",
+  "source": "public",
+  "split": "test",
+  "layout": "county",
+  "render": "scan",
+  "traits": [
+   "cover_memo",
+   "ocr_layer",
+   "number_spelled",
+   "owner_unsigned"
+  ],
+  "checked": false,
+  "review": true,
+  "unclear": [
+   "requested_by",
+   "approval_status"
+  ],
+  "expect": {
+   "project_name": "Mile 6 W Road Project",
+   "contract_number": "C-19-274-04-07",
+   "change_order_number": "5",
+   "date": "2022-04-13",
+   "requested_by": "Contractor",
+   "description": "Various circumstances outside of the contractor's control prompted TCC to request a time extension to the contract. The various items ranged from utility conflicts to coordination with other entities.",
+   "amount": 19600.0,
+   "schedule_impact_days": 69,
+   "approval_status": "pending"
+  },
+  "note": "the cover memo says the change order has been approved; the owner's signature line on the form is empty. page 3 says 'requesting party: contractor'"
+ },
+ "S03": {
+  "file": "samples/public/S03.pdf",
+  "source": "public",
+  "split": "test",
+  "layout": "county_form",
+  "render": "digital",
+  "traits": [
+   "signature_dates_only",
+   "checkboxes",
+   "third_party"
+  ],
+  "checked": false,
+  "review": false,
+  "unclear": [
+   "project_name",
+   "contract_number",
+   "date",
+   "requested_by"
+  ],
+  "expect": {
+   "project_name": "CR 258 Extension",
+   "contract_number": null,
+   "change_order_number": "5",
+   "date": null,
+   "requested_by": null,
+   "description": "4B.Third Party Accommodation. Third party requested work. This Change Order provides payment to the contractor for widening the eastbound pavement, adding a right turn lane/driveway into Liberty Hill's proposed High School, and relocating an existing water line out from under the new Liberty Hill High School driveway.",
+   "amount": 539623.96,
+   "schedule_impact_days": 31,
+   "approval_status": "pending"
+  },
+  "note": "'Project: 22IBF141' is a bid number and 'Roadway: CR 258 Extension' is the nearest thing to a name; the only dates are beside signatures"
+ },
+ "S04": {
+  "file": "samples/public/S04.pdf",
+  "source": "public",
+  "split": "dev",
+  "layout": "county_form",
+  "render": "mixed",
+  "traits": [
+   "signature_dates_only",
+   "figure_in_parentheses_under_an_added_label"
+  ],
+  "checked": false,
+  "review": false,
+  "unclear": [
+   "date"
+  ],
+  "expect": {
+   "project_name": "County Road Seal Coat FY 24",
+   "contract_number": null,
+   "change_order_number": "1",
+   "date": null,
+   "requested_by": null,
+   "description": "Miscellaneous Changes In Site Conditions",
+   "amount": -92418.55,
+   "schedule_impact_days": 0,
+   "approval_status": "pending"
+  },
+  "note": "the only dates are beside signatures; the label reads 'amount added' and the figure is in parentheses, -5.75% of the contract"
+ },
+ "S05": {
+  "file": "samples/public/S05.pdf",
+  "source": "public",
+  "split": "test",
+  "layout": "county_form",
+  "render": "mixed",
+  "traits": [
+   "signature_dates_only"
+  ],
+  "checked": false,
+  "review": false,
+  "unclear": [
+   "date"
+  ],
+  "expect": {
+   "project_name": "CR175 Milling and Inlay",
+   "contract_number": null,
+   "change_order_number": "1",
+   "date": null,
+   "requested_by": null,
+   "description": "Miscellaneous Changes In Site Conditions",
+   "amount": -82644.12,
+   "schedule_impact_days": 0,
+   "approval_status": "pending"
+  },
+  "note": "the only dates are beside signatures"
+ },
+ "S06": {
+  "file": "samples/public/S06.pdf",
+  "source": "public",
+  "split": "test",
+  "layout": "county_form",
+  "render": "scan",
+  "traits": [
+   "stamps",
+   "signature_dates_only",
+   "long_attachments"
+  ],
+  "checked": false,
+  "review": false,
+  "unclear": [
+   "project_name",
+   "date"
+  ],
+  "expect": {
+   "project_name": "SW Bypass",
+   "contract_number": null,
+   "change_order_number": "1",
+   "date": null,
+   "requested_by": null,
+   "description": "2E: Differing Site Conditions. Miscellaneous difference in site conditions (unforeseeable)(Item 9). This Change Order provides the final balancing of the overrun/underrun of Contract quantities on the project as a result of addressing field conditions not accounted for in the original plans.",
+   "amount": -3365.65,
+   "schedule_impact_days": 0,
+   "approval_status": "pending"
+  },
+  "note": "received stamps cover the project box; page 4 calls it the Southwest Bypass Access Route, project 1702-148"
+ },
+ "S07": {
+  "file": "samples/public/S07.pdf",
+  "source": "public",
+  "split": "test",
+  "layout": "county",
+  "render": "digital",
+  "traits": [
+   "unsigned",
+   "no_date"
+  ],
+  "checked": false,
+  "review": false,
+  "unclear": [],
+  "expect": {
+   "project_name": "2024 Road Resurfacing Project",
+   "contract_number": "120-2024-3011-PCC",
+   "change_order_number": "1",
+   "date": null,
+   "requested_by": "COUNTY",
+   "description": "The County is adjusting the bid quantities for the Items as shown in the table below at the bid prices. This change order includes costs for all traffic control, labor, materials, and equipment required to complete the work.",
+   "amount": 1159867.5,
+   "schedule_impact_days": 0,
+   "approval_status": "pending"
+  }
+ },
+ "S08": {
+  "file": "samples/public/S08.pdf",
+  "source": "public",
+  "split": "dev",
+  "layout": "aia_g701",
+  "render": "scan",
+  "traits": [
+   "typewritten",
+   "ocr_layer",
+   "signed"
+  ],
+  "checked": false,
+  "review": false,
+  "unclear": [],
+  "expect": {
+   "project_name": "Alterations to Office Bldg",
+   "contract_number": null,
+   "change_order_number": "1",
+   "date": "2014-05-01",
+   "requested_by": null,
+   "description": "Raise Sills on Windows. Change Aluminum Entrande Door Style to accept hardware. Paint Accent stripe on exterior of building. Cover existing parking lot stripes with asphaltic coating. Add drywall to cover existing wood paneling in conference rm",
+   "amount": 3180.0,
+   "schedule_impact_days": 0,
+   "approval_status": "approved"
+  }
+ },
+ "S09": {
+  "file": "samples/public/S09.pdf",
+  "source": "public",
+  "split": "dev",
+  "layout": "aia_g701",
+  "render": "scan",
+  "traits": [
+   "ocr_layer",
+   "signed"
+  ],
+  "checked": false,
+  "review": false,
+  "unclear": [],
+  "expect": {
+   "project_name": "Champaign County Plaza: Parking Deck Repair",
+   "contract_number": null,
+   "change_order_number": "001",
+   "date": "2023-01-04",
+   "requested_by": null,
+   "description": "All labor and materials to provide and install additional removal and ramp extensions to provide additional bearing at two vehicle ramps and one pedestrian ramp that are being replaced",
+   "amount": 5468.84,
+   "schedule_impact_days": 0,
+   "approval_status": "approved"
+  }
+ },
+ "S10": {
+  "file": "samples/public/S10.pdf",
+  "source": "public",
+  "split": "test",
+  "layout": "aia_g701",
+  "render": "digital",
+  "traits": [
+   "deduct",
+   "unsigned"
+  ],
+  "checked": false,
+  "review": false,
+  "unclear": [],
+  "expect": {
+   "project_name": "New Smoketown Elementary",
+   "contract_number": null,
+   "change_order_number": "GC-13",
+   "date": "2026-09-09",
+   "requested_by": null,
+   "description": "Deduct for remaining allowances.",
+   "amount": -6724.5,
+   "schedule_impact_days": 0,
+   "approval_status": "pending"
+  }
+ },
+ "S11": {
+  "file": "samples/public/S11.pdf",
+  "source": "public",
+  "split": "test",
+  "layout": "aia_g701",
+  "render": "scan",
+  "traits": [
+   "bad_ocr_layer",
+   "owner_unsigned",
+   "number_spelled"
+  ],
+  "checked": false,
+  "review": false,
+  "unclear": [
+   "contract_number"
+  ],
+  "expect": {
+   "project_name": "Owen County Schools - Upgrades and Athletics",
+   "contract_number": null,
+   "change_order_number": "16",
+   "date": "2026-01-07",
+   "requested_by": null,
+   "description": "Proposal 17R - Rework existing sanitary line from football and baseball which was found to be connected to sanitary from old lift station in an improper way that would lead to clogs in the future.",
+   "amount": 14802.03,
+   "schedule_impact_days": 0,
+   "approval_status": "pending"
+  },
+  "note": "'BG #25-161 / REH #378-1024' sits under contract information without a label; the ocr layer reads the amount as 14.802.01"
+ },
+ "S12": {
+  "file": "samples/public/S12.pdf",
+  "source": "public",
+  "split": "test",
+  "layout": "aia_g701",
+  "render": "digital",
+  "traits": [
+   "attachments",
+   "partly_signed"
+  ],
+  "checked": false,
+  "review": false,
+  "unclear": [
+   "contract_number"
+  ],
+  "expect": {
+   "project_name": "Concord Middle School",
+   "contract_number": null,
+   "change_order_number": "045",
+   "date": "2025-02-25",
+   "requested_by": null,
+   "description": "The following PCOs (Potential Change Orders) have been categorized as \"necessary\" and previously reviewed and approved by the Technical Review Committee: PCO-115 FB-5 Acoustically Transparent Fabric Panels Per RFI-483 response PCO-116 Additional Fire Alarm Module - Fire Pump Room",
+   "amount": 4117.32,
+   "schedule_impact_days": 0,
+   "approval_status": "pending"
+  },
+  "note": "the G701 gives no contract number; an attached proposal page prints 'CONTRACT: 1 - Concord Middle School Project'"
+ },
+ "S13": {
+  "file": "samples/public/S13.pdf",
+  "source": "public",
+  "split": "dev",
+  "layout": "aia_g701",
+  "render": "digital",
+  "traits": [
+   "unsigned"
+  ],
+  "checked": false,
+  "review": false,
+  "unclear": [],
+  "expect": {
+   "project_name": "Gymnasium Renovations Haddam Killingworth High School",
+   "contract_number": null,
+   "change_order_number": "012",
+   "date": "2021-02-19",
+   "requested_by": null,
+   "description": "Additional stripping for hurdle lines, break lines, stsrt/finish lines",
+   "amount": 5857.0,
+   "schedule_impact_days": 0,
+   "approval_status": "pending"
+  }
+ },
+ "S14": {
+  "file": "samples/public/S14.pdf",
+  "source": "public",
+  "split": "test",
+  "layout": "agenda_packet",
+  "render": "scan",
+  "traits": [
+   "agenda_packet",
+   "time_only",
+   "ocr_layer",
+   "number_spelled"
+  ],
+  "checked": false,
+  "review": false,
+  "unclear": [
+   "date",
+   "requested_by"
+  ],
+  "expect": {
+   "project_name": "Lyons Road S. of LWDD L-38 Canal to West Atlantic Avenue",
+   "contract_number": null,
+   "change_order_number": "1",
+   "date": "2021-06-07",
+   "requested_by": "John Kopelakis",
+   "description": "Add 47-day time extension to allow FP&L to relocate existing power poles at Station 640+00 to 643+00 Left Roadway Lyons Road and Station 173+/- Left Roadway Farmers Road (Utility Work)",
+   "amount": 0.0,
+   "schedule_impact_days": 47,
+   "approval_status": "pending"
+  },
+  "note": "the request form is dated 6/7/2021, the board meeting 10/19/2021 and the change order page carries only the contractor's signature date; 'Requestor' is on the county's request form"
+ },
+ "S15": {
+  "file": "samples/public/S15.pdf",
+  "source": "public",
+  "split": "test",
+  "layout": "agenda_packet",
+  "render": "digital",
+  "traits": [
+   "agenda_packet",
+   "time_only",
+   "unsigned",
+   "footer_of_another_change_order"
+  ],
+  "checked": false,
+  "review": false,
+  "unclear": [],
+  "expect": {
+   "project_name": "Belvedere Property Fence",
+   "contract_number": null,
+   "change_order_number": "001",
+   "date": "2024-11-06",
+   "requested_by": null,
+   "description": "Change Order #1 is for time extension only to address delays in issuance of Notice to Proceed while MOU was being negotiated.",
+   "amount": 0.0,
+   "schedule_impact_days": 182,
+   "approval_status": "pending"
+  }
+ },
+ "S18": {
+  "file": "samples/public/S18.pdf",
+  "source": "public",
+  "split": "test",
+  "layout": "sf30",
+  "render": "scan",
+  "traits": [
+   "not_a_change_order"
+  ],
+  "checked": false,
+  "review": true,
+  "unclear": [
+   "project_name",
+   "contract_number",
+   "change_order_number",
+   "date",
+   "requested_by",
+   "description",
+   "amount",
+   "schedule_impact_days",
+   "approval_status"
+  ],
+  "expect": {
+   "project_name": null,
+   "contract_number": null,
+   "change_order_number": null,
+   "date": null,
+   "requested_by": null,
+   "description": null,
+   "amount": null,
+   "schedule_impact_days": null,
+   "approval_status": null
+  },
+  "note": "a federal contract modification (SF-30), not a construction change order: the right answer is a flag"
+ }
+}

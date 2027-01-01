@@ -1,0 +1,226 @@
+{
+  "project_name": {
+    "value": "Concord Middle School",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": "1",
+    "confidence": 0.988
+  },
+  "change_order_number": {
+    "value": "045",
+    "confidence": 0.375
+  },
+  "date": {
+    "value": "2025-02-25",
+    "confidence": 0.988
+  },
+  "requested_by": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "description": {
+    "value": "PCO-115 FB-5 Acoustically Transparent Fabric Panels Per RFI-483 response $ 2,675.40 PCO-116 Additional Fire Alarm Module – Fire Pump Room $ 1,441.92",
+    "confidence": 0.375
+  },
+  "amount": {
+    "value": 4117.32,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 0,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.997
+  },
+  "needs_review": true,
+  "_meta": {
+    "review_reasons": [
+      "is_an_issued_change_order: looks like a request or proposal",
+      "change_order_number: low confidence, 0.38 (2 different labelled values in the document)",
+      "description: low confidence, 0.38 (readings disagree)"
+    ],
+    "notes": [],
+    "fields": {
+      "project_name": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text"
+        ],
+        "notes": [],
+        "model_sure": 0.925
+      },
+      "contract_number": {
+        "tier": "B",
+        "support": [
+          "text"
+        ],
+        "notes": [],
+        "model_sure": 0.8
+      },
+      "change_order_number": {
+        "tier": "D",
+        "support": [
+          "text"
+        ],
+        "notes": [
+          "2 different labelled values in the document",
+          "readings disagree"
+        ],
+        "model_sure": 0.85
+      },
+      "date": {
+        "tier": "B",
+        "support": [
+          "text"
+        ],
+        "notes": [
+          "two dates share a label on that line; took the one under change order information",
+          "a date was read but could not be parsed"
+        ],
+        "model_sure": 0.9
+      },
+      "requested_by": {
+        "tier": "N1",
+        "support": [],
+        "notes": [],
+        "model_sure": null
+      },
+      "description": {
+        "tier": "D",
+        "support": [
+          "text"
+        ],
+        "notes": [
+          "readings disagree"
+        ],
+        "model_sure": 0.95
+      },
+      "amount": {
+        "tier": "A",
+        "support": [
+          "math",
+          "rules",
+          "text"
+        ],
+        "notes": [],
+        "model_sure": 0.95
+      },
+      "schedule_impact_days": {
+        "tier": "A",
+        "support": [
+          "rules",
+          "text"
+        ],
+        "notes": [],
+        "model_sure": 0.7
+      },
+      "approval_status": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules"
+        ],
+        "notes": [],
+        "model_sure": 0.95
+      }
+    },
+    "checks": [
+      {
+        "name": "prior_sums_add_up",
+        "ok": true,
+        "detail": "85,175,000.00 + 1,940,791.62 vs 87,115,791.62 before this change order"
+      },
+      {
+        "name": "contract_sums_add_up",
+        "ok": true,
+        "detail": "87,115,791.62 + 4,117.32 vs new contract sum 87,119,908.94"
+      },
+      {
+        "name": "amount_in_range",
+        "ok": true,
+        "detail": "4117.32"
+      },
+      {
+        "name": "amount_sign_matches_wording",
+        "ok": true,
+        "detail": "read as increase, amount is 4117.32"
+      },
+      {
+        "name": "change_smaller_than_contract",
+        "ok": true,
+        "detail": "change 4117.32 against an original contract sum of 85,175,000.00"
+      },
+      {
+        "name": "days_in_range",
+        "ok": true,
+        "detail": "0"
+      },
+      {
+        "name": "date_in_range",
+        "ok": true,
+        "detail": "2025-02-25"
+      },
+      {
+        "name": "change_order_number_shape",
+        "ok": true,
+        "detail": "045"
+      },
+      {
+        "name": "contract_number_shape",
+        "ok": true,
+        "detail": "1"
+      },
+      {
+        "name": "contract_and_change_order_numbers_differ",
+        "ok": true,
+        "detail": "1 and 045"
+      },
+      {
+        "name": "changes_something",
+        "ok": true,
+        "detail": "amount, schedule_impact_days, description"
+      },
+      {
+        "name": "is_an_issued_change_order",
+        "ok": false,
+        "detail": "looks like a request or proposal"
+      }
+    ],
+    "document": {
+      "kind": "pdf",
+      "type": "request_or_proposal",
+      "pages": 14,
+      "pages_read": [
+        1,
+        7
+      ],
+      "page_kinds": [
+        "digital",
+        "digital"
+      ]
+    },
+    "readings": [
+      "rules",
+      "text",
+      "image"
+    ],
+    "model": {
+      "model": "qwen3.5:4b-ctx16k",
+      "output_mode": "text",
+      "request_params": [
+        "reasoning_effort",
+        "temperature",
+        "max_completion_tokens"
+      ],
+      "calls": 0,
+      "cached": 2,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "calibration": "21 labelled documents (dev split), 2026-12-31"
+  }
+}

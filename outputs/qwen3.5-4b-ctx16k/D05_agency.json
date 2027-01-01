@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Summit Park Senior Housing",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": "C-25-0515",
+    "confidence": 0.997
+  },
+  "change_order_number": {
+    "value": "012",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.545
+  },
+  "requested_by": {
+    "value": "Marcus Bell, Project Engineer",
+    "confidence": 0.997
+  },
+  "description": {
+    "value": "Reroute the storm drain around the existing duct bank conflict at station 12+40.",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": 143481.54,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 7,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.988
+  },
+  "needs_review": true
+}

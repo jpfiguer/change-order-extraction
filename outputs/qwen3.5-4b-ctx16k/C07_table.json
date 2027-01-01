@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Cedar Ridge Fire Station No. 4",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": "23-432-A",
+    "confidence": 0.997
+  },
+  "change_order_number": {
+    "value": "11",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2024-11-22",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": "Elena Sokolova, Project Engineer",
+    "confidence": 0.997
+  },
+  "description": {
+    "value": "Remove and dispose of an unforeseen buried concrete footing found during trench excavation.",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": 31459.47,
+    "confidence": 0.375
+  },
+  "schedule_impact_days": {
+    "value": 21,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.988
+  },
+  "needs_review": true
+}

@@ -1,0 +1,165 @@
+{
+  "project_name": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "change_order_number": {
+    "value": null,
+    "confidence": 0.545
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "requested_by": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "description": {
+    "value": null,
+    "confidence": 0.545
+  },
+  "amount": {
+    "value": null,
+    "confidence": 0.545
+  },
+  "schedule_impact_days": {
+    "value": null,
+    "confidence": 0.545
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.375
+  },
+  "needs_review": true,
+  "_meta": {
+    "review_reasons": [
+      "changes_something: no price, scope or schedule change found",
+      "is_a_change_order: this does not look like a change order",
+      "change_order_number: null is doubtful, 0.55 (a labelled value shows in the text but the model did not take it)",
+      "description: null is doubtful, 0.55 (check failed: changes_something)",
+      "amount: null is doubtful, 0.55 (check failed: changes_something)",
+      "schedule_impact_days: null is doubtful, 0.55 (a labelled value shows in the text but the model did not take it)",
+      "approval_status: low confidence, 0.38 (readings disagree)"
+    ],
+    "notes": [],
+    "fields": {
+      "project_name": {
+        "tier": "N1",
+        "support": [],
+        "notes": [],
+        "model_sure": null
+      },
+      "contract_number": {
+        "tier": "N1",
+        "support": [],
+        "notes": [],
+        "model_sure": null
+      },
+      "change_order_number": {
+        "tier": "N2",
+        "support": [],
+        "notes": [
+          "a labelled value shows in the text but the model did not take it"
+        ],
+        "model_sure": null
+      },
+      "date": {
+        "tier": "N1",
+        "support": [],
+        "notes": [],
+        "model_sure": null
+      },
+      "requested_by": {
+        "tier": "N1",
+        "support": [],
+        "notes": [],
+        "model_sure": null
+      },
+      "description": {
+        "tier": "N2",
+        "support": [],
+        "notes": [
+          "check failed: changes_something"
+        ],
+        "model_sure": null
+      },
+      "amount": {
+        "tier": "N2",
+        "support": [],
+        "notes": [
+          "check failed: changes_something"
+        ],
+        "model_sure": null
+      },
+      "schedule_impact_days": {
+        "tier": "N2",
+        "support": [],
+        "notes": [
+          "a labelled value shows in the text but the model did not take it",
+          "check failed: changes_something"
+        ],
+        "model_sure": null
+      },
+      "approval_status": {
+        "tier": "D",
+        "support": [
+          "transcript"
+        ],
+        "notes": [
+          "readings disagree"
+        ],
+        "model_sure": 0.05
+      }
+    },
+    "checks": [
+      {
+        "name": "changes_something",
+        "ok": false,
+        "detail": "no price, scope or schedule change found"
+      },
+      {
+        "name": "is_a_change_order",
+        "ok": false,
+        "detail": "this does not look like a change order"
+      }
+    ],
+    "document": {
+      "kind": "pdf",
+      "type": "other",
+      "pages": 14,
+      "pages_read": [
+        1,
+        14
+      ],
+      "page_kinds": [
+        "ocr_layer",
+        "ocr_layer"
+      ]
+    },
+    "readings": [
+      "rules",
+      "text",
+      "image",
+      "transcript"
+    ],
+    "model": {
+      "model": "qwen3.5:4b-ctx16k",
+      "output_mode": "text",
+      "request_params": [
+        "reasoning_effort",
+        "temperature",
+        "max_completion_tokens"
+      ],
+      "calls": 0,
+      "cached": 5,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "calibration": "21 labelled documents (dev split), 2026-12-31"
+  }
+}

@@ -1,0 +1,1132 @@
+{
+  "A01": {
+    "file": "samples/synthetic/A01_form.pdf",
+    "source": "synthetic",
+    "split": "dev",
+    "layout": "form",
+    "render": "digital",
+    "traits": [],
+    "checked": true,
+    "review": false,
+    "unclear": [],
+    "expect": {
+      "project_name": "Harborview Elementary Roof Replacement",
+      "contract_number": "C-23-0159",
+      "change_order_number": "CO-11",
+      "date": "2024-06-01",
+      "requested_by": "Elena Sokolova, Facilities Manager",
+      "description": "Remove and dispose of an unforeseen buried concrete footing found during trench excavation.",
+      "amount": 385603.77,
+      "schedule_impact_days": 7,
+      "approval_status": "approved"
+    }
+  },
+  "A02": {
+    "file": "samples/synthetic/A02_form.pdf",
+    "source": "synthetic",
+    "split": "test",
+    "layout": "form",
+    "render": "digital",
+    "traits": [
+      "deduct"
+    ],
+    "checked": true,
+    "review": false,
+    "unclear": [],
+    "expect": {
+      "project_name": "Route 9 Culvert Rehabilitation",
+      "contract_number": "PW-2022-049",
+      "change_order_number": "CO-19",
+      "date": "2023-12-21",
+      "requested_by": null,
+      "description": "Delete the specified vinyl wall covering in corridors 201 through 214; paint instead.",
+      "amount": -356573.39,
+      "schedule_impact_days": 0,
+      "approval_status": "pending"
+    }
+  },
+  "A03": {
+    "file": "samples/synthetic/A03_form.pdf",
+    "source": "synthetic",
+    "split": "dev",
+    "layout": "form",
+    "render": "scan",
+    "traits": [],
+    "checked": true,
+    "review": false,
+    "unclear": [],
+    "expect": {
+      "project_name": "Mesa Verde Clinic Tenant Improvement",
+      "contract_number": "23-180-A",
+      "change_order_number": "CO-07",
+      "date": "2024-06-13",
+      "requested_by": "Luis Ortega, Facilities Manager",
+      "description": "Furnish and install additional 4-inch underslab drain line at gridlines C-4 to C-7 per RFI 112.",
+      "amount": 32632.42,
+      "schedule_impact_days": 10,
+      "approval_status": "approved"
+    }
+  },
+  "A04": {
+    "file": "samples/synthetic/A04_form.pdf",
+    "source": "synthetic",
+    "split": "test",
+    "layout": "form",
+    "render": "scan_bad_ocr",
+    "traits": [],
+    "checked": true,
+    "review": false,
+    "unclear": [],
+    "expect": {
+      "project_name": "Riverside Library Renovation",
+      "contract_number": "C-24-0710",
+      "change_order_number": "11",
+      "date": "2025-02-28",
+      "requested_by": "Tom Gallagher, Project Engineer",
+      "description": "Extend temporary shoring at the east retaining wall for an additional four weeks.",
+      "amount": 398016.75,
+      "schedule_impact_days": 21,
+      "approval_status": "approved"
+    }
+  },
+  "A05": {
+    "file": "samples/synthetic/A05_form.pdf",
+    "source": "synthetic",
+    "split": "dev",
+    "layout": "form",
+    "render": "digital",
+    "traits": [
+      "project_no"
+    ],
+    "checked": true,
+    "review": false,
+    "unclear": [],
+    "expect": {
+      "project_name": "Pine Hollow Water Treatment Plant Upgrade",
+      "contract_number": null,
+      "change_order_number": "3",
+      "date": "2023-03-26",
+      "requested_by": "Elena Sokolova, Owner's Representative",
+      "description": "Replace 180 linear feet of deteriorated curb and gutter along Alder Street.",
+      "amount": 0.0,
+      "schedule_impact_days": 14,
+      "approval_status": "approved"
+    }
+  },
+  "A06": {
+    "file": "samples/synthetic/A06_form.pdf",
+    "source": "synthetic",
+    "split": "test",
+    "layout": "form",
+    "render": "digital",
+    "traits": [
+      "sum_typo"
+    ],
+    "checked": true,
+    "review": true,
+    "unclear": [],
+    "expect": {
+      "project_name": "Alder Street Reconstruction, Phase 2",
+      "contract_number": "C-24-0400",
+      "change_order_number": "CO-01",
+      "date": "2025-12-23",
+      "requested_by": "Samuel Pruitt, Owner's Representative",
+      "description": "Upgrade the main switchboard from 1200A to 1600A as directed by the utility.",
+      "amount": 98452.51,
+      "schedule_impact_days": 45,
+      "approval_status": "approved"
+    }
+  },
+  "A07": {
+    "file": "samples/synthetic/A07_form.pdf",
+    "source": "synthetic",
+    "split": "dev",
+    "layout": "form",
+    "render": "scan",
+    "traits": [
+      "deduct"
+    ],
+    "checked": true,
+    "review": false,
+    "unclear": [],
+    "expect": {
+      "project_name": "Northgate Transit Center Parking Structure",
+      "contract_number": "PW-2024-072",
+      "change_order_number": "9",
+      "date": "2025-12-15",
+      "requested_by": "Tom Gallagher, Project Engineer",
+      "description": "Credit for owner-furnished kitchen equipment removed from the contractor's scope.",
+      "amount": -37118.21,
+      "schedule_impact_days": null,
+      "approval_status": "pending"
+    }
+  },
+  "A08": {
+    "file": "samples/synthetic/A08_form.txt",
+    "source": "synthetic",
+    "split": "test",
+    "layout": "form",
+    "render": "text",
+    "traits": [],
+    "checked": true,
+    "review": false,
+    "unclear": [],
+    "expect": {
+      "project_name": "Fairmount Middle School Gymnasium Addition",
+      "contract_number": "2024-692",
+      "change_order_number": "CO-21",
+      "date": "2025-12-08",
+      "requested_by": "Renee Castillo, Project Engineer",
+      "description": "Relocate two rooftop exhaust fans to clear the new skylight curb.",
+      "amount": 330027.74,
+      "schedule_impact_days": 30,
+      "approval_status": "pending"
+    }
+  },
+  "A09": {
+    "file": "samples/synthetic/A09_form.pdf",
+    "source": "synthetic",
+    "split": "dev",
+    "layout": "form",
+    "render": "digital",
+    "traits": [
+      "days_words"
+    ],
+    "checked": true,
+    "review": false,
+    "unclear": [],
+    "expect": {
+      "project_name": "Cedar Ridge Fire Station No. 4",
+      "contract_number": "PW-2025-066",
+      "change_order_number": "009",
+      "date": "2026-04-24",
+      "requested_by": "Owen Hartwell, Project Engineer",
+      "description": "Repair damaged subgrade and place 6 inches of additional aggregate base at the parking lot.",
+      "amount": 46570.53,
+      "schedule_impact_days": 8,
+      "approval_status": "approved"
+    }
+  },
+  "A10": {
+    "file": "samples/synthetic/A10_form.pdf",
+    "source": "synthetic",
+    "split": "test",
+    "layout": "form",
+    "render": "digital",
+    "traits": [
+      "stamp"
+    ],
+    "checked": true,
+    "review": false,
+    "unclear": [],
+    "expect": {
+      "project_name": "Lakeshore Community Center Expansion",
+      "contract_number": "2023-581",
+      "change_order_number": "CO-18",
+      "date": "2024-02-06",
+      "requested_by": "Samuel Pruitt, Facilities Manager",
+      "description": "Replace corroded steel lintels at the north elevation and repoint adjacent brick.",
+      "amount": 286920.34,
+      "schedule_impact_days": 7,
+      "approval_status": "rejected"
+    }
+  },
+  "B01": {
+    "file": "samples/synthetic/B01_letter.pdf",
+    "source": "synthetic",
+    "split": "dev",
+    "layout": "letter",
+    "render": "digital",
+    "traits": [],
+    "checked": true,
+    "review": false,
+    "unclear": [],
+    "expect": {
+      "project_name": "Old Mill Pedestrian Bridge",
+      "contract_number": "24-266-A",
+      "change_order_number": "CO-12",
+      "date": "2025-08-14",
+      "requested_by": "Tom Gallagher, Project Engineer",
+      "description": "Add fire-rated access doors at twelve shaft locations shown on ASI-09.",
+      "amount": 448931.51,
+      "schedule_impact_days": 5,
+      "approval_status": "pending"
+    }
+  },
+  "B02": {
+    "file": "samples/synthetic/B02_letter.pdf",
+    "source": "synthetic",
+    "split": "test",
+    "layout": "letter",
+    "render": "digital",
+    "traits": [
+      "deduct"
+    ],
+    "checked": true,
+    "review": false,
+    "unclear": [],
+    "expect": {
+      "project_name": "Westfield Courthouse HVAC Replacement",
+      "contract_number": null,
+      "change_order_number": "CO-21",
+      "date": "2024-12-10",
+      "requested_by": "Victor Lindqvist, Owner's Representative",
+      "description": "Omit the landscape irrigation controller upgrade; the existing controller is to remain.",
+      "amount": -475455.01,
+      "schedule_impact_days": null,
+      "approval_status": "approved"
+    }
+  },
+  "B03": {
+    "file": "samples/synthetic/B03_letter.pdf",
+    "source": "synthetic",
+    "split": "dev",
+    "layout": "letter",
+    "render": "scan",
+    "traits": [],
+    "checked": true,
+    "review": false,
+    "unclear": [],
+    "expect": {
+      "project_name": "Ashby Avenue Sewer Main Replacement",
+      "contract_number": "24-339-A",
+      "change_order_number": "CO-20",
+      "date": "2025-10-05",
+      "requested_by": "Elena Sokolova, Owner's Representative",
+      "description": "Remove and dispose of an unforeseen buried concrete footing found during trench excavation.",
+      "amount": 390599.66,
+      "schedule_impact_days": 5,
+      "approval_status": "approved"
+    }
+  },
+  "B04": {
+    "file": "samples/synthetic/B04_letter.pdf",
+    "source": "synthetic",
+    "split": "test",
+    "layout": "letter",
+    "render": "digital",
+    "traits": [],
+    "checked": true,
+    "review": false,
+    "unclear": [],
+    "expect": {
+      "project_name": "Tri-County Regional Airport Hangar 6",
+      "contract_number": "PW-2022-077",
+      "change_order_number": "015",
+      "date": "2023-09-29",
+      "requested_by": "Priya Raman, Facilities Manager",
+      "description": "Install owner-requested card readers at six exterior doors, including conduit and wiring.",
+      "amount": 33301.39,
+      "schedule_impact_days": 0,
+      "approval_status": "approved"
+    }
+  },
+  "B05": {
+    "file": "samples/synthetic/B05_letter.pdf",
+    "source": "synthetic",
+    "split": "dev",
+    "layout": "letter",
+    "render": "digital",
+    "traits": [
+      "amount_words"
+    ],
+    "checked": true,
+    "review": false,
+    "unclear": [],
+    "expect": {
+      "project_name": "Summit Park Senior Housing",
+      "contract_number": "PW-2025-030",
+      "change_order_number": "013",
+      "date": "2026-09-12",
+      "requested_by": null,
+      "description": "Furnish and install additional 4-inch underslab drain line at gridlines C-4 to C-7 per RFI 112.",
+      "amount": 12500.0,
+      "schedule_impact_days": null,
+      "approval_status": "approved"
+    }
+  },
+  "B06": {
+    "file": "samples/synthetic/B06_letter.txt",
+    "source": "synthetic",
+    "split": "test",
+    "layout": "letter",
+    "render": "text",
+    "traits": [],
+    "checked": true,
+    "review": false,
+    "unclear": [],
+    "expect": {
+      "project_name": "Bayfront Promenade Seawall Repair",
+      "contract_number": "23-755-A",
+      "change_order_number": "CO-17",
+      "date": "2024-10-01",
+      "requested_by": "Samuel Pruitt, Owner's Representative",
+      "description": "Extend temporary shoring at the east retaining wall for an additional four weeks.",
+      "amount": 336634.75,
+      "schedule_impact_days": 21,
+      "approval_status": "approved"
+    }
+  },
+  "B07": {
+    "file": "samples/synthetic/B07_letter.pdf",
+    "source": "synthetic",
+    "split": "dev",
+    "layout": "letter",
+    "render": "digital",
+    "traits": [
+      "proposal"
+    ],
+    "checked": true,
+    "review": true,
+    "unclear": [
+      "change_order_number",
+      "approval_status"
+    ],
+    "expect": {
+      "project_name": "Harborview Elementary Roof Replacement",
+      "contract_number": "2022-616",
+      "change_order_number": "010",
+      "date": "2023-08-13",
+      "requested_by": "Nadia Haddad, Facilities Manager",
+      "description": "Replace 180 linear feet of deteriorated curb and gutter along Alder Street.",
+      "amount": 89915.96,
+      "schedule_impact_days": 7,
+      "approval_status": "pending"
+    }
+  },
+  "B08": {
+    "file": "samples/synthetic/B08_letter.pdf",
+    "source": "synthetic",
+    "split": "test",
+    "layout": "letter",
+    "render": "scan_ocr",
+    "traits": [
+      "deduct"
+    ],
+    "checked": true,
+    "review": false,
+    "unclear": [],
+    "expect": {
+      "project_name": "Route 9 Culvert Rehabilitation",
+      "contract_number": "C-23-0850",
+      "change_order_number": "021",
+      "date": "2024-01-08",
+      "requested_by": "Dana Whitfield, Facilities Manager",
+      "description": "Delete the specified vinyl wall covering in corridors 201 through 214; paint instead.",
+      "amount": -475705.88,
+      "schedule_impact_days": 5,
+      "approval_status": "approved"
+    }
+  },
+  "C01": {
+    "file": "samples/synthetic/C01_table.pdf",
+    "source": "synthetic",
+    "split": "dev",
+    "layout": "table",
+    "render": "digital",
+    "traits": [],
+    "checked": true,
+    "review": false,
+    "unclear": [],
+    "expect": {
+      "project_name": "Mesa Verde Clinic Tenant Improvement",
+      "contract_number": "23-236-A",
+      "change_order_number": "003",
+      "date": "2024-03-12",
+      "requested_by": "Samuel Pruitt, Owner's Representative",
+      "description": "Reroute the storm drain around the existing duct bank conflict at station 12+40.",
+      "amount": 27738.98,
+      "schedule_impact_days": 3,
+      "approval_status": "approved"
+    }
+  },
+  "C02": {
+    "file": "samples/synthetic/C02_table.pdf",
+    "source": "synthetic",
+    "split": "test",
+    "layout": "table",
+    "render": "digital",
+    "traits": [
+      "deduct"
+    ],
+    "checked": true,
+    "review": false,
+    "unclear": [],
+    "expect": {
+      "project_name": "Riverside Library Renovation",
+      "contract_number": "PW-2024-055",
+      "change_order_number": "CO-14",
+      "date": "2025-11-25",
+      "requested_by": "Samuel Pruitt, Owner's Representative",
+      "description": "Omit the landscape irrigation controller upgrade; the existing controller is to remain.",
+      "amount": -390579.91,
+      "schedule_impact_days": null,
+      "approval_status": "pending"
+    }
+  },
+  "C03": {
+    "file": "samples/synthetic/C03_table.pdf",
+    "source": "synthetic",
+    "split": "dev",
+    "layout": "table",
+    "render": "scan",
+    "traits": [],
+    "checked": true,
+    "review": false,
+    "unclear": [],
+    "expect": {
+      "project_name": "Pine Hollow Water Treatment Plant Upgrade",
+      "contract_number": "22-670-A",
+      "change_order_number": "22",
+      "date": "2023-12-31",
+      "requested_by": "Victor Lindqvist, Owner's Representative",
+      "description": "Repair damaged subgrade and place 6 inches of additional aggregate base at the parking lot.",
+      "amount": 146177.29,
+      "schedule_impact_days": 14,
+      "approval_status": "approved"
+    }
+  },
+  "C04": {
+    "file": "samples/synthetic/C04_table.pdf",
+    "source": "synthetic",
+    "split": "test",
+    "layout": "table",
+    "render": "digital",
+    "traits": [
+      "second"
+    ],
+    "checked": true,
+    "review": true,
+    "unclear": [],
+    "expect": {
+      "project_name": "Alder Street Reconstruction, Phase 2",
+      "contract_number": "2023-963",
+      "change_order_number": "012",
+      "date": "2024-10-19",
+      "requested_by": "Luis Ortega, Project Engineer",
+      "description": "Replace corroded steel lintels at the north elevation and repoint adjacent brick.",
+      "amount": 174778.39,
+      "schedule_impact_days": 21,
+      "approval_status": "approved"
+    }
+  },
+  "C05": {
+    "file": "samples/synthetic/C05_table.pdf",
+    "source": "synthetic",
+    "split": "dev",
+    "layout": "table",
+    "render": "digital",
+    "traits": [
+      "status_line"
+    ],
+    "checked": true,
+    "review": false,
+    "unclear": [],
+    "expect": {
+      "project_name": "Northgate Transit Center Parking Structure",
+      "contract_number": null,
+      "change_order_number": "4",
+      "date": "2023-03-01",
+      "requested_by": null,
+      "description": "Add fire-rated access doors at twelve shaft locations shown on ASI-09.",
+      "amount": 222231.58,
+      "schedule_impact_days": null,
+      "approval_status": "approved"
+    }
+  },
+  "C06": {
+    "file": "samples/synthetic/C06_table.pdf",
+    "source": "synthetic",
+    "split": "test",
+    "layout": "table",
+    "render": "digital",
+    "traits": [],
+    "checked": true,
+    "review": false,
+    "unclear": [],
+    "expect": {
+      "project_name": "Fairmount Middle School Gymnasium Addition",
+      "contract_number": "PW-2024-045",
+      "change_order_number": "004",
+      "date": "2025-05-29",
+      "requested_by": "Luis Ortega, Owner's Representative",
+      "description": "Provide weekend overtime to recover schedule lost to the owner's late equipment delivery.",
+      "amount": 93008.48,
+      "schedule_impact_days": 21,
+      "approval_status": "approved"
+    }
+  },
+  "C07": {
+    "file": "samples/synthetic/C07_table.pdf",
+    "source": "synthetic",
+    "split": "dev",
+    "layout": "table",
+    "render": "scan_bad_ocr",
+    "traits": [],
+    "checked": true,
+    "review": false,
+    "unclear": [],
+    "expect": {
+      "project_name": "Cedar Ridge Fire Station No. 4",
+      "contract_number": "23-432-A",
+      "change_order_number": "11",
+      "date": "2024-11-22",
+      "requested_by": "Elena Sokolova, Project Engineer",
+      "description": "Remove and dispose of an unforeseen buried concrete footing found during trench excavation.",
+      "amount": 31459.47,
+      "schedule_impact_days": 21,
+      "approval_status": "approved"
+    }
+  },
+  "C08": {
+    "file": "samples/synthetic/C08_table.pdf",
+    "source": "synthetic",
+    "split": "test",
+    "layout": "table",
+    "render": "digital",
+    "traits": [
+      "clash"
+    ],
+    "checked": true,
+    "review": true,
+    "unclear": [
+      "amount"
+    ],
+    "expect": {
+      "project_name": "Lakeshore Community Center Expansion",
+      "contract_number": "2022-202",
+      "change_order_number": "14",
+      "date": "2023-07-28",
+      "requested_by": "Nadia Haddad, Owner's Representative",
+      "description": "Install owner-requested card readers at six exterior doors, including conduit and wiring.",
+      "amount": 417640.38,
+      "schedule_impact_days": 21,
+      "approval_status": "approved"
+    }
+  },
+  "D01": {
+    "file": "samples/synthetic/D01_agency.pdf",
+    "source": "synthetic",
+    "split": "dev",
+    "layout": "agency",
+    "render": "digital",
+    "traits": [
+      "stamp"
+    ],
+    "checked": true,
+    "review": false,
+    "unclear": [],
+    "expect": {
+      "project_name": "Old Mill Pedestrian Bridge",
+      "contract_number": "2024-780",
+      "change_order_number": "007",
+      "date": "2025-01-11",
+      "requested_by": "Priya Raman, Project Engineer",
+      "description": "Furnish and install additional 4-inch underslab drain line at gridlines C-4 to C-7 per RFI 112.",
+      "amount": 148310.57,
+      "schedule_impact_days": 10,
+      "approval_status": "approved"
+    }
+  },
+  "D02": {
+    "file": "samples/synthetic/D02_agency.pdf",
+    "source": "synthetic",
+    "split": "test",
+    "layout": "agency",
+    "render": "digital",
+    "traits": [
+      "deduct"
+    ],
+    "checked": true,
+    "review": false,
+    "unclear": [],
+    "expect": {
+      "project_name": "Westfield Courthouse HVAC Replacement",
+      "contract_number": "C-24-0353",
+      "change_order_number": "7",
+      "date": "2025-05-25",
+      "requested_by": "Victor Lindqvist, Facilities Manager",
+      "description": "Omit the landscape irrigation controller upgrade; the existing controller is to remain.",
+      "amount": -206286.11,
+      "schedule_impact_days": 0,
+      "approval_status": "pending"
+    }
+  },
+  "D03": {
+    "file": "samples/synthetic/D03_agency.pdf",
+    "source": "synthetic",
+    "split": "dev",
+    "layout": "agency",
+    "render": "scan",
+    "traits": [],
+    "checked": true,
+    "review": false,
+    "unclear": [],
+    "expect": {
+      "project_name": "Ashby Avenue Sewer Main Replacement",
+      "contract_number": "2023-145",
+      "change_order_number": "13",
+      "date": "2024-07-23",
+      "requested_by": "Luis Ortega, Owner's Representative",
+      "description": "Replace 180 linear feet of deteriorated curb and gutter along Alder Street.",
+      "amount": 329516.07,
+      "schedule_impact_days": 14,
+      "approval_status": "approved"
+    }
+  },
+  "D04": {
+    "file": "samples/synthetic/D04_agency.pdf",
+    "source": "synthetic",
+    "split": "test",
+    "layout": "agency",
+    "render": "scan_ocr",
+    "traits": [
+      "deduct"
+    ],
+    "checked": true,
+    "review": false,
+    "unclear": [],
+    "expect": {
+      "project_name": "Tri-County Regional Airport Hangar 6",
+      "contract_number": "22-420-A",
+      "change_order_number": "CO-03",
+      "date": "2023-08-14",
+      "requested_by": "Marcus Bell, Project Engineer",
+      "description": "Delete the specified vinyl wall covering in corridors 201 through 214; paint instead.",
+      "amount": -286067.51,
+      "schedule_impact_days": 14,
+      "approval_status": "approved"
+    }
+  },
+  "D05": {
+    "file": "samples/synthetic/D05_agency.pdf",
+    "source": "synthetic",
+    "split": "dev",
+    "layout": "agency",
+    "render": "digital",
+    "traits": [],
+    "checked": true,
+    "review": false,
+    "unclear": [],
+    "expect": {
+      "project_name": "Summit Park Senior Housing",
+      "contract_number": "C-25-0515",
+      "change_order_number": "012",
+      "date": null,
+      "requested_by": "Marcus Bell, Project Engineer",
+      "description": "Reroute the storm drain around the existing duct bank conflict at station 12+40.",
+      "amount": 143481.54,
+      "schedule_impact_days": 7,
+      "approval_status": "approved"
+    }
+  },
+  "D06": {
+    "file": "samples/synthetic/D06_agency.pdf",
+    "source": "synthetic",
+    "split": "test",
+    "layout": "agency",
+    "render": "digital",
+    "traits": [],
+    "checked": true,
+    "review": false,
+    "unclear": [],
+    "expect": {
+      "project_name": "Bayfront Promenade Seawall Repair",
+      "contract_number": "PW-2025-034",
+      "change_order_number": "9",
+      "date": "2026-01-15",
+      "requested_by": "Luis Ortega, Project Engineer",
+      "description": "Relocate two rooftop exhaust fans to clear the new skylight curb.",
+      "amount": null,
+      "schedule_impact_days": 15,
+      "approval_status": "approved"
+    }
+  },
+  "D07": {
+    "file": "samples/synthetic/D07_agency.pdf",
+    "source": "synthetic",
+    "split": "dev",
+    "layout": "agency",
+    "render": "digital",
+    "traits": [
+      "not_a_co"
+    ],
+    "checked": true,
+    "review": true,
+    "unclear": [
+      "project_name",
+      "contract_number",
+      "change_order_number",
+      "date",
+      "requested_by",
+      "description",
+      "amount",
+      "schedule_impact_days",
+      "approval_status"
+    ],
+    "expect": {
+      "project_name": "Harborview Elementary Roof Replacement",
+      "contract_number": "25-397-A",
+      "change_order_number": "020",
+      "date": "2026-06-29",
+      "requested_by": "Samuel Pruitt, Facilities Manager",
+      "description": "Repair damaged subgrade and place 6 inches of additional aggregate base at the parking lot.",
+      "amount": 54809.75,
+      "schedule_impact_days": 21,
+      "approval_status": "approved"
+    }
+  },
+  "D08": {
+    "file": "samples/synthetic/D08_agency.pdf",
+    "source": "synthetic",
+    "split": "test",
+    "layout": "agency",
+    "render": "digital",
+    "traits": [
+      "directive"
+    ],
+    "checked": true,
+    "review": true,
+    "unclear": [
+      "change_order_number",
+      "amount",
+      "approval_status"
+    ],
+    "expect": {
+      "project_name": "Route 9 Culvert Rehabilitation",
+      "contract_number": "22-616-A",
+      "change_order_number": "CO-21",
+      "date": "2023-11-29",
+      "requested_by": "Samuel Pruitt, Project Engineer",
+      "description": "Replace corroded steel lintels at the north elevation and repoint adjacent brick.",
+      "amount": null,
+      "schedule_impact_days": null,
+      "approval_status": "pending"
+    }
+  },
+  "E01": {
+    "file": "samples/synthetic/E01_email.txt",
+    "source": "synthetic",
+    "split": "dev",
+    "layout": "email",
+    "render": "text",
+    "traits": [
+      "status_line"
+    ],
+    "checked": true,
+    "review": false,
+    "unclear": [],
+    "expect": {
+      "project_name": "Mesa Verde Clinic Tenant Improvement",
+      "contract_number": "PW-2023-064",
+      "change_order_number": "12",
+      "date": "2024-11-29",
+      "requested_by": "Elena Sokolova, Owner's Representative",
+      "description": "Add fire-rated access doors at twelve shaft locations shown on ASI-09.",
+      "amount": 351918.6,
+      "schedule_impact_days": 3,
+      "approval_status": "approved"
+    }
+  },
+  "E02": {
+    "file": "samples/synthetic/E02_email.txt",
+    "source": "synthetic",
+    "split": "test",
+    "layout": "email",
+    "render": "text",
+    "traits": [
+      "deduct",
+      "status_line"
+    ],
+    "checked": true,
+    "review": false,
+    "unclear": [],
+    "expect": {
+      "project_name": "Riverside Library Renovation",
+      "contract_number": "PW-2023-034",
+      "change_order_number": "16",
+      "date": "2024-06-11",
+      "requested_by": "Renee Castillo, Owner's Representative",
+      "description": "Omit the landscape irrigation controller upgrade; the existing controller is to remain.",
+      "amount": -89267.98,
+      "schedule_impact_days": null,
+      "approval_status": "pending"
+    }
+  },
+  "E03": {
+    "file": "samples/synthetic/E03_email.txt",
+    "source": "synthetic",
+    "split": "dev",
+    "layout": "email",
+    "render": "text",
+    "traits": [
+      "stacked"
+    ],
+    "checked": true,
+    "review": false,
+    "unclear": [
+      "approval_status"
+    ],
+    "expect": {
+      "project_name": "Pine Hollow Water Treatment Plant Upgrade",
+      "contract_number": "C-25-0890",
+      "change_order_number": "19",
+      "date": "2026-01-24",
+      "requested_by": "Dana Whitfield, Project Engineer",
+      "description": "Remove and dispose of an unforeseen buried concrete footing found during trench excavation.",
+      "amount": 66192.15,
+      "schedule_impact_days": 45,
+      "approval_status": "pending"
+    }
+  },
+  "E04": {
+    "file": "samples/synthetic/E04_email.txt",
+    "source": "synthetic",
+    "split": "test",
+    "layout": "email",
+    "render": "text",
+    "traits": [
+      "status_line"
+    ],
+    "checked": true,
+    "review": false,
+    "unclear": [],
+    "expect": {
+      "project_name": "Alder Street Reconstruction, Phase 2",
+      "contract_number": "22-350-A",
+      "change_order_number": "23",
+      "date": "2023-07-05",
+      "requested_by": "Victor Lindqvist, Project Engineer",
+      "description": "Install owner-requested card readers at six exterior doors, including conduit and wiring.",
+      "amount": null,
+      "schedule_impact_days": null,
+      "approval_status": "pending"
+    }
+  },
+  "E05": {
+    "file": "samples/synthetic/E05_email.txt",
+    "source": "synthetic",
+    "split": "dev",
+    "layout": "email",
+    "render": "text",
+    "traits": [],
+    "checked": true,
+    "review": false,
+    "unclear": [],
+    "expect": {
+      "project_name": "Northgate Transit Center Parking Structure",
+      "contract_number": "PW-2023-055",
+      "change_order_number": "20",
+      "date": "2024-07-28",
+      "requested_by": "Owen Hartwell, Owner's Representative",
+      "description": "Furnish and install additional 4-inch underslab drain line at gridlines C-4 to C-7 per RFI 112.",
+      "amount": 332284.22,
+      "schedule_impact_days": 10,
+      "approval_status": "pending"
+    }
+  },
+  "E06": {
+    "file": "samples/synthetic/E06_email.txt",
+    "source": "synthetic",
+    "split": "test",
+    "layout": "email",
+    "render": "text",
+    "traits": [
+      "status_line"
+    ],
+    "checked": true,
+    "review": false,
+    "unclear": [],
+    "expect": {
+      "project_name": "Fairmount Middle School Gymnasium Addition",
+      "contract_number": "PW-2024-020",
+      "change_order_number": "01",
+      "date": "2025-05-14",
+      "requested_by": "Tom Gallagher, Facilities Manager",
+      "description": "Extend temporary shoring at the east retaining wall for an additional four weeks.",
+      "amount": 206892.35,
+      "schedule_impact_days": 21,
+      "approval_status": "rejected"
+    }
+  },
+  "E07": {
+    "file": "samples/synthetic/E07_email.txt",
+    "source": "synthetic",
+    "split": "dev",
+    "layout": "email",
+    "render": "text",
+    "traits": [
+      "second"
+    ],
+    "checked": true,
+    "review": true,
+    "unclear": [],
+    "expect": {
+      "project_name": "Cedar Ridge Fire Station No. 4",
+      "contract_number": "24-839-A",
+      "change_order_number": "07",
+      "date": "2025-03-11",
+      "requested_by": "Nadia Haddad, Facilities Manager",
+      "description": "Replace 180 linear feet of deteriorated curb and gutter along Alder Street.",
+      "amount": 88467.06,
+      "schedule_impact_days": 21,
+      "approval_status": null
+    }
+  },
+  "E08": {
+    "file": "samples/synthetic/E08_email.txt",
+    "source": "synthetic",
+    "split": "test",
+    "layout": "email",
+    "render": "text",
+    "traits": [],
+    "checked": true,
+    "review": false,
+    "unclear": [],
+    "expect": {
+      "project_name": "Lakeshore Community Center Expansion",
+      "contract_number": null,
+      "change_order_number": "08",
+      "date": null,
+      "requested_by": null,
+      "description": "Upgrade the main switchboard from 1200A to 1600A as directed by the utility.",
+      "amount": 242835.1,
+      "schedule_impact_days": 5,
+      "approval_status": null
+    }
+  },
+  "F01": {
+    "file": "samples/synthetic/F01_sub.pdf",
+    "source": "synthetic",
+    "split": "test",
+    "layout": "sub",
+    "render": "digital",
+    "traits": [],
+    "checked": true,
+    "review": false,
+    "unclear": [],
+    "expect": {
+      "project_name": "Old Mill Pedestrian Bridge",
+      "contract_number": "23-205-A",
+      "change_order_number": "07",
+      "date": "2024-06-17",
+      "requested_by": "Owen Hartwell, Owner's Representative",
+      "description": "Reroute the storm drain around the existing duct bank conflict at station 12+40.",
+      "amount": 446198.97,
+      "schedule_impact_days": 3,
+      "approval_status": "approved"
+    }
+  },
+  "F02": {
+    "file": "samples/synthetic/F02_sub.pdf",
+    "source": "synthetic",
+    "split": "test",
+    "layout": "sub",
+    "render": "digital",
+    "traits": [
+      "deduct"
+    ],
+    "checked": true,
+    "review": false,
+    "unclear": [],
+    "expect": {
+      "project_name": "Westfield Courthouse HVAC Replacement",
+      "contract_number": "PW-2025-090",
+      "change_order_number": "18",
+      "date": "2026-05-26",
+      "requested_by": "Samuel Pruitt, Facilities Manager",
+      "description": "Omit the landscape irrigation controller upgrade; the existing controller is to remain.",
+      "amount": -336779.07,
+      "schedule_impact_days": 10,
+      "approval_status": "pending"
+    }
+  },
+  "F03": {
+    "file": "samples/synthetic/F03_sub.pdf",
+    "source": "synthetic",
+    "split": "test",
+    "layout": "sub",
+    "render": "scan",
+    "traits": [],
+    "checked": true,
+    "review": false,
+    "unclear": [],
+    "expect": {
+      "project_name": "Ashby Avenue Sewer Main Replacement",
+      "contract_number": "2023-654",
+      "change_order_number": "03",
+      "date": "2024-05-14",
+      "requested_by": "Owen Hartwell, Project Engineer",
+      "description": "Repair damaged subgrade and place 6 inches of additional aggregate base at the parking lot.",
+      "amount": 451242.95,
+      "schedule_impact_days": 14,
+      "approval_status": "approved"
+    }
+  },
+  "F04": {
+    "file": "samples/synthetic/F04_sub.pdf",
+    "source": "synthetic",
+    "split": "test",
+    "layout": "sub",
+    "render": "digital",
+    "traits": [],
+    "checked": true,
+    "review": false,
+    "unclear": [],
+    "expect": {
+      "project_name": "Tri-County Regional Airport Hangar 6",
+      "contract_number": "PW-2025-057",
+      "change_order_number": "12",
+      "date": "2026-05-28",
+      "requested_by": null,
+      "description": "Replace corroded steel lintels at the north elevation and repoint adjacent brick.",
+      "amount": 296904.79,
+      "schedule_impact_days": null,
+      "approval_status": "approved"
+    }
+  },
+  "F05": {
+    "file": "samples/synthetic/F05_sub.pdf",
+    "source": "synthetic",
+    "split": "test",
+    "layout": "sub",
+    "render": "scan_ocr",
+    "traits": [],
+    "checked": true,
+    "review": false,
+    "unclear": [],
+    "expect": {
+      "project_name": "Summit Park Senior Housing",
+      "contract_number": "22-922-A",
+      "change_order_number": "09",
+      "date": "2023-10-07",
+      "requested_by": "Marcus Bell, Owner's Representative",
+      "description": "Add fire-rated access doors at twelve shaft locations shown on ASI-09.",
+      "amount": 294932.72,
+      "schedule_impact_days": 21,
+      "approval_status": "pending"
+    }
+  },
+  "F06": {
+    "file": "samples/synthetic/F06_sub.pdf",
+    "source": "synthetic",
+    "split": "test",
+    "layout": "sub",
+    "render": "digital",
+    "traits": [],
+    "checked": true,
+    "review": false,
+    "unclear": [],
+    "expect": {
+      "project_name": "Bayfront Promenade Seawall Repair",
+      "contract_number": "2023-302",
+      "change_order_number": "07",
+      "date": "2024-12-29",
+      "requested_by": "Luis Ortega, Project Engineer",
+      "description": "Provide weekend overtime to recover schedule lost to the owner's late equipment delivery.",
+      "amount": 0.0,
+      "schedule_impact_days": 0,
+      "approval_status": "approved"
+    }
+  }
+}

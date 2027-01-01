@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Alder Street Reconstruction, Phase 2",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": "C-24-0400",
+    "confidence": 0.997
+  },
+  "change_order_number": {
+    "value": "CO-01",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2025-12-23",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": "Samuel Pruitt, Owner's Representative",
+    "confidence": 0.997
+  },
+  "description": {
+    "value": "Upgrade the main switchboard from 1200A to 1600A as directed by the utility.",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": 98452.51,
+    "confidence": 0.375
+  },
+  "schedule_impact_days": {
+    "value": 45,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.988
+  },
+  "needs_review": true
+}

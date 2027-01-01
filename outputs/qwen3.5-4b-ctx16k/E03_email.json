@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Pine Hollow Water Treatment Plant Upgrade",
+    "confidence": 0.988
+  },
+  "contract_number": {
+    "value": "C-25-0890",
+    "confidence": 0.988
+  },
+  "change_order_number": {
+    "value": "19",
+    "confidence": 0.988
+  },
+  "date": {
+    "value": "2026-01-24",
+    "confidence": 0.988
+  },
+  "requested_by": {
+    "value": "Dana Whitfield, Project Engineer",
+    "confidence": 0.988
+  },
+  "description": {
+    "value": "Remove and dispose of an unforeseen buried concrete footing found during trench excavation.",
+    "confidence": 0.988
+  },
+  "amount": {
+    "value": 66192.15,
+    "confidence": 0.988
+  },
+  "schedule_impact_days": {
+    "value": 45,
+    "confidence": 0.988
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.988
+  },
+  "needs_review": false
+}

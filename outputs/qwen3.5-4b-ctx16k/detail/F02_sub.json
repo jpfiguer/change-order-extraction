@@ -1,0 +1,227 @@
+{
+  "project_name": {
+    "value": "Westfield Courthouse HVAC Replacement",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": "PW-2025-090",
+    "confidence": 0.997
+  },
+  "change_order_number": {
+    "value": "18",
+    "confidence": 0.988
+  },
+  "date": {
+    "value": "2026-05-26",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": "Samuel Pruitt, Facilities Manager",
+    "confidence": 0.997
+  },
+  "description": {
+    "value": "Omit the landscape irrigation controller upgrade; the existing controller is to remain.",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": -336779.07,
+    "confidence": 0.375
+  },
+  "schedule_impact_days": {
+    "value": 10,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.988
+  },
+  "needs_review": true,
+  "_meta": {
+    "review_reasons": [
+      "amount_sign_matches_wording: read as increase, amount is -336779.07",
+      "amount: low confidence, 0.38 (check failed: amount_sign_matches_wording)"
+    ],
+    "notes": [],
+    "fields": {
+      "project_name": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": null
+      },
+      "contract_number": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 1.0
+      },
+      "change_order_number": {
+        "tier": "B",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [
+          "a value was read but it is not in the document where its quote points"
+        ],
+        "model_sure": 1.0
+      },
+      "date": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 1.0
+      },
+      "requested_by": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 1.0
+      },
+      "description": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 1.0
+      },
+      "amount": {
+        "tier": "D",
+        "support": [
+          "image",
+          "math",
+          "text",
+          "transcript"
+        ],
+        "notes": [
+          "check failed: amount_sign_matches_wording"
+        ],
+        "model_sure": 1.0
+      },
+      "schedule_impact_days": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 1.0
+      },
+      "approval_status": {
+        "tier": "B",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.667
+      }
+    },
+    "checks": [
+      {
+        "name": "amount_in_range",
+        "ok": true,
+        "detail": "-336779.07"
+      },
+      {
+        "name": "amount_sign_matches_wording",
+        "ok": false,
+        "detail": "read as increase, amount is -336779.07"
+      },
+      {
+        "name": "change_smaller_than_contract",
+        "ok": true,
+        "detail": "change -336779.07 against an original contract sum of 11,653,913.36"
+      },
+      {
+        "name": "days_in_range",
+        "ok": true,
+        "detail": "10"
+      },
+      {
+        "name": "date_in_range",
+        "ok": true,
+        "detail": "2026-05-26"
+      },
+      {
+        "name": "signed_on_or_after_date",
+        "ok": true,
+        "detail": "dated 2026-05-26, first signature 2026-05-28"
+      },
+      {
+        "name": "change_order_number_shape",
+        "ok": true,
+        "detail": "18"
+      },
+      {
+        "name": "contract_number_shape",
+        "ok": true,
+        "detail": "PW-2025-090"
+      },
+      {
+        "name": "contract_and_change_order_numbers_differ",
+        "ok": true,
+        "detail": "PW-2025-090 and 18"
+      },
+      {
+        "name": "changes_something",
+        "ok": true,
+        "detail": "amount, schedule_impact_days, description"
+      }
+    ],
+    "document": {
+      "kind": "pdf",
+      "type": "change_order",
+      "pages": 1,
+      "pages_read": [
+        1
+      ],
+      "page_kinds": [
+        "digital"
+      ]
+    },
+    "readings": [
+      "rules",
+      "text",
+      "image",
+      "transcript"
+    ],
+    "model": {
+      "model": "qwen3.5:4b-ctx16k",
+      "output_mode": "text",
+      "request_params": [
+        "reasoning_effort",
+        "temperature",
+        "max_completion_tokens"
+      ],
+      "calls": 0,
+      "cached": 5,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "calibration": "21 labelled documents (dev split), 2026-12-31"
+  }
+}

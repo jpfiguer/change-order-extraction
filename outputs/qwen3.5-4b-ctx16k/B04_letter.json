@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Tri-County Regional Airport Hangar 6",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": "PW-2022-077",
+    "confidence": 0.997
+  },
+  "change_order_number": {
+    "value": "015",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2023-09-29",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": "Priya Raman, Facilities Manager",
+    "confidence": 0.997
+  },
+  "description": {
+    "value": "Install owner-requested card readers at six exterior doors, including conduit and wiring.",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": 33301.39,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 0,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.988
+  },
+  "needs_review": false
+}

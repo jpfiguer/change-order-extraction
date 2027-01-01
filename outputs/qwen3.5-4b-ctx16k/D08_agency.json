@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Route 9 Culvert Rehabilitation",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": "22-616-A",
+    "confidence": 0.997
+  },
+  "change_order_number": {
+    "value": "CO-21",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2023-11-29",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": "Samuel Pruitt, Project Engineer",
+    "confidence": 0.997
+  },
+  "description": {
+    "value": "You are directed to proceed immediately with the following change. Price and time will be settled by a later change order: Replace corroded steel lintels at the north elevation and repoint adjacent brick.",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": null,
+    "confidence": 0.545
+  },
+  "schedule_impact_days": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.988
+  },
+  "needs_review": true
+}

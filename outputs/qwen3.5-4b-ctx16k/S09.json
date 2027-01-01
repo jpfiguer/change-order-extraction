@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Champaign County Plaza: Parking Deck Repair 201 E. Main Street Urbana, IL 61801",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "change_order_number": {
+    "value": "001",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2023-01-04",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "description": {
+    "value": "All labor and materials to provide and install additional removal and ramp extensions to provide additional bearing at two vehicle ramps and one pedestrian ramp that are being replaced: Add $5,468.84",
+    "confidence": 0.375
+  },
+  "amount": {
+    "value": 5468.84,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 0,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.375
+  },
+  "needs_review": true
+}

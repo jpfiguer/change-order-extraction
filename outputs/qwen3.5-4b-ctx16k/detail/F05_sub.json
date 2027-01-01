@@ -1,0 +1,224 @@
+{
+  "project_name": {
+    "value": "Summit Park Senior Housing",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": "22-922-A",
+    "confidence": 0.997
+  },
+  "change_order_number": {
+    "value": "09",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2023-10-07",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": "Marcus Bell, Owner's Representative",
+    "confidence": 0.997
+  },
+  "description": {
+    "value": "Add fire-rated access doors at twelve shaft locations shown on ASI-09.",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": 294932.72,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 21,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.988
+  },
+  "needs_review": false,
+  "_meta": {
+    "review_reasons": [],
+    "notes": [],
+    "fields": {
+      "project_name": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": null
+      },
+      "contract_number": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": null
+      },
+      "change_order_number": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text"
+        ],
+        "notes": [],
+        "model_sure": null
+      },
+      "date": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text"
+        ],
+        "notes": [],
+        "model_sure": null
+      },
+      "requested_by": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 1.0
+      },
+      "description": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 1.0
+      },
+      "amount": {
+        "tier": "A",
+        "support": [
+          "image",
+          "math",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 1.0
+      },
+      "schedule_impact_days": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 1.0
+      },
+      "approval_status": {
+        "tier": "B",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.5
+      }
+    },
+    "checks": [
+      {
+        "name": "contract_sums_add_up",
+        "ok": true,
+        "detail": "42,675,106.84 + 294,932.72 vs new contract sum 42,970,039.56"
+      },
+      {
+        "name": "amount_in_range",
+        "ok": true,
+        "detail": "294932.72"
+      },
+      {
+        "name": "amount_sign_matches_wording",
+        "ok": true,
+        "detail": "read as increase, amount is 294932.72"
+      },
+      {
+        "name": "change_smaller_than_contract",
+        "ok": true,
+        "detail": "change 294932.72 against an original contract sum of 42,675,106.84"
+      },
+      {
+        "name": "days_in_range",
+        "ok": true,
+        "detail": "21"
+      },
+      {
+        "name": "date_in_range",
+        "ok": true,
+        "detail": "2023-10-07"
+      },
+      {
+        "name": "signed_on_or_after_date",
+        "ok": true,
+        "detail": "dated 2023-10-07, first signature 2023-10-09"
+      },
+      {
+        "name": "change_order_number_shape",
+        "ok": true,
+        "detail": "09"
+      },
+      {
+        "name": "contract_number_shape",
+        "ok": true,
+        "detail": "22-922-A"
+      },
+      {
+        "name": "contract_and_change_order_numbers_differ",
+        "ok": true,
+        "detail": "22-922-A and 09"
+      },
+      {
+        "name": "changes_something",
+        "ok": true,
+        "detail": "amount, schedule_impact_days, description"
+      }
+    ],
+    "document": {
+      "kind": "pdf",
+      "type": "change_order",
+      "pages": 1,
+      "pages_read": [
+        1
+      ],
+      "page_kinds": [
+        "ocr_layer"
+      ]
+    },
+    "readings": [
+      "rules",
+      "text",
+      "image",
+      "transcript"
+    ],
+    "model": {
+      "model": "qwen3.5:4b-ctx16k",
+      "output_mode": "text",
+      "request_params": [
+        "reasoning_effort",
+        "temperature",
+        "max_completion_tokens"
+      ],
+      "calls": 0,
+      "cached": 5,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "calibration": "21 labelled documents (dev split), 2026-12-31"
+  }
+}

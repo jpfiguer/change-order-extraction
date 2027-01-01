@@ -1,0 +1,23 @@
+CHANGE ORDER
+
+Project
+Contract No.
+Change Order No.
+Date
+Requested by
+Description of change
+Amount of this change order (add)
+Time extension
+
+Pine Hollow Water Treatment Plant Upgrade
+C-25-0890
+19
+01/24/2026
+Dana Whitfield, Project Engineer
+Remove and dispose of an unforeseen buried concrete footing found during trench excavation.
+$66,192.15
+45 calendar days
+
+Owner signature
+
+Contractor signature

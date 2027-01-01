@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Harborview Elementary Roof Replacement",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": "25-397-A",
+    "confidence": 0.997
+  },
+  "change_order_number": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "date": {
+    "value": "2026-06-29",
+    "confidence": 0.7
+  },
+  "requested_by": {
+    "value": "Samuel Pruitt",
+    "confidence": 0.997
+  },
+  "description": {
+    "value": "The contractor requests clarification of the following before proceeding with the work: Repair damaged subgrade and place 6 inches of additional aggregate base at the parking lot: please confirm the detail to be used and whether it affects cost.",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "schedule_impact_days": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "approval_status": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "needs_review": true
+}

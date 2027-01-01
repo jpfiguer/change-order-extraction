@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Northgate Transit Center Parking Structure",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "change_order_number": {
+    "value": "4",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2023-03-01",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "description": {
+    "value": "Add fire-rated access doors at twelve shaft locations shown on ASI-09.",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": 222231.58,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.997
+  },
+  "needs_review": false
+}

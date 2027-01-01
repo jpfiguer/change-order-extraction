@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Riverside Library Renovation",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": "PW-2024-055",
+    "confidence": 0.997
+  },
+  "change_order_number": {
+    "value": "CO-14",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2025-11-25",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": "Samuel Pruitt, Owner's Representative",
+    "confidence": 0.997
+  },
+  "description": {
+    "value": "Omit the landscape irrigation controller upgrade; the existing controller is to remain.",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": -390579.91,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.988
+  },
+  "needs_review": false
+}

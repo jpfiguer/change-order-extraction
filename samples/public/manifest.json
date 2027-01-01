@@ -1,0 +1,165 @@
+{
+  "about": "Public change orders used as real-world test documents. Listed, not redistributed: run `make samples` to fetch them. sha256 is of the copy the labels were written against (fetched 2026-12-31).",
+  "documents": [
+    {
+      "id": "S01",
+      "issuer": "City of Billings, MT",
+      "what": "EJCDC-style change order with three change proposal requests and cost backup",
+      "pages": 12,
+      "kind": "mixed",
+      "split": "dev",
+      "url": "https://public.destinyhosted.com/bilmtdocs/2017/CC/20170109_463/4718_WO%2015-10_Change%20Order%208.pdf",
+      "sha256": "12780883ef1696596d8434bb7765ac9dfd81ef1ca51be3a48de88b90bc54491c"
+    },
+    {
+      "id": "S02",
+      "issuer": "Hidalgo County, TX",
+      "what": "county change order in three layouts plus a cover memo",
+      "pages": 7,
+      "kind": "scan with ocr layer",
+      "split": "test",
+      "url": "https://public.destinyhosted.com/hidaldocs/2022/CC/20220419_3976/84318_CO_No._5.pdf",
+      "sha256": "cc7cccd7e7a3514408de72cac743efa3c8a25942a77552b187cf3e9080c49012"
+    },
+    {
+      "id": "S03",
+      "issuer": "Williamson County, TX",
+      "what": "county's own change order form, increase with time",
+      "pages": 6,
+      "kind": "digital",
+      "split": "test",
+      "url": "https://public.destinyhosted.com/wilcodocs/2023/COM/20230912_1783/32469%5F22IFB141%2DCR258%5FCO%2305%5FLHISD%2DRTL%5Freduced%2DNoPlans%2Epdf",
+      "sha256": "7006784e5fa584502b78f23dc5d227a52ef644045a639c1363566779c1080c90"
+    },
+    {
+      "id": "S04",
+      "issuer": "Williamson County, TX",
+      "what": "same form, deduct, scanned cover page",
+      "pages": 3,
+      "kind": "mixed",
+      "split": "dev",
+      "url": "https://public.destinyhosted.com/wilcodocs/2025/COM/20250408_1895/36554%5F24IFB40%5FCR%5FSeal%5FCoat%5FFY24%5FCO%5F01%5FBalancing%2Epdf",
+      "sha256": "087d3b40461bc722a21ae9dc7934d94c619a795da97e461d6a9fa3e1df75a8a1"
+    },
+    {
+      "id": "S05",
+      "issuer": "Williamson County, TX",
+      "what": "same form, deduct, scan-like cover page",
+      "pages": 3,
+      "kind": "mixed",
+      "split": "test",
+      "url": "https://public.destinyhosted.com/wilcodocs/2025/COM/20251209_1946/38704%5F25IFB63%5FCR%5F175%5FMilling%5Fand%5FInlay%5FCO1%5FBal%2Epdf",
+      "sha256": "383bc5940f8feda7e16378b2cfc4f2f88266a68362fb11118b3ccd0329fc3753"
+    },
+    {
+      "id": "S06",
+      "issuer": "Williamson County, TX",
+      "what": "partly executed change order, image-only cover with received stamps",
+      "pages": 29,
+      "kind": "mostly image only",
+      "split": "test",
+      "url": "https://public.destinyhosted.com/wilcodocs/2017/COM/20171003_1343/18274%5F1702%2D148%2DSWBypassAccessRoute%2DCO%2301%2Dpartiallyexecuted%2Epdf",
+      "sha256": "c264e2036b2768edbe7195f452ea8ed191d70cf7cddd9faae2d3223f2e60192f"
+    },
+    {
+      "id": "S07",
+      "issuer": "Yolo County, CA",
+      "what": "unsigned draft of a contract change order",
+      "pages": 2,
+      "kind": "digital",
+      "split": "test",
+      "url": "https://public.destinyhosted.com/yolocdocs/2024/BOS/20241105_3721/15032_Att.B._ChangeOrder.pdf",
+      "sha256": "a8b3e57bf028ce504ef932166e6efa7083fbc77f065237e76abde78f9b63440c"
+    },
+    {
+      "id": "S08",
+      "issuer": "Woodbury County, IA",
+      "what": "AIA G701-2001, typed with handwriting, plus a contractor letter",
+      "pages": 4,
+      "kind": "scan with ocr layer",
+      "split": "dev",
+      "url": "https://www.woodburycountyiowa.gov/files/meeting_assets/change_order_1_for_social_services_remodeling_2014-05-06_17704.pdf",
+      "sha256": "27f9fe3467ac09a394510a88352c38377df7e01d355b7e354c03d5e6761bd48e"
+    },
+    {
+      "id": "S09",
+      "issuer": "Champaign County, IL",
+      "what": "AIA G701-2001 with cost backup, fully signed",
+      "pages": 2,
+      "kind": "scan with ocr layer",
+      "split": "dev",
+      "url": "https://www.champaigncountyil.gov/auditor/contracts/Duce%20Change%20Order%201%20County%20Plaza%20Parking%20Deck%2001.04.2023.pdf",
+      "sha256": "c2761d7b2b141c56750e22bcfbf37de7bde46dd0e4a7ce043f19998be096889e"
+    },
+    {
+      "id": "S10",
+      "issuer": "Conestoga Valley School District, PA",
+      "what": "G701-style deduct, unsigned",
+      "pages": 1,
+      "kind": "digital",
+      "split": "test",
+      "url": "https://meetings.boardbook.org/Documents/DownloadPDF/14386491?org=3967",
+      "sha256": "3c267bdc6ef603ddd5225e7a171ccb664ea6ac12ca2e44d663bb94b3c3a8f4cf"
+    },
+    {
+      "id": "S11",
+      "issuer": "Owen County Schools, KY",
+      "what": "AIA G701-2017, scanned, owner signature missing",
+      "pages": 1,
+      "kind": "scan with ocr layer",
+      "split": "test",
+      "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3452/Ocs/620d34f2-ed57-4cca-a9c5-b08641be3290/CO-16-Devere.pdf?disposition=inline",
+      "sha256": "6440faaef091023f4ac9badbedae93771fb6df13809991ac2fa55c196d76c6e3"
+    },
+    {
+      "id": "S12",
+      "issuer": "Concord Public Schools, MA",
+      "what": "AIA G701-2017 followed by its proposed change orders and an RFI",
+      "pages": 14,
+      "kind": "digital",
+      "split": "test",
+      "url": "https://resources.finalsite.net/images/v1742476468/concordpsorg/shjkyrtd9yxuaknpvkwb/ChangeOrder045signed.pdf",
+      "sha256": "c9258071211e1da0c6bd75070ba4cbc05c949445975b3acbbe06519f16741405"
+    },
+    {
+      "id": "S13",
+      "issuer": "Regional School District 17, CT",
+      "what": "AIA G701-2017, digital, signed by the architect only",
+      "pages": 1,
+      "kind": "digital",
+      "split": "dev",
+      "url": "https://resources.finalsite.net/images/v1613757938/rsd17org/rbmfuqsstyqroevnxcp4/HKHSG701-2017-Final-0121.pdf",
+      "sha256": "7a5f52f56aae3d578f6aadca603cf098a1759895c2220d43d8dbd2fc4b5b41a4"
+    },
+    {
+      "id": "S14",
+      "issuer": "Palm Beach County, FL",
+      "what": "zero-cost time extension inside a board agenda packet",
+      "pages": 14,
+      "kind": "scan with ocr layer",
+      "split": "test",
+      "url": "http://www.pbcgov.com/pubInf/Agenda/20211019/3C1.pdf",
+      "sha256": "7cc9377e64f3fad5af7fa32350870d7b7525fb2ba30583162c7df317a442443b"
+    },
+    {
+      "id": "S15",
+      "issuer": "Solano Community College District, CA",
+      "what": "zero-cost time extension on the college's own form, with a board item",
+      "pages": 4,
+      "kind": "digital",
+      "split": "test",
+      "url": "https://solano.edu/measureq/_files/docs/241106%20Arthulia%20CO%201%20Propety%20Fence%20BOT%20Item.pdf",
+      "sha256": "a2a773c6ab0fc6fe94d923d51d1740b5b6cbe24751d5bb8e759cca7f388f8e06"
+    },
+    {
+      "id": "S18",
+      "issuer": "US Department of Energy",
+      "what": "SF-30 contract modifications, several in one file, not construction change orders",
+      "pages": 21,
+      "kind": "scan with ocr layer",
+      "split": "test",
+      "url": "https://www.energy.gov/sites/default/files/2021-06/SRR_LLC_Mod_649-652.pdf",
+      "sha256": "f3f1152103bef494669978184c96afdd2ebe9b485ad8aeee0d5b35bf2a91efde"
+    }
+  ]
+}

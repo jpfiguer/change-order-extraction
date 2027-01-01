@@ -1,0 +1,218 @@
+{
+  "project_name": {
+    "value": "Ashby Avenue Sewer Main Replacement",
+    "confidence": 0.988
+  },
+  "contract_number": {
+    "value": "2023-145",
+    "confidence": 0.988
+  },
+  "change_order_number": {
+    "value": "13",
+    "confidence": 0.988
+  },
+  "date": {
+    "value": "2024-07-23",
+    "confidence": 0.988
+  },
+  "requested_by": {
+    "value": "Luis Ortega, Owner's Representative",
+    "confidence": 0.988
+  },
+  "description": {
+    "value": "Replace 180 linear feet of deteriorated curb and gutter along Alder Street.",
+    "confidence": 0.988
+  },
+  "amount": {
+    "value": 329516.07,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 14,
+    "confidence": 0.988
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.988
+  },
+  "needs_review": false,
+  "_meta": {
+    "review_reasons": [],
+    "notes": [],
+    "fields": {
+      "project_name": {
+        "tier": "B",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.95
+      },
+      "contract_number": {
+        "tier": "B",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.99
+      },
+      "change_order_number": {
+        "tier": "B",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.99
+      },
+      "date": {
+        "tier": "B",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.99
+      },
+      "requested_by": {
+        "tier": "B",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.99
+      },
+      "description": {
+        "tier": "B",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.99
+      },
+      "amount": {
+        "tier": "A",
+        "support": [
+          "image",
+          "math",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.99
+      },
+      "schedule_impact_days": {
+        "tier": "B",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.99
+      },
+      "approval_status": {
+        "tier": "B",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.95
+      }
+    },
+    "checks": [
+      {
+        "name": "contract_sums_add_up",
+        "ok": true,
+        "detail": "16,555,390.60 + 329,516.07 vs new contract sum 16,884,906.67"
+      },
+      {
+        "name": "amount_in_range",
+        "ok": true,
+        "detail": "329516.07"
+      },
+      {
+        "name": "amount_sign_matches_wording",
+        "ok": true,
+        "detail": "read as increase, amount is 329516.07"
+      },
+      {
+        "name": "change_smaller_than_contract",
+        "ok": true,
+        "detail": "change 329516.07 against an original contract sum of 16,570,000.00"
+      },
+      {
+        "name": "days_in_range",
+        "ok": true,
+        "detail": "14"
+      },
+      {
+        "name": "date_in_range",
+        "ok": true,
+        "detail": "2024-07-23"
+      },
+      {
+        "name": "signed_on_or_after_date",
+        "ok": true,
+        "detail": "dated 2024-07-23, first signature 2024-07-28"
+      },
+      {
+        "name": "change_order_number_shape",
+        "ok": true,
+        "detail": "13"
+      },
+      {
+        "name": "contract_number_shape",
+        "ok": true,
+        "detail": "2023-145"
+      },
+      {
+        "name": "contract_and_change_order_numbers_differ",
+        "ok": true,
+        "detail": "2023-145 and 13"
+      },
+      {
+        "name": "owner_signed",
+        "ok": true,
+        "detail": "the owner signed"
+      },
+      {
+        "name": "changes_something",
+        "ok": true,
+        "detail": "amount, schedule_impact_days, description"
+      }
+    ],
+    "document": {
+      "kind": "pdf",
+      "type": "change_order",
+      "pages": 1,
+      "pages_read": [
+        1
+      ],
+      "page_kinds": [
+        "image"
+      ]
+    },
+    "readings": [
+      "image",
+      "transcript"
+    ],
+    "model": {
+      "model": "qwen3.5:4b-ctx16k",
+      "output_mode": "text",
+      "request_params": [
+        "reasoning_effort",
+        "temperature",
+        "max_completion_tokens"
+      ],
+      "calls": 0,
+      "cached": 3,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "calibration": "21 labelled documents (dev split), 2026-12-31"
+  }
+}

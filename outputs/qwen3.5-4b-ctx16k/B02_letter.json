@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Westfield Courthouse HVAC Replacement",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "change_order_number": {
+    "value": "CO-21",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2024-12-10",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": "Victor Lindqvist",
+    "confidence": 0.997
+  },
+  "description": {
+    "value": "Omit the landscape irrigation controller upgrade; the existing controller is to remain.",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": -475455.01,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.375
+  },
+  "needs_review": true
+}

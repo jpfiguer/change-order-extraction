@@ -1,0 +1,239 @@
+{
+  "project_name": {
+    "value": "Riverside Library Renovation",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": "C-24-0710",
+    "confidence": 0.997
+  },
+  "change_order_number": {
+    "value": "11",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2025-02-28",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": "Tom Gallagher, Project Engineer",
+    "confidence": 0.997
+  },
+  "description": {
+    "value": "Extend temporary shoring at the east retaining wall for an additional four weeks.",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": 398016.75,
+    "confidence": 0.988
+  },
+  "schedule_impact_days": {
+    "value": 21,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.988
+  },
+  "needs_review": false,
+  "_meta": {
+    "review_reasons": [],
+    "notes": [],
+    "fields": {
+      "project_name": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.99
+      },
+      "contract_number": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.99
+      },
+      "change_order_number": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.99
+      },
+      "date": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.99
+      },
+      "requested_by": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.99
+      },
+      "description": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.99
+      },
+      "amount": {
+        "tier": "B",
+        "support": [
+          "image",
+          "math",
+          "transcript"
+        ],
+        "notes": [
+          "a labelled value in the text differs"
+        ],
+        "model_sure": 0.99
+      },
+      "schedule_impact_days": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.99
+      },
+      "approval_status": {
+        "tier": "B",
+        "support": [
+          "image",
+          "transcript"
+        ],
+        "notes": [],
+        "model_sure": 0.8
+      }
+    },
+    "checks": [
+      {
+        "name": "prior_sums_add_up",
+        "ok": true,
+        "detail": "7,670,000.00 + 44,875.34 vs 7,714,875.34 before this change order"
+      },
+      {
+        "name": "contract_sums_add_up",
+        "ok": true,
+        "detail": "7,714,875.34 + 398,016.75 vs new contract sum 8,112,892.09"
+      },
+      {
+        "name": "amount_in_range",
+        "ok": true,
+        "detail": "398016.75"
+      },
+      {
+        "name": "amount_sign_matches_wording",
+        "ok": true,
+        "detail": "read as increase, amount is 398016.75"
+      },
+      {
+        "name": "change_smaller_than_contract",
+        "ok": true,
+        "detail": "change 398016.75 against an original contract sum of 7,670,000.00"
+      },
+      {
+        "name": "days_in_range",
+        "ok": true,
+        "detail": "21"
+      },
+      {
+        "name": "date_in_range",
+        "ok": true,
+        "detail": "2025-02-28"
+      },
+      {
+        "name": "signed_on_or_after_date",
+        "ok": true,
+        "detail": "dated 2025-02-28, first signature 2025-03-02"
+      },
+      {
+        "name": "change_order_number_shape",
+        "ok": true,
+        "detail": "11"
+      },
+      {
+        "name": "contract_number_shape",
+        "ok": true,
+        "detail": "C-24-0710"
+      },
+      {
+        "name": "contract_and_change_order_numbers_differ",
+        "ok": true,
+        "detail": "C-24-0710 and 11"
+      },
+      {
+        "name": "owner_signed",
+        "ok": true,
+        "detail": "the owner signed"
+      },
+      {
+        "name": "changes_something",
+        "ok": true,
+        "detail": "amount, schedule_impact_days, description"
+      }
+    ],
+    "document": {
+      "kind": "pdf",
+      "type": "change_order",
+      "pages": 1,
+      "pages_read": [
+        1
+      ],
+      "page_kinds": [
+        "ocr_layer"
+      ]
+    },
+    "readings": [
+      "rules",
+      "text",
+      "image",
+      "transcript"
+    ],
+    "model": {
+      "model": "qwen3.5:4b-ctx16k",
+      "output_mode": "text",
+      "request_params": [
+        "reasoning_effort",
+        "temperature",
+        "max_completion_tokens"
+      ],
+      "calls": 0,
+      "cached": 4,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "calibration": "21 labelled documents (dev split), 2026-12-31"
+  }
+}

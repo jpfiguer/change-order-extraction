@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Fairmount Middle School Gymnasium Addition",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": "PW-2024-045",
+    "confidence": 0.997
+  },
+  "change_order_number": {
+    "value": "004",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2025-05-29",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": "Luis Ortega, Owner's Representative",
+    "confidence": 0.997
+  },
+  "description": {
+    "value": "Provide weekend overtime to recover schedule lost to the owner's late equipment delivery.",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": 93008.48,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 21,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.988
+  },
+  "needs_review": false
+}

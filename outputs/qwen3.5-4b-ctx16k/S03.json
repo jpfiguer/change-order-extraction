@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Williamson County, Texas",
+    "confidence": 0.375
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "change_order_number": {
+    "value": "5",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2023-08-31",
+    "confidence": 0.7
+  },
+  "requested_by": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "description": {
+    "value": "4B.Third Party Accommodation. Third party requested work.",
+    "confidence": 0.375
+  },
+  "amount": {
+    "value": 539623.96,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 1,
+    "confidence": 0.375
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.375
+  },
+  "needs_review": true
+}

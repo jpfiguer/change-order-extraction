@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Alterations to Office Bldg Woodbury County Social Services 1211 Tri View Sioux City, Iowa",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "change_order_number": {
+    "value": "1",
+    "confidence": 0.375
+  },
+  "date": {
+    "value": "2014-05-01",
+    "confidence": 0.7
+  },
+  "requested_by": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "description": {
+    "value": "Raise Sills on Windows Change Aluminum Entrande Door Style to accept hardware Paint Accent stripe on exterior of building Cover existing parking lot stripes with asphaltic coating Add drywall to cover existing wood paneling in conference rm",
+    "confidence": 0.375
+  },
+  "amount": {
+    "value": 3180.0,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 0,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.375
+  },
+  "needs_review": true
+}

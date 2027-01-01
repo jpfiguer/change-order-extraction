@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "WTP Chemical Building/Disinfection Improvements",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "change_order_number": {
+    "value": "8",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2016-12-29",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": "Engineer",
+    "confidence": 0.7
+  },
+  "description": {
+    "value": "See attached CPR's (Change Proposal Request's) No. 20, No. 30, No. 31",
+    "confidence": 0.375
+  },
+  "amount": {
+    "value": null,
+    "confidence": 0.545
+  },
+  "schedule_impact_days": {
+    "value": 0,
+    "confidence": 0.7
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.988
+  },
+  "needs_review": true
+}

@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Mesa Verde Clinic Tenant Improvement",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": "23-236-A",
+    "confidence": 0.997
+  },
+  "change_order_number": {
+    "value": "003",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2024-03-12",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": "Samuel Pruitt, Owner's Representative",
+    "confidence": 0.997
+  },
+  "description": {
+    "value": "Reroute the storm drain around the existing duct bank conflict at station 12+40.",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": 27738.98,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 3,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.988
+  },
+  "needs_review": false
+}

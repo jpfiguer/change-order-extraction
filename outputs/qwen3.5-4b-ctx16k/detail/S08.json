@@ -1,0 +1,204 @@
+{
+  "project_name": {
+    "value": "Alterations to Office Bldg Woodbury County Social Services 1211 Tri View Sioux City, Iowa",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "change_order_number": {
+    "value": "1",
+    "confidence": 0.375
+  },
+  "date": {
+    "value": "2014-05-01",
+    "confidence": 0.7
+  },
+  "requested_by": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "description": {
+    "value": "Raise Sills on Windows Change Aluminum Entrande Door Style to accept hardware Paint Accent stripe on exterior of building Cover existing parking lot stripes with asphaltic coating Add drywall to cover existing wood paneling in conference rm",
+    "confidence": 0.375
+  },
+  "amount": {
+    "value": 3180.0,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 0,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.375
+  },
+  "needs_review": true,
+  "_meta": {
+    "review_reasons": [
+      "change_order_number: low confidence, 0.38 (readings disagree)",
+      "date: low confidence, 0.70 (a date was read but could not be parsed)",
+      "description: low confidence, 0.38 (readings disagree)",
+      "approval_status: low confidence, 0.38 (readings disagree)"
+    ],
+    "notes": [],
+    "fields": {
+      "project_name": {
+        "tier": "A",
+        "support": [
+          "image",
+          "text"
+        ],
+        "notes": [],
+        "model_sure": 0.9
+      },
+      "contract_number": {
+        "tier": "N1",
+        "support": [],
+        "notes": [],
+        "model_sure": null
+      },
+      "change_order_number": {
+        "tier": "D",
+        "support": [
+          "image",
+          "rules",
+          "text"
+        ],
+        "notes": [
+          "readings disagree"
+        ],
+        "model_sure": 0.9
+      },
+      "date": {
+        "tier": "C",
+        "support": [
+          "image"
+        ],
+        "notes": [
+          "a date was read but could not be parsed"
+        ],
+        "model_sure": 0.9
+      },
+      "requested_by": {
+        "tier": "N1",
+        "support": [],
+        "notes": [],
+        "model_sure": null
+      },
+      "description": {
+        "tier": "D",
+        "support": [
+          "image"
+        ],
+        "notes": [
+          "readings disagree"
+        ],
+        "model_sure": 0.9
+      },
+      "amount": {
+        "tier": "A",
+        "support": [
+          "image",
+          "math",
+          "rules",
+          "text"
+        ],
+        "notes": [],
+        "model_sure": 0.9
+      },
+      "schedule_impact_days": {
+        "tier": "A",
+        "support": [
+          "image",
+          "rules",
+          "text"
+        ],
+        "notes": [],
+        "model_sure": 0.9
+      },
+      "approval_status": {
+        "tier": "D",
+        "support": [
+          "transcript"
+        ],
+        "notes": [
+          "readings disagree"
+        ],
+        "model_sure": 0.5
+      }
+    },
+    "checks": [
+      {
+        "name": "contract_sums_add_up",
+        "ok": true,
+        "detail": "231,102.00 + 3,180.00 vs new contract sum 234,282.00"
+      },
+      {
+        "name": "amount_in_range",
+        "ok": true,
+        "detail": "3180.0"
+      },
+      {
+        "name": "amount_sign_matches_wording",
+        "ok": true,
+        "detail": "read as increase, amount is 3180.0"
+      },
+      {
+        "name": "days_in_range",
+        "ok": true,
+        "detail": "0"
+      },
+      {
+        "name": "date_in_range",
+        "ok": true,
+        "detail": "2014-05-01"
+      },
+      {
+        "name": "change_order_number_shape",
+        "ok": true,
+        "detail": "1"
+      },
+      {
+        "name": "changes_something",
+        "ok": true,
+        "detail": "amount, schedule_impact_days, description"
+      }
+    ],
+    "document": {
+      "kind": "pdf",
+      "type": "change_order",
+      "pages": 4,
+      "pages_read": [
+        1,
+        2
+      ],
+      "page_kinds": [
+        "ocr_layer",
+        "ocr_layer"
+      ]
+    },
+    "readings": [
+      "rules",
+      "text",
+      "image",
+      "transcript"
+    ],
+    "model": {
+      "model": "qwen3.5:4b-ctx16k",
+      "output_mode": "text",
+      "request_params": [
+        "reasoning_effort",
+        "temperature",
+        "max_completion_tokens"
+      ],
+      "calls": 0,
+      "cached": 5,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "calibration": "21 labelled documents (dev split), 2026-12-31"
+  }
+}

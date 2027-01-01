@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Northgate Transit Center Parking Structure",
+    "confidence": 0.988
+  },
+  "contract_number": {
+    "value": "PW-2024-072",
+    "confidence": 0.988
+  },
+  "change_order_number": {
+    "value": "9",
+    "confidence": 0.988
+  },
+  "date": {
+    "value": "2025-12-15",
+    "confidence": 0.988
+  },
+  "requested_by": {
+    "value": "Tom Gallagher, Project Engineer",
+    "confidence": 0.988
+  },
+  "description": {
+    "value": "Credit for owner-furnished kitchen equipment removed from the contractor's scope.",
+    "confidence": 0.988
+  },
+  "amount": {
+    "value": -37118.21,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.988
+  },
+  "needs_review": false
+}

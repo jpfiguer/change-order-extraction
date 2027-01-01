@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "Pine Hollow Water Treatment Plant Upgrade",
+    "confidence": 0.997
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.961
+  },
+  "change_order_number": {
+    "value": "3",
+    "confidence": 0.997
+  },
+  "date": {
+    "value": "2023-03-26",
+    "confidence": 0.997
+  },
+  "requested_by": {
+    "value": "Elena Sokolova, Owner's Representative",
+    "confidence": 0.997
+  },
+  "description": {
+    "value": "Replace 180 linear feet of deteriorated curb and gutter along Alder Street.",
+    "confidence": 0.997
+  },
+  "amount": {
+    "value": 0.0,
+    "confidence": 0.997
+  },
+  "schedule_impact_days": {
+    "value": 14,
+    "confidence": 0.997
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.988
+  },
+  "needs_review": false
+}
